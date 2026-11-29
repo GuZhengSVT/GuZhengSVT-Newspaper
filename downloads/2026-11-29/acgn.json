@@ -1,0 +1,297 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-29",
+  "title": "2026-11-29 ACGN",
+  "summary": "本期收录3条新闻。",
+  "highlights": [
+    "《想要成为影之实力者！Phantom Echoes》定档2027年5月13日，登陆PS5、Switch 2与PC",
+    "《深海迷航2》下周推出首个大型更新，加入巨型利维坦与两栖机甲",
+    "《堡垒之夜》12月6日举办章节终局活动「Time Limit」，将揭晓Captain X身份"
+  ],
+  "window_start": "2026-11-28T12:00:00+08:00",
+  "window_end": "2026-11-29T12:00:00+08:00",
+  "generated_at": "2026-11-29T12:16:29.697632+08:00",
+  "edition": "acgn",
+  "sections": [
+    {
+      "id": "gacha",
+      "name": "二游",
+      "empty_reason": "候选消息未达到证据核验标准。",
+      "articles": []
+    },
+    {
+      "id": "games",
+      "name": "其他热门新作",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "The Eminence in Shadow: Phantom Echoes|公布发售日|2027年5月",
+          "title": "《想要成为影之实力者！Phantom Echoes》定档2027年5月13日，登陆PS5、Switch 2与PC",
+          "summary": "Gematsu报道，Aiming等四家发行/开发商11月28日宣布，《想要成为影之实力者！Phantom Echoes》2027年5月13日登陆PS5、Switch 2和PC，预购已开启；4Gamer称日本发售日为5月14日。数字豪华版含提前48小时抢先体验。",
+          "published_at": "2026-11-28T17:15:56+08:00",
+          "follow_up": false,
+          "new_facts": "首次公布发售日（2027年5月13日，日本媒体记为5月14日）、平台（PS5、Switch 2、PC）、发行与开发阵容、四名可操作角色及版本价格。",
+          "verification": "single_source",
+          "importance": "重要",
+          "reliability": "B",
+          "entities": [
+            "Aiming",
+            "The Eminence in Shadow: Phantom Echoes",
+            "陰の実力者になりたくて！Phantom Echoes",
+            "想要成为影之实力者！Phantom Echoes"
+          ],
+          "limitations": "Gematsu与4Gamer对发售日的表述相差一天（5月13日与5月14日），可能涉及地区或时区差异；两家均为转述发行商公告，未取得发行商新闻稿原文，核心发售日目前按单一媒体来源处理。版本与定价细节仅据Gematsu；提前48小时抢先体验仅适用于数字豪华版，实体豪华版同价但不含该权益。",
+          "facts": [
+            {
+              "text": "Gematsu报道，Aiming等四家发行/开发商11月28日宣布，《想要成为影之实力者！Phantom Echoes》2027年5月13日登陆PS5、Switch 2和PC，预购已开启；4Gamer称日本发售日为5月14日。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Roguelite action game The Eminence in Shadow: Phantom Echoes will launch for PlayStation 5 , Switch 2 , and PC via Steam and Epic Games Store on May 13, 2027, publishers Aiming , NIS America , and Clouded Leopard Entertainment , and developer Team Caravan announced."
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "Aimingは本日（2026年11月28日），新作ローグライトアクション 「陰の実力者になりたくて！Phantom Echoes」 （ PC / Switch2 / PS5 ）を 2027年5月14日に発売する と発表し，予約受付を順次開始した。"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "4Gamer称，本作是系列首款主机游戏，逢沢大介监修原创剧情，与2027年5月剧场版《残响编》联动；玩家可选Alpha、Delta、Epsilon、Zeta之一攻略圣域，专用强化要素超50种。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "本作は，アニメ 「陰の実力者になりたくて！」 初のコンシューマゲームだ。2027年5月公開予定の 「劇場版 陰の実力者になりたくて！残響編」 と連動し，原作者の 逢沢大介氏 が完全監修したオリジナルストーリーが描かれる。"
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "プレイヤーは，攻撃やスキルの特性が異なる， アルファ，デルタ，イプシロン，ゼータ の4人から1人を選び，謎の聖域を攻略していく。"
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "キャラクター専用の強化要素50種類以上と共通装備を組み合わせ，挑戦するたびに異なるビルド（能力構成）を組み上げられる。"
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "研究ポイントを消費して能力を永続的に強化する育成要素も備えている。"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "Gematsu称，游戏支持日英配音、含简繁中文等九种文本语言；数字标准版59.99美元／6380日元，数字豪华版69.99美元，后者含提前48小时抢先体验。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "It will support English and Japanese voice-overs, with English, French, German, Italian, Spanish, Portuguese, Japanese, Simplified Chinese, and Traditional Chinese text options."
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "Digital Editions Standard Edition ($59.99 / £49.99 / €59.99 / ¥6,380)"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "Digital Deluxe Edition ($69.99 / £54.99 / €69.99 / ¥7,979)"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "48 hours of early access beginning May 12 at 0:00 JST"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            }
+          ],
+          "bilingual": {
+            "title_en": "The Eminence in Shadow! Phantom Echoes to Launch May 13, 2027, on PS5, Switch 2, and PC",
+            "sentences": [
+              {
+                "en": "Gematsu reported that four publishers/developers including Aiming announced on November 28 that The Eminence in Shadow! Phantom Echoes will launch on May 13, 2027, for PS5, Switch 2, and PC, with preorders now open; 4Gamer said its Japanese release date is May 14.",
+                "zh": "Gematsu报道，Aiming等四家发行/开发商11月28日宣布，《想要成为影之实力者！Phantom Echoes》2027年5月13日登陆PS5、Switch 2和PC，预购已开启；4Gamer称日本发售日为5月14日。"
+              },
+              {
+                "en": "4Gamer said the game is the series' first console game, features an original story supervised by Daisuke Aizawa, and ties in with the May 2027 theatrical film Zankyou-hen; players can choose one of Alpha, Delta, Epsilon, or Zeta to conquer the Sanctuary, with more than 50 types of dedicated enhancement elements.",
+                "zh": "4Gamer称，本作是系列首款主机游戏，逢沢大介监修原创剧情，与2027年5月剧场版《残响编》联动；玩家可选Alpha、Delta、Epsilon、Zeta之一攻略圣域，专用强化要素超50种。"
+              },
+              {
+                "en": "Gematsu said the game supports Japanese and English voice acting and includes nine text languages such as Simplified and Traditional Chinese; the digital standard edition costs $59.99 / 6,380 yen, while the digital deluxe edition costs $69.99 and includes 48 hours of early access.",
+                "zh": "Gematsu称，游戏支持日英配音、含简繁中文等九种文本语言；数字标准版59.99美元／6380日元，数字豪华版69.99美元，后者含提前48小时抢先体验。"
+              }
+            ]
+          }
+        },
+        {
+          "event_key": "Subnautica 2|发布首个大型更新|2026年12月1日",
+          "title": "《深海迷航2》下周推出首个大型更新，加入巨型利维坦与两栖机甲",
+          "summary": "Rock Paper Shotgun报道，《深海迷航2》下周将迎来首个大型更新，内容包括体型过大的利维坦生物和两栖机甲套装。",
+          "published_at": "2026-11-29T06:52:00+08:00",
+          "follow_up": false,
+          "new_facts": "首次披露《深海迷航2》首个大型更新将于下周上线，含巨型利维坦与两栖机甲套装。",
+          "verification": "single_source",
+          "importance": "重要",
+          "reliability": "B",
+          "entities": [
+            "Subnautica 2",
+            "深海迷航2"
+          ],
+          "limitations": "仅取得Rock Paper Shotgun文章标题与页面元数据，正文未抓取到；更新名称、确切上线日期、平台与完整内容均未能核实，未采纳其他媒体转述的12月1日说法。",
+          "facts": [
+            {
+              "text": "据Rock Paper Shotgun报道，《深海迷航2》将于下周推出上线以来的首个大型更新，内容包括体型“大到令人不安”的利维坦生物和一套两栖机甲套装。",
+              "evidence": [
+                {
+                  "source_id": "s23",
+                  "quote": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            }
+          ],
+          "bilingual": {
+            "title_en": "Subnautica 2's First Major Update Arrives Next Week, Adding a Giant Leviathan and an Amphibious Mech Suit",
+            "sentences": [
+              {
+                "en": "According to Rock Paper Shotgun, Subnautica 2 will launch its first major update since release next week, including an \"unsettlingly large\" leviathan creature and an amphibious mech suit.",
+                "zh": "据Rock Paper Shotgun报道，《深海迷航2》将于下周推出上线以来的首个大型更新，内容包括体型“大到令人不安”的利维坦生物和一套两栖机甲套装。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "game-community",
+      "name": "热门游戏事件与热梗",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "Fortnite|举办章节终局活动|Time Limit",
+          "title": "《堡垒之夜》12月6日举办章节终局活动「Time Limit」，将揭晓Captain X身份",
+          "summary": "据4Gamer报道，Epic Games宣布章节终局活动「Time Limit」日本时间12月6日4:00举行，3:20开场，Captain X身份将在现场音乐表演中揭晓；参与者可获黄金队长服装，活动前另有寻宝时段。",
+          "published_at": "2026-11-29T04:00:00+08:00",
+          "follow_up": false,
+          "new_facts": "首次公布「Time Limit」活动的举办时间、开场时间、Captain X身份揭晓方式、参与者奖励与前置寻宝活动。",
+          "verification": "single_source",
+          "importance": "重大",
+          "reliability": "B",
+          "entities": [
+            "Epic Games",
+            "Fortnite",
+            "Time Limit",
+            "Captain X"
+          ],
+          "limitations": "信息来自4Gamer对Epic Games公告的转述，未直接取得Epic官方公告；活动时长、表演阵容与“最后的寻宝时刻”具体时间均未披露。",
+          "facts": [
+            {
+              "text": "据4Gamer报道，Epic Games宣布，《堡垒之夜》章节终局活动「Time Limit」将于日本时间12月6日4:00举行，3:20开场。数周来在游戏内引导玩家、并在现实世界多地现身的神秘人物Captain X，其身份将在这场一次性现场音乐表演中揭晓。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "Epic Gamesは本日（2026年11月29日），バトルロイヤルゲーム 「フォートナイト」 （ PC / Xbox One / PS4 / iOS / Nintendo Switch / Xbox Series X|S / PS5 / Android / Nintendo Switch 2 ）において，チャプターフィナーレイベント 「タイムリミット」 を日本時間12月6日4：00より開催すると発表した。開場は同日3：20となる。"
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "今回のイベントでは，数週間にわたりゲーム内でプレイヤーを導き，現実世界でも各地に姿を現していた謎の人物「キャプテンX」の正体が，一度限りのライブミュージックパフォーマンス内で明かされるという。"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "活动参与者可随机获得一款黄金队长服装，候选包括A$AP Rocky、Lil Uzi Vert、初音未来、重音テト与Captain X的纯金版本。12月5日23:00至12月6日5:00登录，还可获得「黄金社区之伞」、金色轨迹和「希望背包」。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "イベントの参加者全員に，ゴールドのキャプテンのコスチューム1種がランダムで贈られる。"
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "さらに，日本時間12月5日23：00から12月6日5：00までの期間中にログインすると，「黄金コミュニティの傘」，ラップ「ゴールドストリーク」，バックアクセサリー「ホープのリュックサック」が獲得できる。"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "活动开始前，大逃杀模式将举办「最后的寻宝时刻」，海盗商店使用权等宝物的出现率升至本季最高，具体时间与出现概率将于日后公布。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "イベントに先立ちバトルロイヤルで開催される「最後のトレジャー・アワー」では，パイレーツショップの利用権をはじめとするお宝の出現率が今シーズン最大に上昇するとのこと。正確な日時と出現率の詳細は，後日発表される予定だ。"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            }
+          ],
+          "bilingual": {
+            "title_en": "Fortnite to Hold Chapter Finale Event “Time Limit” on December 6, Revealing Captain X’s Identity",
+            "sentences": [
+              {
+                "en": "According to 4Gamer, Epic Games announced that Fortnite’s chapter finale event “Time Limit” will be held on December 6 at 4:00 Japan time, with an opening at 3:20.",
+                "zh": "据4Gamer报道，Epic Games宣布，《堡垒之夜》章节终局活动「Time Limit」将于日本时间12月6日4:00举行，3:20开场。"
+              },
+              {
+                "en": "The identity of Captain X, a mysterious figure who has guided players in-game for weeks and appeared in multiple locations in the real world, will be revealed during this one-time live music performance.",
+                "zh": "数周来在游戏内引导玩家、并在现实世界多地现身的神秘人物Captain X，其身份将在这场一次性现场音乐表演中揭晓。"
+              },
+              {
+                "en": "Participants in the event can randomly receive one Gold Captain outfit, with candidates including pure gold versions of A$AP Rocky, Lil Uzi Vert, Hatsune Miku, Kasane Teto, and Captain X.",
+                "zh": "活动参与者可随机获得一款黄金队长服装，候选包括A$AP Rocky、Lil Uzi Vert、初音未来、重音テト与Captain X的纯金版本。"
+              },
+              {
+                "en": "Players who log in from 23:00 on December 5 to 5:00 on December 6 can also obtain the “Golden Community Umbrella,” a golden trail, and the “Hope Backpack.”",
+                "zh": "12月5日23:00至12月6日5:00登录，还可获得「黄金社区之伞」、金色轨迹和「希望背包」。"
+              },
+              {
+                "en": "Before the event begins, the Battle Royale mode will hold “Final Treasure Hunt Moment,” in which treasures such as Pirate Shop access rights will see their appearance rate rise to the highest level of the season; the specific time and appearance probabilities will be announced later.",
+                "zh": "活动开始前，大逃杀模式将举办「最后的寻宝时刻」，海盗商店使用权等宝物的出现率升至本季最高，具体时间与出现概率将于日后公布。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "acgn-community",
+      "name": "其他 ACGN 事件与社区热点",
+      "empty_reason": "候选消息未达到证据核验标准。",
+      "articles": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "s3",
+      "url": "https://www.4gamer.net/games/144/G014484/20261127053/",
+      "title": "「フォートナイト」チャプターフィナーレイベント「タイムリミット」12月6日4：00に開催。謎の人物「キャプテンX」の正体がライブパフォーマンスで明らかに",
+      "published_at": "2026-11-29T05:00:00+09:00"
+    },
+    {
+      "id": "s1",
+      "url": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
+      "title": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027",
+      "published_at": "2026-11-28T09:15:56+00:00"
+    },
+    {
+      "id": "s23",
+      "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+      "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+      "published_at": "2026-11-28T22:52:00+00:00"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.4gamer.net/games/039/G103917/20261127045/",
+      "title": "「陰の実力者になりたくて！Phantom Echoes」，2027年5月14日に発売決定。最新トレイラーや各エディションの情報も公開",
+      "published_at": "2026-11-28T18:00:00+09:00"
+    }
+  ],
+  "coverage_notes": [
+    "二游的部分资料检索未完成，本期覆盖受限。",
+    "热门游戏事件与热梗的部分资料检索未完成，本期覆盖受限。",
+    "其他 ACGN 事件与社区热点的部分资料检索未完成，本期覆盖受限。",
+    "部分候选资料未能充分核实，未予收录。"
+  ]
+}
