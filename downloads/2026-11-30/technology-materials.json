@@ -1,0 +1,288 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-30",
+  "title": "2026-11-30 科技 · 材料",
+  "summary": "本期收录3条新闻。",
+  "highlights": [
+    "哈佛团队演示微型紫外光芯片，称输出达同类器件120倍",
+    "弗吉尼亚理工将PVC转化为高性能润滑油基础油",
+    "可调扩散忆阻器阵列完成神经形态时序计算原型"
+  ],
+  "window_start": "2026-11-23T12:00:00+08:00",
+  "window_end": "2026-11-30T12:00:00+08:00",
+  "generated_at": "2026-11-30T12:08:27.382889+08:00",
+  "sections": [
+    {
+      "id": "materials",
+      "name": "材料",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "哈佛大学|开发|微型紫外光芯片",
+          "title": "哈佛团队演示微型紫外光芯片，称输出达同类器件120倍",
+          "summary": "哈佛大学团队在《自然·通讯》报告薄膜铌酸锂微型器件，在芯片内将红光转换为390纳米紫外光，输出4.2毫瓦，称约为此前同类器件的120倍。",
+          "published_at": "2026-11-27T11:22:20+08:00",
+          "follow_up": false,
+          "new_facts": "哈佛团队在《自然·通讯》报告薄膜铌酸锂芯片内红光倍频产生390纳米紫外，输出4.2毫瓦，比此前同类器件高约120倍；采用侧壁极化提高转换效率。",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "哈佛大学工程与应用科学学院团队在《自然·通讯》报告了一种薄膜铌酸锂微型器件，可在芯片内把红光转换为390纳米紫外光，输出功率4.2毫瓦。",
+              "evidence": [
+                {
+                  "source_id": "s12",
+                  "quote": "The resulting device generated 4.2 milliwatts of ultraviolet power directly on the chip at a wavelength of 390 nanometers."
+                },
+                {
+                  "source_id": "s12",
+                  "quote": "Published in Nature Communications , the findings establish lithium niobate as a promising platform for generating powerful ultraviolet light in compact devices while minimizing optical losses."
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "研究称，这一紫外输出约为此前同类薄膜铌酸锂器件的120倍；团队采用“侧壁极化”工艺，把电极贴近刻蚀后的波导，使晶体畴反转覆盖波导整个截面，从而提高频率转换效率。",
+              "evidence": [
+                {
+                  "source_id": "s12",
+                  "quote": "That represents approximately 120 times the output power achieved by the best previous thin-film lithium niobate devices operating in this wavelength range."
+                },
+                {
+                  "source_id": "s12",
+                  "quote": "Instead of positioning the electrodes exclusively above the lithium niobate film, the researchers placed precisely patterned metal structures resembling tiny fingers directly alongside the etched waveguide."
+                },
+                {
+                  "source_id": "s12",
+                  "quote": "This arrangement enabled the researchers to reverse the crystal domains throughout the entire cross section of the waveguide, allowing light traveling through the material to undergo much more efficient frequency conversion."
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "研究者称该器件有望用于更小的量子计算机、超精密原子钟和紧凑环境传感器，但摘要同时提到另有一些尚未完全理解的非线性效应；此次展示仍属实验室器件演示。",
+              "evidence": [
+                {
+                  "source_id": "s12",
+                  "quote": "The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors."
+                },
+                {
+                  "source_id": "s12",
+                  "quote": "We also show that there are some other nonlinear effects happening that we don't fully understand yet."
+                }
+              ],
+              "kind": "significance",
+              "verification": "single_source"
+            }
+          ],
+          "importance": "重大",
+          "reliability": "B",
+          "entities": [
+            "哈佛大学",
+            "微型紫外光芯片"
+          ],
+          "limitations": "ScienceDaily转述哈佛SEAS新闻稿，未直接取得论文全文；120倍是与此前同类薄膜铌酸锂器件的比较，4.2毫瓦为芯片上390纳米输出；结果未经独立验证。摘要未覆盖器件寿命、封装和系统集成指标。",
+          "bilingual": {
+            "title_en": "Harvard team demonstrates miniature UV photonic chip, reports output 120 times that of comparable devices",
+            "sentences": [
+              {
+                "en": "A team from Harvard University's School of Engineering and Applied Sciences reported in Nature Communications a thin-film lithium niobate microdevice that can convert red light into 390-nanometer ultraviolet light within a chip, with an output power of 4.2 milliwatts.",
+                "zh": "哈佛大学工程与应用科学学院团队在《自然·通讯》报告了一种薄膜铌酸锂微型器件，可在芯片内把红光转换为390纳米紫外光，输出功率4.2毫瓦。"
+              },
+              {
+                "en": "The study says this ultraviolet output is about 120 times that of previous comparable thin-film lithium niobate devices; the team used a “sidewall poling” process, placing electrodes close to the etched waveguide so that crystal domain inversion covers the entire cross-section of the waveguide, thereby improving frequency conversion efficiency.",
+                "zh": "研究称，这一紫外输出约为此前同类薄膜铌酸锂器件的120倍；团队采用“侧壁极化”工艺，把电极贴近刻蚀后的波导，使晶体畴反转覆盖波导整个截面，从而提高频率转换效率。"
+              },
+              {
+                "en": "The researchers say the device could be used in smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors, but the abstract also mentions some other nonlinear effects that are not yet fully understood; this demonstration is still a laboratory device demonstration.",
+                "zh": "研究者称该器件有望用于更小的量子计算机、超精密原子钟和紧凑环境传感器，但摘要同时提到另有一些尚未完全理解的非线性效应；此次展示仍属实验室器件演示。"
+              }
+            ]
+          }
+        },
+        {
+          "event_key": "弗吉尼亚理工大学|开发|PVC转化为高性能润滑油工艺",
+          "title": "弗吉尼亚理工将PVC转化为高性能润滑油基础油",
+          "summary": "弗吉尼亚理工大学团队在《自然》发表工艺，将PVC与α-烯烃在三氯化铝作用下加热三小时，制得聚α-烯烃类润滑油基础油，称证明了技术可行性。",
+          "published_at": "2026-11-27T17:52:24+08:00",
+          "follow_up": false,
+          "new_facts": "弗吉尼亚理工团队在《自然》报告实验室工艺，将PVC、三氯化铝和α-烯烃在158华氏度加热三小时，得到聚α-烯烃类润滑油基础油。",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "弗吉尼亚理工大学团队在《自然》发表研究，将聚氯乙烯（PVC）与α-烯烃在三氯化铝作用下于158华氏度加热三小时，得到较稠的聚α-烯烃润滑油。",
+              "evidence": [
+                {
+                  "source_id": "s11",
+                  "quote": "Researchers at Virginia Tech have developed a new chemical process that transforms one of the world's most difficult plastics to recycle into a high-performance lubricant material."
+                },
+                {
+                  "source_id": "s11",
+                  "quote": "To make the lubricant, researchers place PVC of the kind commonly used in household plumbing, window frames, and credit cards into a solvent. They then introduce aluminum trichloride and alpha-olefins, a class of hydrocarbons used in the manufacture of synthetic lubricants. The mixture is heated to 158 degrees Fahrenheit for three hours, after which the researchers extract a relatively thick lubricating oil."
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "研究者称，这证明用塑料废物制造高性能润滑油可行；产物属于合成基础油，可用于高性能发动机油。",
+              "evidence": [
+                {
+                  "source_id": "s11",
+                  "quote": "The resulting polyalphaolefin belongs to a family of synthetic base oils valued for their stability, lubricating properties, and ability to perform across a wide range of temperatures."
+                },
+                {
+                  "source_id": "s11",
+                  "quote": "Number one, we have proved that it is feasible to use plastic waste to make high-performance lubricants. Number two, these lubricants are green, and they can meet the emerging needs for sustainability by the market,"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "该工艺目前是实验室规模，报道将其描述为潜在解决方案，未披露PVC脱氯程度、润滑油收率、能耗和放大数据。",
+              "evidence": [
+                {
+                  "source_id": "s11",
+                  "quote": "Published in the journal Nature , the research offers a potential solution to two environmental challenges: reducing the accumulation of stubborn plastic waste and finding more sustainable ways to manufacture valuable industrial lubricants."
+                }
+              ],
+              "kind": "limitation",
+              "verification": "single_source"
+            }
+          ],
+          "importance": "重大",
+          "reliability": "B",
+          "entities": [
+            "弗吉尼亚理工大学",
+            "聚氯乙烯（PVC）",
+            "高性能发动机润滑油"
+          ],
+          "limitations": "ScienceDaily转述弗吉尼亚理工新闻稿；Nature论文为实验室可行性演示，未披露收率、脱氯效率、能耗、油品长期性能和放大数据。",
+          "bilingual": {
+            "title_en": "Virginia Tech Converts PVC into High-Performance Lubricant Base Oil",
+            "sentences": [
+              {
+                "en": "A Virginia Tech team published a study in Nature in which it heated polyvinyl chloride (PVC) and an α-olefin in the presence of aluminum chloride at 158°F for three hours to obtain a relatively viscous polyalphaolefin lubricant.",
+                "zh": "弗吉尼亚理工大学团队在《自然》发表研究，将聚氯乙烯（PVC）与α-烯烃在三氯化铝作用下于158华氏度加热三小时，得到较稠的聚α-烯烃润滑油。"
+              },
+              {
+                "en": "The researchers said this demonstrates that making high-performance lubricants from plastic waste is feasible; the product is a synthetic base oil and can be used in high-performance engine oils.",
+                "zh": "研究者称，这证明用塑料废物制造高性能润滑油可行；产物属于合成基础油，可用于高性能发动机油。"
+              },
+              {
+                "en": "The process is currently at laboratory scale; the report describes it as a potential solution and does not disclose the degree of PVC dechlorination, lubricant yield, energy consumption, or scale-up data.",
+                "zh": "该工艺目前是实验室规模，报道将其描述为潜在解决方案，未披露PVC脱氯程度、润滑油收率、能耗和放大数据。"
+              }
+            ]
+          }
+        },
+        {
+          "event_key": "可调扩散忆阻器阵列|用于|神经形态时序计算",
+          "title": "可调扩散忆阻器阵列完成神经形态时序计算原型",
+          "summary": "《自然·材料》刊出可调扩散忆阻器阵列研究，团队用28×14阵列和忆阻系统芯片运行时间面层级算法，在降采样N-MNIST上取得91.14%识别准确率。",
+          "published_at": "2026-11-26T00:00:00+08:00",
+          "follow_up": false,
+          "new_facts": "《自然·材料》11月26日刊出论文，报告通过铂界面层和氧化铪晶界限制离子迁移的可调扩散忆阻器阵列；28×14原型运行HOTS算法，在降采样N-MNIST上达到91.14%识别率。",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "《自然·材料》11月26日刊出论文，报告一种可调扩散忆阻器阵列。研究通过铂界面层中的渗流和氧化铪晶界限制金属离子迁移，提高器件均匀性。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Published: 26 November 2026"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "Percolation in a thin platinum interfacial layer and grain boundaries in a polycrystalline hafnium oxide matrix spatially confine active metal-ion migration; this guided transport substantially improves device uniformity."
+                }
+              ],
+              "kind": "fact",
+              "verification": "official_statement"
+            },
+            {
+              "text": "团队用专门编程协议把弛豫时间调节两个数量级；由28×14阵列和忆阻系统芯片组成的原型硬件运行“时间面层级”算法，在降采样神经形态MNIST数据集上取得91.14%识别准确率。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Purpose-designed programming protocols enable tuning of relaxation time over two orders of magnitude."
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "A prototype hardware system integrating a 28 × 14 array of tailored diffusive memristors and a memristive system-on-chip implements the hierarchy-of-time-surfaces algorithm, achieving 91.14% recognition accuracy on a downsampled neuromorphic-MNIST dataset."
+                }
+              ],
+              "kind": "fact",
+              "verification": "official_statement"
+            },
+            {
+              "text": "摘要称这些结果展示了面向稳健、节能神经形态硬件的可扩展途径；该原型为28×14阵列，验证范围限于降采样MNIST数据集。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "These results demonstrate a scalable approach towards robust and energy-efficient neuromorphic hardware for next-generation artificial intelligence."
+                }
+              ],
+              "kind": "significance",
+              "verification": "official_statement"
+            }
+          ],
+          "importance": "重大",
+          "reliability": "A",
+          "entities": [
+            "可调扩散忆阻器阵列",
+            "神经形态时序计算"
+          ],
+          "limitations": "来源为Nature Materials论文摘要，页面只标注发布日期为2026年11月26日，未给具体时刻，published_at按日期精度记为当日00:00；原型为28×14阵列，91.14%为降采样N-MNIST识别率，非独立复现。",
+          "bilingual": {
+            "title_en": "Tunable Diffusive Memristor Array Enables Neuromorphic Temporal Computing Prototype",
+            "sentences": [
+              {
+                "en": "A paper published in Nature Materials on November 26 reports a tunable diffusive memristor array.",
+                "zh": "《自然·材料》11月26日刊出论文，报告一种可调扩散忆阻器阵列。"
+              },
+              {
+                "en": "The study improves device uniformity by using percolation in a platinum interfacial layer and hafnium oxide grain boundaries to limit metal-ion migration.",
+                "zh": "研究通过铂界面层中的渗流和氧化铪晶界限制金属离子迁移，提高器件均匀性。"
+              },
+              {
+                "en": "The team used a dedicated programming protocol to tune the relaxation time across two orders of magnitude; a prototype hardware comprising a 28×14 array and a memristive system chip ran the “temporal surface hierarchy” algorithm and achieved 91.14% recognition accuracy on a downsampled neuromorphic MNIST dataset.",
+                "zh": "团队用专门编程协议把弛豫时间调节两个数量级；由28×14阵列和忆阻系统芯片组成的原型硬件运行“时间面层级”算法，在降采样神经形态MNIST数据集上取得91.14%识别准确率。"
+              },
+              {
+                "en": "The abstract states that these results demonstrate a scalable path toward robust, energy-efficient neuromorphic hardware; the prototype is a 28×14 array, and its validation is limited to the downsampled MNIST dataset.",
+                "zh": "摘要称这些结果展示了面向稳健、节能神经形态硬件的可扩展途径；该原型为28×14阵列，验证范围限于降采样MNIST数据集。"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s12",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+      "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
+      "published_at": "2026-11-26T22:22:20-05:00"
+    },
+    {
+      "id": "s11",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "published_at": "2026-11-27T04:52:24-05:00"
+    },
+    {
+      "id": "s1",
+      "url": "https://www.nature.com/articles/s41563-026-02815-z",
+      "title": "Tunable diffusive memristor arrays for neuromorphic temporal computing",
+      "published_at": null
+    }
+  ],
+  "edition": "technology-materials",
+  "coverage_notes": [
+    "部分候选原文无法取得，已放弃报道，不能据此判断该板块没有重要事件。"
+  ]
+}

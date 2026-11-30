@@ -1,0 +1,166 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-30",
+  "title": "2026-11-30 科技",
+  "summary": "本期收录1条新闻。",
+  "highlights": [
+    "长征六号丙一箭四星发射成功"
+  ],
+  "window_start": "2026-11-29T12:00:00+08:00",
+  "window_end": "2026-11-30T12:00:00+08:00",
+  "generated_at": "2026-11-30T12:02:41.082231+08:00",
+  "sources": [
+    {
+      "id": "s78",
+      "url": "https://finance.sina.com.cn/roll/2026-11-29/doc-inkakuah8601167.shtml?froms=ggmp",
+      "title": "一箭四星 长征六号丙遥三运载火箭发射成功",
+      "published_at": "2026-11-29T14:34:12+08:00"
+    },
+    {
+      "id": "s81",
+      "url": "https://news.china.com/socialgd/10000169/20261129/49917322.html",
+      "title": "我国成功发射一箭四星 长征六号丙遥三任务圆满",
+      "published_at": null
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "name": "人工智能",
+      "empty_reason": "候选消息未达到证据核验标准。",
+      "articles": []
+    },
+    {
+      "id": "space",
+      "name": "航天宇航",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "长征六号丙|成功发射|天基云技术验证01/02星等四星",
+          "title": "长征六号丙一箭四星发射成功",
+          "summary": "11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心将天基云技术验证01/02星、中科卫星12/13星共4颗卫星送入预定轨道，任务成功，为长征系列第683次飞行。据中新社报道，中科卫星12/13星由银河航天研制，为亚米级智能SAR卫星，也是“太空云”生态第二批次入轨卫星。",
+          "published_at": "2026-11-29T14:34:12+08:00",
+          "follow_up": false,
+          "new_facts": "长征六号丙遥三运载火箭一箭四星发射成功，中科卫星12星、13星为银河航天研制的智能SAR卫星，并属于“太空云”生态第二批次入轨卫星，将开展在轨组网互联验证。",
+          "verification": "single_source",
+          "importance": "重要",
+          "reliability": "B",
+          "entities": [
+            "长征六号丙运载火箭",
+            "天基云技术验证01星",
+            "天基云技术验证02星",
+            "中科卫星12星",
+            "中科卫星13星",
+            "银河航天"
+          ],
+          "limitations": "发射发生在11月29日11时53分，早于本期窗口起点约7分钟；中新社稿于当日14时33分发布，属窗口内的新披露。中科卫星12/13星研制细节、“太空云”组网安排及三平测发模式、新工位等信息仅见于中新社一篇稿件，未取得发射方或研制方的正式公告原文；新华社稿仅确认发射与入轨，未涉及这些细节，故按单源报道处理。卫星的亚米级分辨率与毫米级形变监测为研制方口径，未经独立验证。",
+          "facts": [
+            {
+              "kind": "fact",
+              "text": "北京时间11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证01星、02星及中科卫星12星、13星共4颗卫星送入预定轨道，飞行试验任务成功，这是长征系列运载火箭第683次飞行。",
+              "verification": "single_source",
+              "evidence": [
+                {
+                  "source_id": "s78",
+                  "quote": "北京时间11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证01星、02星，中科卫星12星、13星共4颗卫星送入预定轨道，飞行试验任务取得圆满成功。"
+                },
+                {
+                  "source_id": "s81",
+                  "quote": "11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，成功将天基云技术验证01星、02星以及中科卫星12星、13星共4颗卫星送入预定轨道。"
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "据中新社报道，中科卫星12星、13星由商业航天公司银河航天研制，为智能SAR卫星，整星最高分辨率达到亚米级，可实现毫米级地质形变监测、SAR图像在轨预处理与智能解译，服务自然资源、农业农村、应急防灾、水利建设等领域。",
+              "verification": "single_source",
+              "evidence": [
+                {
+                  "source_id": "s78",
+                  "quote": "其中，中科卫星12星、13星是商业航天公司银河航天承担研制的智能SAR(合成孔径雷达)卫星，整星最高分辨率达到亚米级，可实现毫米级地质形变监测。"
+                },
+                {
+                  "source_id": "s78",
+                  "quote": "卫星还能实现SAR图像在轨预处理、智能解译、特征提取、冗余滤除、压缩编码等全链路闭环处理。卫星将为自然资源、农业农村、应急防灾、水利建设、城市规划等领域提供有力的SAR遥感数据支持。"
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "报道称，这两颗卫星是中国科学院空天信息创新研究院“太空云”生态第二批次入轨卫星，入轨后将与其他“太空云”卫星进行在轨组网互联，并开展技术体制与应用示范验证。",
+              "verification": "single_source",
+              "evidence": [
+                {
+                  "source_id": "s78",
+                  "quote": "这两颗卫星还是中国科学院空天信息创新研究院“太空云”生态第二批次入轨卫星。基于“太空云”卫星引接规范和通信载荷，入轨后这两颗卫星将与其他“太空云”卫星进行在轨组网互联，并开展技术体制与应用示范验证，实现从“功能单星”向“智能星云”的技术创新。"
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "长征六号丙是中国新一代两级液体运载火箭，500公里太阳同步轨道运载能力约2.4吨；本次任务首次采用三平测发模式、首次在新工位执行发射，也是该型火箭第3次发射。",
+              "verification": "single_source",
+              "evidence": [
+                {
+                  "source_id": "s78",
+                  "quote": "长征六号丙运载火箭是中国新一代两级液体运载火箭，具备发射多种类型、不同轨道要求卫星的能力，可实施一箭单星或多星发射，500公里太阳同步轨道运载能力约2.4吨。本次任务是该型火箭首次采用三平测发模式、首次在新工位执行发射任务。"
+                },
+                {
+                  "source_id": "s78",
+                  "quote": "这次任务是长征六号丙运载火箭第3次发射，也是长征系列运载火箭的第683次飞行。"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Long March 6C launches four satellites in successful flight",
+            "sentences": [
+              {
+                "en": "At 11:53 on November 29 Beijing time, the Long March 6C Y3 carrier rocket lifted off from the Taiyuan Satellite Launch Center and sent four satellites—the Tianji Cloud Technology Verification 01 and 02 satellites and the Zhongke Satellite 12 and 13 satellites—into their planned orbits; the flight test mission was successful, marking the 683rd flight of the Long March series of carrier rockets.",
+                "zh": "北京时间11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证01星、02星及中科卫星12星、13星共4颗卫星送入预定轨道，飞行试验任务成功，这是长征系列运载火箭第683次飞行。"
+              },
+              {
+                "en": "According to China News Service, the Zhongke Satellite 12 and 13 satellites were developed by the commercial space company GalaxySpace and are intelligent SAR satellites, with a maximum whole-satellite resolution at the sub-meter level, capable of millimeter-level geological deformation monitoring, on-orbit preprocessing and intelligent interpretation of SAR images, and serving fields such as natural resources, agriculture and rural affairs, emergency disaster prevention, and water conservancy construction.",
+                "zh": "据中新社报道，中科卫星12星、13星由商业航天公司银河航天研制，为智能SAR卫星，整星最高分辨率达到亚米级，可实现毫米级地质形变监测、SAR图像在轨预处理与智能解译，服务自然资源、农业农村、应急防灾、水利建设等领域。"
+              },
+              {
+                "en": "The report said that these two satellites are the second batch of in-orbit satellites in the 'Space Cloud' ecosystem of the Aerospace Information Research Institute, Chinese Academy of Sciences, and that after entering orbit they will conduct on-orbit networking and interconnection with other 'Space Cloud' satellites and carry out technical architecture and application demonstration verification.",
+                "zh": "报道称，这两颗卫星是中国科学院空天信息创新研究院“太空云”生态第二批次入轨卫星，入轨后将与其他“太空云”卫星进行在轨组网互联，并开展技术体制与应用示范验证。"
+              },
+              {
+                "en": "The Long March 6C is China's new-generation two-stage liquid carrier rocket with a payload capacity of about 2.4 tonnes to a 500-kilometer sun-synchronous orbit; this mission adopted the three-horizontal test-and-launch mode for the first time and was the first launch from a new pad, and it was also the third launch of this rocket model.",
+                "zh": "长征六号丙是中国新一代两级液体运载火箭，500公里太阳同步轨道运载能力约2.4吨；本次任务首次采用三平测发模式、首次在新工位执行发射，也是该型火箭第3次发射。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "name": "硬件",
+      "empty_reason": "候选消息未达到证据核验标准。",
+      "articles": []
+    },
+    {
+      "id": "digital",
+      "name": "数码",
+      "empty_reason": "候选消息未达到证据核验标准。",
+      "articles": []
+    },
+    {
+      "id": "communications",
+      "name": "信息与通信",
+      "empty_reason": "候选消息未达到证据核验标准。",
+      "articles": []
+    }
+  ],
+  "edition": "technology",
+  "coverage_notes": [
+    "人工智能的部分资料检索未完成，本期覆盖受限。",
+    "航天宇航的部分资料检索未完成，本期覆盖受限。",
+    "硬件的部分资料检索未完成，本期覆盖受限。",
+    "数码的部分资料检索未完成，本期覆盖受限。",
+    "信息与通信的部分资料检索未完成，本期覆盖受限。"
+  ]
+}

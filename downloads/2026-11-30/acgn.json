@@ -1,0 +1,207 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-30",
+  "title": "2026-11-30 ACGN",
+  "summary": "本期ACGN日报收录两条：Gematsu周发售列表显示Switch 2版《怪物猎人：荒野》本周发售；自由时报报道Steam就含台湾旗帜游戏的中国上架问题向开发者提供三种处理方案，并在玩家社区引发讨论。",
+  "highlights": [
+    "Switch 2版《怪物猎人：荒野》列入Gematsu本周日本发售列表，以游戏钥匙卡形式全球发售。",
+    "开发者称含台湾旗帜的游戏无法在中国Steam上架，Steam提供双版本、替换素材或区域封锁三种方案。"
+  ],
+  "window_start": "2026-11-29T12:00:00+08:00",
+  "window_end": "2026-11-30T12:00:00+08:00",
+  "generated_at": "2026-11-30T12:17:10.196269+08:00",
+  "sources": [
+    {
+      "id": "s17",
+      "url": "https://gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more",
+      "title": "This Week’s Japanese Game Releases: Dragon Quest Monsters: The Withered World, Monster Hunter Wilds for Switch 2, more - Gematsu",
+      "published_at": "2026-11-29T19:09:21+00:00"
+    },
+    {
+      "id": "s29",
+      "url": "https://3c.ltn.com.tw/news/68478",
+      "title": "遊戲裡有台灣旗幟就不能上架中國！Steam主動提供三種方案引爆討論",
+      "published_at": "2026-11-30T10:10:00+08:00"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gacha",
+      "name": "二游",
+      "empty_reason": "候选消息未达到证据核验标准。",
+      "articles": []
+    },
+    {
+      "id": "games",
+      "name": "其他热门新作",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "Monster Hunter Wilds|发售|Nintendo Switch 2版",
+          "title": "Switch 2版《怪物猎人：荒野》列入本周日本发售列表",
+          "summary": "Gematsu 11月29日周发售列表显示，Switch 2版《怪物猎人：荒野》本周以游戏钥匙卡形式全球发售，是该周日本发售亮点之一。",
+          "published_at": "2026-11-30T03:09:21+08:00",
+          "follow_up": false,
+          "new_facts": "Switch 2版《怪物猎人：荒野》以游戏钥匙卡形式列入本周日本发售阵容并全球发售。",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "据Gematsu 11月29日发布的日本周发售列表，Switch 2版《怪物猎人：荒野》本周以游戏钥匙卡形式在全球发售。",
+              "evidence": [
+                {
+                  "source_id": "s17",
+                  "quote": "Monster Hunter Wilds ( Switch 2 ) – Game-key card. Launching worldwide."
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "Gematsu将这款Switch 2版列为当周日本游戏发售阵容的重点之一。",
+              "evidence": [
+                {
+                  "source_id": "s17",
+                  "quote": "are the highlights of this week’s Japanese video game releases."
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            }
+          ],
+          "importance": "重要",
+          "reliability": "B",
+          "entities": [
+            "Monster Hunter Wilds",
+            "Nintendo Switch 2"
+          ],
+          "limitations": "来源为Gematsu周发售列表，未列出Switch 2版的具体发售日期，也未提供游戏内容或版本细节。",
+          "bilingual": {
+            "title_en": "Switch 2 Version of Monster Hunter Wilds Listed in This Week's Japan Release Lineup",
+            "sentences": [
+              {
+                "en": "According to the weekly Japanese release list published by Gematsu on November 29, the Switch 2 version of Monster Hunter Wilds is being released worldwide this week as a game key card.",
+                "zh": "据Gematsu 11月29日发布的日本周发售列表，Switch 2版《怪物猎人：荒野》本周以游戏钥匙卡形式在全球发售。"
+              },
+              {
+                "en": "Gematsu listed this Switch 2 version as one of the highlights of that week's Japanese game release lineup.",
+                "zh": "Gematsu将这款Switch 2版列为当周日本游戏发售阵容的重点之一。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "game-community",
+      "name": "热门游戏事件与热梗",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "Steam|提供|含台湾旗帜游戏上架中国方案",
+          "title": "Steam向开发者提供三种方案处理含台湾旗帜游戏上架中国问题",
+          "summary": "自由时报报道，开发者ChaoStar称其足球经营游戏因含台湾旗帜无法在中国Steam发布，Steam提供双版本、替换素材或区域封锁三种方案；开发者倾向区域封锁，玩家讨论有限。",
+          "published_at": "2026-11-30T10:10:00+08:00",
+          "follow_up": false,
+          "new_facts": "开发者ChaoStar称含台湾旗帜的游戏无法在中国Steam上架，Steam提供三种处理方案；开发者倾向区域封锁中国。",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "据自由时报11月30日报道，开发者ChaoStar在社群发帖称，其足球经营模拟游戏《Simple Football League Manager》因出现台湾旗帜，被阻止在中国Steam发布。",
+              "evidence": [
+                {
+                  "source_id": "s29",
+                  "quote": "該名開發者 ChaoStar 在社群指出，自己打造的「Simple Football League Manager」足球經營模擬遊戲，出現台灣國旗因而被阻止程式在中國發布"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "报道转述Steam官方的三种处理方式：为游戏制作中国版与世界版两个版本，中国版不含台湾旗帜；移除或替换相关素材；保留内容但对中国区域封锁。Steam表示可协助设定。",
+              "evidence": [
+                {
+                  "source_id": "s29",
+                  "quote": "第一個是針對遊戲製作兩個版本，一個給中國但不含台灣旗幟，另一個給世界其他地區並保留旗幟，Steam 表示可以協助設定；第二個選項則是移除相關素材或以其他素材替代。"
+                },
+                {
+                  "source_id": "s29",
+                  "quote": "第三個選項為保留內容不變，但套用區域封鎖擋掉中國，Steam 同樣可以協助設定。"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "ChaoStar表示倾向第三种方案，并称这是其首款游戏、出于热情的专案，原本没有设定销售预期。",
+              "evidence": [
+                {
+                  "source_id": "s29",
+                  "quote": "而當時正在台灣度假的 ChaoStar 指出，傾向於選擇第三個方案，並直言這是自己第一款遊戲、百分之百出於熱情的專案，本來就沒有設定銷售預期。"
+                }
+              ],
+              "kind": "fact",
+              "verification": "single_source"
+            },
+            {
+              "text": "报道摘录的玩家讨论中，有人担心选择前两种方案而原帖仍存会引发中国论坛争议，也有人以“良知”和“钱包”的取舍评价方案选择。",
+              "evidence": [
+                {
+                  "source_id": "s29",
+                  "quote": "其中有玩家點出，若是選擇第一個或第二個方案同時這篇貼文依舊存在，只要有玩家把貼文放到中國論壇就會引發爆炸。更有玩家直言「我的良知說選 C，但我的錢包說選 B」，也有玩家認為選擇第二個方案就是讓中國決定全世界。"
+                }
+              ],
+              "kind": "community",
+              "verification": "single_source"
+            }
+          ],
+          "importance": "重要",
+          "reliability": "B",
+          "entities": [
+            "Steam",
+            "ChaoStar"
+          ],
+          "limitations": "自由时报的报道基于开发者社群帖文和Steam回复的转述，未直接提供原帖或Steam官方公告；玩家讨论仅为报道摘录的个体观点，不能代表社区共识。",
+          "bilingual": {
+            "title_en": "Steam Offers Developers Three Options for Handling China Release of Game Featuring Taiwan Flag",
+            "sentences": [
+              {
+                "en": "According to a November 30 report by Liberty Times, developer ChaoStar posted in an online community that the release of their football management simulation game \"Simple Football League Manager\" on Steam in China was blocked because it featured the Taiwan flag.",
+                "zh": "据自由时报11月30日报道，开发者ChaoStar在社群发帖称，其足球经营模拟游戏《Simple Football League Manager》因出现台湾旗帜，被阻止在中国Steam发布。"
+              },
+              {
+                "en": "The report relayed Steam's three handling options: create two versions of the game, a China version and a global version, with the China version not including the Taiwan flag; remove or replace the relevant material; or retain the content but block it in the China region.",
+                "zh": "报道转述Steam官方的三种处理方式：为游戏制作中国版与世界版两个版本，中国版不含台湾旗帜；移除或替换相关素材；保留内容但对中国区域封锁。"
+              },
+              {
+                "en": "Steam said it could assist with the setup.",
+                "zh": "Steam表示可协助设定。"
+              },
+              {
+                "en": "ChaoStar said they preferred the third option and stated that this was their first game, a passion project for which they had originally set no sales expectations.",
+                "zh": "ChaoStar表示倾向第三种方案，并称这是其首款游戏、出于热情的专案，原本没有设定销售预期。"
+              },
+              {
+                "en": "In the player discussions excerpted in the report, some worried that choosing the first two options while the original post remained would trigger controversy on Chinese forums, while others assessed the choice among the options as a trade-off between \"conscience\" and \"wallet.\"",
+                "zh": "报道摘录的玩家讨论中，有人担心选择前两种方案而原帖仍存会引发中国论坛争议，也有人以“良知”和“钱包”的取舍评价方案选择。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "acgn-community",
+      "name": "其他 ACGN 事件与社区热点",
+      "empty_reason": "候选消息未达到证据核验标准。",
+      "articles": []
+    }
+  ],
+  "edition": "acgn",
+  "coverage_notes": [
+    "二游的部分资料检索未完成，本期覆盖受限。",
+    "其他热门新作的部分资料检索未完成，本期覆盖受限。",
+    "热门游戏事件与热梗的部分资料检索未完成，本期覆盖受限。",
+    "其他 ACGN 事件与社区热点的部分资料检索未完成，本期覆盖受限。",
+    "部分候选原文无法取得，已放弃报道，不能据此判断该板块没有重要事件。"
+  ]
+}
