@@ -1,0 +1,1195 @@
+{
+  "title": "政治日报：金正恩访华、美参院领导层选举与俄乌战事",
+  "summary": "本期政治版覆盖中国、美国、欧洲、俄乌、中东、南美、非洲和其他地区。重点包括金正恩抵京开始国事访问、美国参议院民主党推选舒默为多数党领袖、俄军白天袭击乌克兰，以及联合国关于以黎冲突的战争罪报告。",
+  "highlights": [
+    "金正恩抵京开始首次国事访问，习近平在人民大会堂与其会谈约两小时",
+    "美国参议院民主党人推选舒默为多数党领袖；众院通过BAAJA许可改革法案",
+    "俄军白天袭击乌克兰，基辅5死，切尔卡瑟大桥受损",
+    "联合国报告称以黎冲突双方均可能犯战争罪；约旦河西岸两座教堂遭纵火",
+    "印度下院通过选区重划法案；巴新议会否决批准布干维尔公投结果"
+  ],
+  "coverage_notes": [
+    "卫报各RSS、英国FCDO Atom、巴西通讯社索引未能读取；AP部分稿件返回403。",
+    "南美仅保留有明确日程的巴西公共安全修正案；卢拉财政方案因单一来源且与同源报道集中，本期未刊。",
+    "多条为单一来源B级稿，正文已标注不确定性；图片因授权不明全部省略。",
+    "白宫、欧盟委员会页面无具体时刻，采用同日其他来源锚定；RNZ仅作互证且晚于窗口收口。"
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "朝鲜劳动党总书记、国务委员长金正恩抵达北京",
+      "url": "https://www.news.cn/20261201/28b85b21d074483fa5c862b5db518edb/c.html",
+      "published_at": "2026-12-01T14:13:46+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "2026年12月1日外交部发言人毛宁主持例行记者会",
+      "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261201_12070860.shtml",
+      "published_at": "2026-12-01T17:33:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Xi Jinping and Kim Jong Un meet for talks during first China state visit",
+      "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288",
+      "published_at": "2026-12-01T22:39:00+11:00"
+    },
+    {
+      "id": "s4",
+      "title": "Democrats select Chuck Schumer as US Senate majority leader",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o",
+      "published_at": "2026-12-01T17:29:24+00:00"
+    },
+    {
+      "id": "s5",
+      "title": "Senate Democrats re-elect Chuck Schumer as leader after blowout election wins",
+      "url": "https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891/",
+      "published_at": "2026-12-01T05:00:00-05:00"
+    },
+    {
+      "id": "s6",
+      "title": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+      "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+      "published_at": "2026-12-01T17:56:00-05:00"
+    },
+    {
+      "id": "s7",
+      "title": "“Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President Trump’s Desk",
+      "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
+      "published_at": null
+    },
+    {
+      "id": "s8",
+      "title": "Spain's vote-winner Feijóo vows to govern but not cling to power at all costs",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo",
+      "published_at": "2026-12-01T15:36:57+00:00"
+    },
+    {
+      "id": "s9",
+      "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo",
+      "published_at": "2026-12-01T16:25:14+00:00"
+    },
+    {
+      "id": "s10",
+      "title": "Commission concludes that Cyprus is ready to fully integrate into the Schengen Area",
+      "url": "https://cyprus.representation.ec.europa.eu/news/commission-concludes-cyprus-ready-fully-integrate-schengen-area-2026-12-01_en",
+      "published_at": null
+    },
+    {
+      "id": "s11",
+      "title": "European Commission confirms the readiness of the Republic of Cyprus for full integration into the Schengen area",
+      "url": "https://www.gov.cy/en/foreign-policy/european-commission-confirms-the-readiness-of-the-republic-of-cyprus-for-full-integration-into-the-schengen-area/",
+      "published_at": "2026-12-01T17:01:00+02:00"
+    },
+    {
+      "id": "s12",
+      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo",
+      "published_at": "2026-12-01T15:58:01+00:00"
+    },
+    {
+      "id": "s13",
+      "title": "Russian day-time missile strikes on Kyiv kill at least five",
+      "url": "https://www.channelnewsasia.com/world/russia-ukraine-missile-strikes-kill-five-zelenskyy-kyiv-6597116",
+      "published_at": "2026-12-02T02:27:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+      "url": "https://news.un.org/en/story/2026/12/1168906",
+      "published_at": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "id": "s15",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+      "published_at": "2026-12-01T17:47:29+00:00"
+    },
+    {
+      "id": "s16",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+      "published_at": "2026-12-01T13:46:27+00:00"
+    },
+    {
+      "id": "s17",
+      "title": "World News in Brief: Guterres condemns West Bank church attacks...",
+      "url": "https://news.un.org/en/story/2026/12/1168914",
+      "published_at": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "id": "s18",
+      "title": "Alcolumbre marca promulgação da PEC da Segurança Pública para quinta-feira (3)",
+      "url": "https://cbn.globo.com/politica/noticia/2026/12/01/alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica-para-quinta-feira-3.ghtml",
+      "published_at": "2026-12-01T17:32:00-03:00"
+    },
+    {
+      "id": "s19",
+      "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko",
+      "published_at": "2026-12-01T16:54:50+00:00"
+    },
+    {
+      "id": "s20",
+      "title": "Modi government's bills to expand parliament clear first hurdle",
+      "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o",
+      "published_at": "2026-12-01T13:35:54+00:00"
+    },
+    {
+      "id": "s21",
+      "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
+      "published_at": "2026-12-02T00:12:00+05:30"
+    },
+    {
+      "id": "s22",
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
+      "published_at": "2026-12-01T22:32:29+00:00"
+    },
+    {
+      "id": "s23",
+      "title": "Fiscalía presentó acusación contra 564 cabecillas y pandilleros de la estructura Barrio 18 sureños y revolucionarios por 14,497 imputaciones",
+      "url": "https://www.fiscalia.gob.sv/fiscalia-presento-acusacion-contra-564-cabecillas-y-pandilleros-de-la-estructura-barrio-18-surenos-y-revolucionarios-por-14497-imputaciones-por-crimenes-cometidos-entre-2012-y-2026/",
+      "published_at": null
+    },
+    {
+      "id": "s24",
+      "title": "Papua New Guinea rejects Bougainville's bid to become world's newest country",
+      "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306",
+      "published_at": "2026-12-02T13:34:00+11:00"
+    },
+    {
+      "id": "s25",
+      "title": "PNG MPs reject ratification of Bougainville independence vote",
+      "url": "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote",
+      "published_at": "2026-12-02T17:09:00+13:00"
+    }
+  ],
+  "sections": [
+    {
+      "id": "politics-china",
+      "name": "中国",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "china-kim-jong-un-state-visit-2026",
+          "title": "金正恩抵京开始国事访问 习近平在人民大会堂与其会谈",
+          "summary": "金正恩12月1日抵京开始国事访问，习近平在人民大会堂迎接并会谈约两小时，双方就务实合作和双边关系表态。",
+          "published_at": "2026-12-01T14:13:46+08:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "金正恩12月1日抵京；习近平在人民大会堂会谈约两小时；双方就务实合作和双边关系表态。",
+          "facts": [
+            {
+              "text": "新华社12月1日报道，应中共中央总书记、国家主席习近平邀请，朝鲜劳动党总书记、国务委员长金正恩当日抵达北京，开始对中国进行国事访问。新华社于14时13分发布消息，未披露访问日程和随行人员。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "12月1日，应中共中央总书记、中华人民共和国主席习近平邀请对中国进行国事访问的朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩抵达北京。"
+                }
+              ]
+            },
+            {
+              "text": "外交部发言人毛宁当日在例行记者会上说，习近平总书记将同金正恩总书记举行会谈，就共同关心的问题交换意见，还将举行欢迎仪式和欢迎宴会，并表示两党两国最高领导人经常见面、加强战略沟通。对于中方是否愿安排朝美领导人会晤，她表示，中方支持一切有利于维护地区和平稳定、推进半岛问题政治解决的努力。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "习近平总书记将同金正恩总书记举行会谈，就共同关心的问题交换意见，还将举行欢迎仪式和欢迎宴会。"
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "中方支持一切有利于维护地区和平稳定、推进半岛问题政治解决的努力。"
+                }
+              ]
+            },
+            {
+              "text": "据澳大利亚广播公司12月1日晚援引中国中央电视台报道，习近平在人民大会堂迎接金正恩，中方举行欢迎仪式，随后两人会谈约两小时。习近平称，双方应挖掘务实合作潜力，推进跨境基础设施项目以及人员和货物往来，并称中国党和政府对中朝传统友谊的高度重视“不会改变”；金正恩称，加强同中国的关系是“最坚定的战略选择”。报道称，这是金正恩2018年以来第七次访华、也是他首次国事访问；中国上一次接待朝鲜国事访问是1982年金日成来访。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "Chinese state broadcaster CCTV said that Chinese leader Xi Jinping greeted Mr Kim at the Great Hall of the People before both leaders held talks for about two hours."
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "unlock the potential for practical cooperation"
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "While it is Mr Kim's seventh visit to China since 2018, it is his first state visit."
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Kim Jong Un arrives in Beijing on state visit as Xi holds talks at Great Hall",
+            "paragraphs": [
+              "Xinhua reported on 1 December that Kim Jong Un, general secretary of the Workers' Party of Korea and chairman of the State Affairs Commission, arrived in Beijing that day to begin a state visit at the invitation of Xi Jinping, general secretary of the Communist Party of China Central Committee and Chinese president. Xinhua published the report at 14:13 and did not disclose the itinerary or the delegation.",
+              "Foreign ministry spokesperson Mao Ning told a regular press conference the same day that Xi would hold talks with Kim on issues of common concern and would host a welcome ceremony and banquet, and said the two leaders meet frequently and strengthen strategic communication. Asked whether China would arrange a meeting between the leaders of North Korea and the United States, she said China supports all efforts conducive to regional peace and stability and to a political settlement of the Korean Peninsula issue.",
+              "ABC reported late on 1 December, citing China Central Television, that Xi greeted Kim at the Great Hall of the People, that China held a welcome ceremony, and that the two then held talks for about two hours. Xi said the two sides should unlock the potential for practical cooperation, including cross-border infrastructure projects and the movement of people and goods, and that the Chinese party and government's emphasis on traditional friendship 'will not change'; Kim called strengthening ties with China his 'most steadfast strategic choice'. ABC said it was Kim's seventh visit to China since 2018 but his first state visit, and that China last hosted a North Korean state visit in 1982, when Kim Il Sung travelled to Beijing."
+            ]
+          }
+        },
+        {
+          "event_key": "china-visa-free-extension-49-countries",
+          "title": "中国将对法国等49国单方面免签延长至2028年底",
+          "summary": "外交部12月1日宣布，将法国等49国单方面免签延长至2028年12月31日，具体条件待领事司和驻外使领馆公布。",
+          "published_at": "2026-12-01T17:33:00+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "follow_up": true,
+          "new_facts": "免签延长至2028年12月31日，覆盖法国等49国；具体条件待公布。",
+          "facts": [
+            {
+              "text": "外交部发言人毛宁12月1日在例行记者会上宣布，为进一步扩大高水平对外开放、持续便利中外人员往来，中方决定将对法国等49个国家单方面免签政策延长至2028年12月31日。她在回答新华社记者提问时作出上述表示；记者在提问中说，该政策将于今年年底到期。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "中方决定将对法国等49国单方面免签政策延长至2028年12月31日。"
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "中方对有关国家的单方面免签政策将于今年年底到期。"
+                }
+              ]
+            },
+            {
+              "text": "毛宁表示，具体信息可关注外交部领事司和中国驻外使领馆发布的内容。记者会未说明适用的入境事由、停留期限和适用口岸等条件，也未公布49国完整名单。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "具体信息请关注外交部领事司和中国驻外使领馆发布的信息。"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "China to extend visa-free entry for 49 countries, including France, through end-2028",
+            "paragraphs": [
+              "Foreign ministry spokesperson Mao Ning announced at a regular press conference on 1 December that, to further open up and facilitate people-to-people exchanges, China has decided to extend its unilateral visa-free policy for 49 countries including France until 31 December 2028. She was responding to a Xinhua reporter, who said in the question that the policy was due to expire at the end of this year.",
+              "Mao said detailed information would be released by the foreign ministry's consular department and Chinese embassies and consulates. The briefing did not specify eligible purposes of entry, length of stay or applicable ports, and did not publish the full list of 49 countries."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "name": "美国",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "us-house-baaja-permitting-reform-2026",
+          "title": "美众院通过BAAJA许可改革法案 送交特朗普签署",
+          "summary": "众院12月1日以249比176通过BAAJA许可改革法案，参院上月已通过，法案送交特朗普。",
+          "published_at": "2026-12-02T06:56:00+08:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "众院249比176通过BAAJA；参院62比33；法案送交特朗普。",
+          "facts": [
+            {
+              "text": "美国众议院12月1日表决通过《2026年两党美国可负担性与就业法案》（BAAJA），送交总统特朗普。据NBC新闻报道，投票结果为249票赞成、176票反对，其中202名共和党人、46名民主党人和1名独立议员投赞成票。参议院上月已以62票对33票通过该案，14名民主党参议员与除两人外的全体共和党人支持。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "The vote was 249-176 — with 202 Republicans, 46 Democrats and one independent voting to pass the legislation."
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "passed the Senate last month by a vote of 62-33"
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "Fourteen Democratic senators joined all but two Republicans to support it."
+                }
+              ]
+            },
+            {
+              "text": "法案旨在简化能源与基础设施项目的联邦许可程序，为联邦审查设定时限、限制诉讼造成的拖延，并要求数据中心自行承担为其供电所需的新增发电和输电成本。白宫管理和预算办公室在表决前称，法案将“消除建设我国所需基础设施的重大障碍”，政府“强烈支持”。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "remove major obstacles to building the infrastructure we need in this country"
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "The Administration strongly supports"
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "impose tight deadlines"
+                }
+              ]
+            },
+            {
+              "text": "众议院民主党领袖杰弗里斯与领导层在声明中表示反对，称法案“掏空《国家环境政策法》、损害部落主权、取消司法审查”，且未在法律中保证增加低碳能源产能的项目得以落实。报道称，部分环保与部落团体在表决前动员反对，未能阻止法案通过。特朗普称，“许多人说这是数十年来最重要的两党胜利”。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "guts the National Environmental Policy Act, undermines tribal sovereignty, eliminates judicial review"
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "The package overcame a late push by activists to kill it"
+                },
+                {
+                  "source_id": "s7",
+                  "quote": "Many are saying that this is the Most Significant Bipartisan Victory in decades!"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "US House passes BAAJA permitting reform, sends bill to Trump",
+            "paragraphs": [
+              "The US House voted on 1 December to pass the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), sending it to President Donald Trump. NBC News reported the vote was 249-176, with 202 Republicans, 46 Democrats and one independent in favour. The Senate passed the bill last month 62-33, with 14 Democratic senators joining all but two Republicans.",
+              "The bill aims to simplify federal permitting for energy and infrastructure projects, set deadlines for federal reviews, curb litigation delays, and require data centres to pay for the new generation and transmission capacity they need. In a statement before the vote, the White House Office of Management and Budget said the bill would 'remove major obstacles to building the infrastructure we need in this country' and that the administration 'strongly supports' it.",
+              "House Minority Leader Hakeem Jeffries and his leadership team said in a statement that they opposed the bill, saying it 'guts the National Environmental Policy Act, undermines tribal sovereignty, eliminates judicial review' and fails to guarantee in law that projects increasing low-carbon capacity go ahead. Some environmental and tribal groups mobilised against the bill before the vote but could not stop it, the report said. Trump said 'many are saying that this is the most significant bipartisan victory in decades'."
+            ]
+          }
+        },
+        {
+          "event_key": "us-senate-schumer-majority-leader",
+          "title": "舒默击败范霍伦 将出任美国参议院多数党领袖",
+          "summary": "参议院民主党人12月1日以38比12推选舒默为多数党领袖，他击败范霍伦；民主党新一届握56比44多数。",
+          "published_at": "2026-12-02T01:29:24+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": false,
+          "new_facts": "舒默以38比12赢得党内秘密投票；民主党新一届56比44多数；范霍伦挑战失败。",
+          "facts": [
+            {
+              "text": "美国参议院民主党人12月1日上午举行闭门投票，推选查克·舒默在民主党明年接管参议院后出任多数党领袖，击败马里兰州参议员克里斯·范霍伦的挑战。据NBC新闻报道，党内秘密投票结果为38票对12票。舒默自2017年起担任参议院民主党领袖，新一届国会会期自2027年1月3日开始。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "chose Sen. Chuck Schumer, D-N.Y., to be Senate majority leader for the next two years"
+                },
+                {
+                  "source_id": "s5",
+                  "quote": "The secret ballot vote was 38-12, two sources inside the room told NBC News."
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "Schumer will lead the Senate into 3 January, when the next congressional term begins"
+                }
+              ]
+            },
+            {
+              "text": "民主党在中期选举中翻转9个共和党参议院席位，新一届将拥有56比44的多数，为17年来最大优势。范霍伦主张，选民已选出数十名新议员，民主党需要新的领导层。投票后两人并肩对记者简短发言，舒默称“我们能做的最重要的事情之一就是团结”。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "after winning a 56-44 majority"
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "Democrats flipped nine Republican Senate seats."
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "One of the most important things we can do is unify"
+                }
+              ]
+            },
+            {
+              "text": "总统特朗普对舒默当选表示支持，称“他做得很好，我认为他当之无愧”，并表示预期在医疗等问题上与民主党达成交易，同时保留否决权。众议院民主党人已提名哈基姆·杰弗里斯为领袖，他将有望成为首位黑人众议长。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "He did a good job, and I think he deserves it"
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "power of veto"
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "setting him on the path to become the first black lawmaker to be Speaker of the House."
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Schumer defeats Van Hollen to become US Senate majority leader",
+            "paragraphs": [
+              "US Senate Democrats voted behind closed doors on the morning of 1 December to make Chuck Schumer majority leader when the party takes control of the chamber next year, defeating a challenge from Maryland Senator Chris Van Hollen. NBC News reported the secret ballot was 38-12. Schumer has led Senate Democrats since 2017; the new congressional term begins on 3 January 2027.",
+              "Democrats flipped nine Republican Senate seats in the midterms and will hold a 56-44 majority, their largest in 17 years. Van Hollen argued that voters had elected dozens of new members and that Democrats needed new leadership. After the vote the two men stood side by side and spoke briefly to reporters; Schumer said 'one of the most important things we can do is unify'.",
+              "President Donald Trump was supportive, saying 'he did a good job, and I think he deserves it', and said he expected to make deals with Democrats, particularly on healthcare, while keeping the veto. House Democrats have nominated Hakeem Jeffries as their leader, putting him on course to become the first black Speaker of the House."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "politics-europe",
+      "name": "欧洲",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "spain-feijoo-government-formation",
+          "title": "西班牙人民党胜选 费霍称要执政但不会不惜代价抓住权力",
+          "summary": "西班牙人民党胜选后，费霍12月1日对党内表态，称要组建稳定政府；人民党132席，需与Vox等谈判。",
+          "published_at": "2026-12-01T23:36:57+08:00",
+          "importance": "重大",
+          "reliability": "B",
+          "verification": "single_source",
+          "follow_up": true,
+          "new_facts": "费霍12月1日表态；人民党132席、社工党116席、Vox52席；桑切斯11月30日辞去党魁和议员。",
+          "facts": [
+            {
+              "text": "西班牙人民党在11月29日提前大选中获胜后，党魁阿尔韦托·努涅斯·费霍12月1日对党内表示，要把选举胜利转化为“一个稳定的政府，目标是执政，而不是不惜一切代价抓住权力”。他没有提及可能决定组阁成败的极右翼政党Vox。",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "a stable government whose objective is to govern and not hold on at all costs"
+                }
+              ]
+            },
+            {
+              "text": "人民党获132席，即将卸任的社工党获116席，Vox获52席。人民党距单独多数仍有差距，Vox领袖圣地亚哥·阿巴斯卡尔已表示将推动本党基本主张，包括“西班牙人优先”、减税和被称为“再移民”的驱逐移民政策。阿巴斯卡尔称，两人已通电话，但通话仅止于相互祝贺；费霍则表示，任何协议都须符合西班牙宪法和欧盟条约。",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "finishing with 132 seats. The Socialists came second with 116 and Vox won 52"
+                },
+                {
+                  "source_id": "s8",
+                  "quote": "the Vox leader says their call was limited to offering each other congratulations"
+                },
+                {
+                  "source_id": "s8",
+                  "quote": "any deal would have to comply with the Spanish constitution and EU treaties"
+                }
+              ]
+            },
+            {
+              "text": "即将卸任的首相佩德罗·桑切斯11月30日辞去社工党领袖和议员职务。BBC报道称，费霍“不抓住权力不放”的说法看似针对桑切斯政府——社工党政府过去三年依赖与分离主义政党的联合协议。北约秘书长马克·吕特12月1日表示，他已向费霍发去信息，期待与其合作。",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "an apparent barb directed towards outgoing Prime Minister Pedro Sánchez"
+                },
+                {
+                  "source_id": "s8",
+                  "quote": "Nato Secretary General Mark Rutte said on Tuesday that he had sent Feijóo a message to say he was looking forward to working together."
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Spain's election winner Feijóo says he will govern but not cling to power at any cost",
+            "paragraphs": [
+              "After his People's Party won Spain's snap election on 29 November, leader Alberto Núñez Feijóo told party colleagues on 1 December that he wanted to turn the victory into 'a stable government whose objective is to govern and not hold on at all costs'. He made no mention of the far-right Vox, whose support decides whether he can govern.",
+              "The PP won 132 seats, the outgoing Socialists 116 and Vox 52. The PP remains short of an outright majority, and Vox leader Santiago Abascal has said he will press for his party's core demands, including a Spaniards-first policy, tax cuts and 'remigration', which involves deporting migrants. Abascal said the two had spoken by phone but that the call was limited to offering each other congratulations; Feijóo said any deal would have to comply with the Spanish constitution and EU treaties.",
+              "Outgoing Prime Minister Pedro Sánchez resigned on 30 November as both party leader and MP. The BBC reported that Feijóo's remark about not clinging to power was an apparent barb at Sánchez's government, which had relied on coalition deals with separatist parties for the past three years. Nato Secretary General Mark Rutte said on 1 December that he had sent Feijóo a message saying he looked forward to working together."
+            ]
+          }
+        },
+        {
+          "event_key": "eu-cyprus-schengen-readiness-2026",
+          "title": "欧盟委员会认定塞浦路斯具备全面加入申根条件",
+          "summary": "欧盟委员会12月1日认定塞浦路斯满足全面加入申根条件，最终决定须理事会一致通过并征求欧洲议会意见。",
+          "published_at": "2026-12-01T23:01:00+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "欧委会认定塞浦路斯满足条件；申根将达30国；须理事会一致通过。",
+          "facts": [
+            {
+              "text": "欧盟委员会12月1日认定，塞浦路斯已采取全面加入申根区所需的全部措施。委员会表示，这完成了迎接塞浦路斯加入申根的重要一步，接下来将由理事会决定申根法规在塞浦路斯全面适用以及取消内部边境检查；该决定须经理事会一致通过，并须征求欧洲议会意见。塞浦路斯外交部同日发表声明表示欢迎，称相关讨论将在未来数周在理事会工作组启动。",
+              "evidence": [
+                {
+                  "source_id": "s10",
+                  "quote": "the Commission has concluded that Cyprus has taken all the measures needed to fulfil the conditions for full Schengen membership"
+                },
+                {
+                  "source_id": "s10",
+                  "quote": "It will now be for the Council to decide"
+                },
+                {
+                  "source_id": "s11",
+                  "quote": "welcomes today's Communication"
+                }
+              ]
+            },
+            {
+              "text": "委员会称，塞浦路斯加入后申根区将扩大到30个国家，惠及逾4.5亿公民。塞浦路斯在2019至2023年申根评估后已落实理事会提出的全部120项建议，委员会10月26日已提议关闭六项行动计划。",
+              "evidence": [
+                {
+                  "source_id": "s10",
+                  "quote": "would grow to 30 countries, for the benefit of more than 450 million"
+                },
+                {
+                  "source_id": "s10",
+                  "quote": "all 120 recommendations"
+                },
+                {
+                  "source_id": "s10",
+                  "quote": "On 26 October 2026, the Commission proposed that the Council close all six action plans."
+                }
+              ]
+            },
+            {
+              "text": "针对塞浦路斯特殊情况，委员会同日通过一项理事会决定提案，为“绿线”过境点检查设定与申根标准等效的安排，并与英国就东部主权基地区过境点加强业务安排，由英方继续实施检查、塞方警察更紧密参与包括申根信息系统核验在内的合作。委员会强调绿线不构成欧盟外部边界，相关安排不改动《绿线条例》规则，并称此举支持塞浦路斯统一努力。",
+              "evidence": [
+                {
+                  "source_id": "s10",
+                  "quote": "respects the status of the line which is not an EU external border"
+                },
+                {
+                  "source_id": "s10",
+                  "quote": "without modifying the rules of the Green Line Regulation"
+                },
+                {
+                  "source_id": "s10",
+                  "quote": "supporting the reunification efforts."
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "European Commission finds Cyprus ready to join Schengen in full",
+            "paragraphs": [
+              "The European Commission concluded on 1 December that Cyprus has taken all the measures needed to meet the conditions for full Schengen membership. It said this completes an important step towards welcoming Cyprus into the Schengen area, and that it will now be for the Council to decide on the full application of the Schengen acquis in Cyprus and the lifting of internal border controls; that decision requires unanimity in the Council and consultation of the European Parliament. Cyprus's foreign ministry welcomed the Communication the same day and said discussions would begin in the relevant Council working parties in the coming weeks.",
+              "The Commission said the Schengen area would grow to 30 countries, benefiting more than 450 million citizens. It said Cyprus had implemented all 120 recommendations issued by the Council after its 2019-2023 Schengen evaluations, and that on 26 October it had proposed closing all six action plans.",
+              "Given Cyprus's particular circumstances, the Commission also adopted a proposal for a Council decision setting Schengen-equivalent standards for checks at Green Line crossing points, and enhanced operational arrangements with the UK at Eastern Sovereign Base Area crossings, under which British authorities continue checks while Cypriot police take part more closely, including in Schengen Information System verification. The Commission stressed that the Green Line is not an EU external border, that the arrangements do not change the Green Line Regulation, and that they support efforts to reunify the island."
+            ]
+          }
+        },
+        {
+          "event_key": "uk-shadow-fleet-channel-claim",
+          "title": "英首相称无证据显示“影子舰队”使用英吉利海峡 分析称逾百艘受制裁油轮通行",
+          "summary": "BBC Verify称7月20日以来115艘英国制裁油轮经英吉利海峡航行218航次；首相称无证据显示影子舰队使用海峡。",
+          "published_at": "2026-12-02T00:25:14+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "115艘受制裁油轮218航次；86艘进入英领海；首相称无证据。",
+          "facts": [
+            {
+              "text": "BBC Verify 12月1日发布分析称，自安迪·伯纳姆7月20日出任英国首相至12月1日，已有115艘因支持俄罗斯石油贸易而被英国制裁的油轮通过英吉利海峡，合计218个航次。伯纳姆11月30日对议会联络委员会表示，他“得到可靠消息，目前没有证据显示‘影子舰队’正在使用英吉利海峡”，并称这是英方做法见效的迹象。",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "some 115 tankers sanctioned by the UK"
+                },
+                {
+                  "source_id": "s9",
+                  "quote": "made 218 journeys through the English Channel from 20 July"
+                },
+                {
+                  "source_id": "s9",
+                  "quote": "I am reliably informed that there is no evidence now of the 'shadow fleet' using the English Channel, which is a sign of the success of our approach."
+                }
+              ]
+            },
+            {
+              "text": "分析基于海事数据公司MarineTraffic的船舶自动识别系统（AIS）数据：115艘中86艘进入英国12海里领海，89艘以俄罗斯船旗航行，最常见航线为从俄波罗的海港口经海峡驶往苏伊士运河。BBC称，伯纳姆发言当晚午夜前，已有6艘受英国制裁的俄罗斯相关油轮通过海峡。海事情报公司TankerTrackers表示，同期也追踪到115艘受英国制裁的俄罗斯相关油轮通过海峡。",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "almost three-quarters (86) entered the UK's territorial waters"
+                },
+                {
+                  "source_id": "s9",
+                  "quote": "most (89) were sailing as Russian-flagged"
+                },
+                {
+                  "source_id": "s9",
+                  "quote": "by midnight on Monday, six Russia-linked tankers on the UK sanctions list had sailed through"
+                }
+              ]
+            },
+            {
+              "text": "英国政府发言人回应称，英国持续审视海峡海上活动，任何执法行动均依国际法和国内法逐案考虑。皇家联合军种研究所研究员贡萨洛·赛斯·埃劳斯金表示，若首相指的是“虚假挂旗”船只，这类船确实已改道绕行苏格兰北部和爱尔兰西部。分析同时提示，AIS信号可被关闭或篡改。",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "these can be switched off to conceal a ship's location or manipulated to disguise its identity."
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "UK PM says no evidence of 'shadow fleet' in Channel as analysis finds over 100 sanctioned tankers",
+            "paragraphs": [
+              "BBC Verify reported on 1 December that 115 tankers sanctioned by the UK over their role in supporting Russia's oil trade made 218 journeys through the English Channel between 20 July, when Andy Burnham became prime minister, and 1 December. Burnham told the Commons Liaison Committee on 30 November that he was 'reliably informed that there is no evidence now of the shadow fleet using the English Channel', calling it a sign that Britain's approach was working.",
+              "The analysis is based on Automatic Identification System (AIS) data from ship-tracking firm MarineTraffic: 86 of the 115 entered UK territorial waters, 89 sailed under the Russian flag, and the most common route ran from Russian Baltic ports through the Channel towards the Suez Canal. Six Russia-linked tankers on the UK sanctions list had passed through the Channel by midnight on the day of Burnham's remarks, the BBC said. Maritime intelligence firm TankerTrackers said it had also tracked 115 UK-sanctioned, Russia-linked tankers over the same period.",
+              "A government spokesperson said Britain keeps maritime activity in the Channel under constant review and that any enforcement action is considered case by case in line with international and domestic law. Gonzalo Saiz Erausquin, a research fellow at the Royal United Services Institute, said that if the prime minister meant 'falsely flagged' tankers, those had indeed rerouted around northern Scotland and west of Ireland. The analysis also noted that AIS signals can be switched off or manipulated."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "politics-russia-ukraine",
+      "name": "俄乌战争",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "ukraine-russia-daytime-strike-cherkasy-bridge",
+          "title": "俄军白天袭击乌克兰 基辅5死、切尔卡瑟大桥被击中",
+          "summary": "俄军12月1日白天大规模袭击乌克兰，乌方称基辅5死54伤，切尔卡瑟跨第聂伯河大桥受损。",
+          "published_at": "2026-12-01T23:58:01+08:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "俄军4枚弹道、36枚巡航、最多100架无人机；基辅5死54伤；切尔卡瑟大桥受损。",
+          "facts": [
+            {
+              "text": "乌克兰当局称，俄罗斯12月1日白天对乌克兰发动大规模导弹和无人机袭击。泽连斯基表示，俄方动用4枚弹道导弹、36枚巡航导弹和最多100架无人机。基辅地方当局称，首都5人死亡、54人受伤；基辅州官员称该州另有1人死亡。",
+              "evidence": [
+                {
+                  "source_id": "s12",
+                  "quote": "Russia used four ballistic missiles and 36 cruise missiles, as well as up to 100 drones across Ukraine."
+                },
+                {
+                  "source_id": "s12",
+                  "quote": "In Kyiv alone, five people were killed and 54 were injured"
+                },
+                {
+                  "source_id": "s12",
+                  "quote": "another man was also killed in the wider Kyiv region"
+                }
+              ]
+            },
+            {
+              "text": "袭击击中切尔卡瑟市附近横跨第聂伯河的一座大桥，该桥连接右岸城区与左岸的布拉戈达特内村，是乌克兰最大的跨第聂伯河通道之一。桥梁受损后，车辆需向北或向南绕行更远的桥梁。泽连斯基称，俄方目标是继续打击乌克兰的后勤与城市交通网络，并称袭击发生在美国代表团离开之后。",
+              "evidence": [
+                {
+                  "source_id": "s12",
+                  "quote": "links the city on the right bank with the village of Blahodatne on the left bank"
+                },
+                {
+                  "source_id": "s12",
+                  "quote": "one of Ukraine's largest crossings over the Dnipro"
+                },
+                {
+                  "source_id": "s12",
+                  "quote": "today's strike occurred after the American delegation had departed"
+                }
+              ]
+            },
+            {
+              "text": "英国首相伯纳姆称，英国驻基辅大使官邸被袭击碎片击中，所有人员安全。上述伤亡数字由乌克兰地方官员发布，导弹和无人机数量由泽连斯基发布，报道未包含俄方对袭击目标或伤亡的回应；乌方对关键基础设施受损情况的报道设有法律限制，独立核实因此受限。",
+              "evidence": [
+                {
+                  "source_id": "s12",
+                  "quote": "President Zelensky has introduced restrictions on reporting the effects of Russian strikes on critical infrastructure"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Russian daytime strikes hit Kyiv and Cherkasy bridge, killing five in capital",
+            "paragraphs": [
+              "Ukrainian authorities said Russia launched a large-scale missile and drone attack on Ukraine during the day on 1 December. President Volodymyr Zelensky said Russia used four ballistic missiles, 36 cruise missiles and up to 100 drones. Kyiv authorities said five people were killed and 54 injured in the capital, while the regional head said another man was killed in the wider Kyiv region.",
+              "The strikes hit a bridge over the Dnipro near the city of Cherkasy that links the city on the right bank with the village of Blahodatne on the left bank, one of Ukraine's largest crossings over the river. With the bridge damaged, motorists must take long detours to the next crossings to the north or south. Zelensky said Russia's objective was to keep targeting Ukraine's logistics and urban transport networks, and noted the strike came after a US delegation had left.",
+              "UK Prime Minister Andy Burnham said the British ambassador's residence in Kyiv was hit by shrapnel and that all staff were safe. The casualty figures were issued by Ukrainian local officials and the missile and drone counts by Zelensky; the report did not include a Russian response on the targets or casualties. Ukrainian restrictions on reporting damage to critical infrastructure limit independent verification."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "politics-middle-east",
+      "name": "中东地区",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "israel-lebanon-un-war-crimes-report",
+          "title": "联合国报告称以黎冲突双方均可能犯战争罪 以色列拒绝",
+          "summary": "联合国人权高专办12月1日报告称，以黎冲突双方均可能犯战争罪，以方拒绝报告结论。",
+          "published_at": "2026-12-02T01:47:29+08:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "联合国报告认定双方均可能犯战争罪；以方拒绝；报告覆盖3月2日至6月15日。",
+          "facts": [
+            {
+              "text": "联合国人权高专办12月1日发布报告称，有合理理由认为以色列自3月初以来在与黎巴嫩真主党的冲突中犯下战争罪，其行为可能构成危害人类罪。报告同时认定，真主党对以色列北部平民的“无差别和针对性袭击”构成战争罪。",
+              "evidence": [
+                {
+                  "source_id": "s15",
+                  "quote": "reasonable grounds to believe that Israel has committed war crimes"
+                },
+                {
+                  "source_id": "s15",
+                  "quote": "indiscriminate and targeted attacks"
+                }
+              ]
+            },
+            {
+              "text": "报告称，以军空袭“故意针对并杀害”标识清晰的第一响应人员——包括黎巴嫩红新月会医护人员、救护车和一所医疗中心——以及记者；并称以军强行转移黎巴嫩南部数十万平民、摧毁60个村庄和2.3万套住房。报告引述黎巴嫩当局数据称，4月8日以军10分钟内在100多个地点空袭，造成至少370人死亡、1200多人受伤。人权高专图尔克称，真主党的军事存在不构成以色列摧毁这些村庄和住房的军事必要性。",
+              "evidence": [
+                {
+                  "source_id": "s14",
+                  "quote": "provided no military necessity for Israel’s destruction of 60 villages and 23,000 homes"
+                },
+                {
+                  "source_id": "s14",
+                  "quote": "killing at least 370 people and injuring over 1,200"
+                }
+              ]
+            },
+            {
+              "text": "以色列外交部拒绝这份报告，称其“有偏见、结论错误”，并称“恐怖主义分子得到放行，自卫国家却被错误谴责”；以色列政府一贯表示以军遵守国际法、不以平民为目标。真主党尚未回应。报告不具法律约束力，但可被国际检察官用于调查或审判。黎巴嫩卫生部称冲突以来至少4390人在以军袭击中死亡，该统计不区分战斗人员与平民。",
+              "evidence": [
+                {
+                  "source_id": "s15",
+                  "quote": "Israel has said it rejects 'the biased report and its false conclusions'"
+                },
+                {
+                  "source_id": "s15",
+                  "quote": "Hezbollah terrorists get a free pass, while states that defend themselves are wrongfully and deliberately condemned."
+                },
+                {
+                  "source_id": "s15",
+                  "quote": "At least 4,390 people have been killed"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "UN report says Israel and Hezbollah may have committed war crimes in Lebanon; Israel rejects findings",
+            "paragraphs": [
+              "A report published by the UN human rights office on 1 December said there are reasonable grounds to believe Israel committed war crimes in its conflict with Hezbollah in Lebanon from early March, and that its conduct may amount to crimes against humanity. The report also found that Hezbollah's 'indiscriminate and targeted attacks' on civilians in northern Israel amounted to war crimes.",
+              "The report said Israeli air strikes 'deliberately targeted and killed' clearly identifiable first responders, including Lebanese Red Cross paramedics, their ambulances and a medical centre, as well as journalists; it also said Israel forcibly transferred hundreds of thousands of civilians in southern Lebanon and destroyed 60 villages and 23,000 homes. Citing Lebanese authorities, it said Israeli strikes on more than 100 locations within 10 minutes on 8 April killed at least 370 people and injured more than 1,200. UN High Commissioner for Human Rights Volker Türk said Hezbollah's military presence provided no military necessity for Israel's destruction of those villages and homes.",
+              "Israel's foreign ministry rejected the report as 'biased' with 'false conclusions', saying 'Hezbollah terrorists get a free pass, while states that defend themselves are wrongfully and deliberately condemned'; the Israeli government has consistently said its forces act in accordance with international law and do not target civilians. Hezbollah has not commented. The report is not legally binding but could be used by international prosecutors in investigations or trials. Lebanon's health ministry says at least 4,390 people have been killed in Israeli attacks since the conflict began, a count that does not distinguish combatants from civilians."
+            ]
+          }
+        },
+        {
+          "event_key": "west-bank-church-arson-taybeh",
+          "title": "约旦河西岸泰贝赫等地两座教堂遭纵火 以军称正追查袭击者",
+          "summary": "约旦河西岸泰贝赫和阿布德两座教堂夜间遭纵火，以军称追查袭击者，美以官员和联合国秘书长谴责。",
+          "published_at": "2026-12-01T21:46:27+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "泰贝赫和阿布德两座教堂遭纵火；以军称追查；多国官员谴责。",
+          "facts": [
+            {
+              "text": "据目击者和当地官员，约旦河西岸泰贝赫村及阿布德村的两座巴勒斯坦教堂夜间遭纵火，其中泰贝赫的梅尔基特希腊天主教教堂受损严重。两处墙上均留有希伯来文涂鸦，包括“复仇”和“宗教战争”。目前尚不清楚袭击者身份；以色列军方称，其士兵在接报后前往两地，嫌疑人已先行逃离，军方正协助警方取证并追查涉案者。",
+              "evidence": [
+                {
+                  "source_id": "s16",
+                  "quote": "It is not clear who carried out the attacks"
+                },
+                {
+                  "source_id": "s16",
+                  "quote": "suspects had fled before they arrived"
+                },
+                {
+                  "source_id": "s16",
+                  "quote": "security forces are working to locate those involved and bring them to justice"
+                }
+              ]
+            },
+            {
+              "text": "泰贝赫村长苏莱曼·胡里对BBC称，袭击者使用汽油弹和4个燃烧的轮胎纵火，居民扑救前教堂内部已大面积受损。阿布德村拉丁礼天主教本堂神父雷蒙德·哈达德称，他深夜听到响动，发现3名蒙面人试图用汽油弹闯入教堂，他呼喊后对方逃离，但停在教堂院内的汽车被点燃。泰贝赫是约旦河西岸唯一完全由基督徒居住的村庄。",
+              "evidence": [
+                {
+                  "source_id": "s16",
+                  "quote": "petrol bombs and four burning tyres were used to start the blaze"
+                },
+                {
+                  "source_id": "s16",
+                  "quote": "three masked individuals trying to break inside, apparently with petrol bombs"
+                }
+              ]
+            },
+            {
+              "text": "美国驻以色列大使迈克·赫卡比称这是“以色列恐怖分子”的“卑鄙行为”，要求以方抓捕并判处监禁。以色列看守总理内塔尼亚胡称袭击宗教场所是“严重犯罪”；拥有组阁授权的反对党领袖加迪·艾森科特称这是“犯罪、反犹太、反以色列的行为”。联合国秘书长古特雷斯12月1日通过发言人强烈谴责，要求查明并追究责任。",
+              "evidence": [
+                {
+                  "source_id": "s16",
+                  "quote": "Israeli terrorists"
+                },
+                {
+                  "source_id": "s16",
+                  "quote": "Attacking houses of worship is a grave crime"
+                },
+                {
+                  "source_id": "s16",
+                  "quote": "This is criminal, anti-Jewish and anti-Israel behaviour"
+                },
+                {
+                  "source_id": "s17",
+                  "quote": "those responsible must be identified and brought to justice."
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Two West Bank churches set alight; Israeli army says it is pursuing attackers",
+            "paragraphs": [
+              "Two Palestinian churches in the West Bank villages of Taybeh and Aboud were set on fire overnight, heavily damaging the Melkite Greek Catholic church in Taybeh, witnesses and local officials said. Hebrew graffiti including 'revenge' and 'religious war' was daubed on walls in both cases. It is not clear who carried out the attacks; the Israeli military said its soldiers went to both villages after reports of the attacks but the suspects had fled, and that its forces were helping police collect evidence and locate those involved.",
+              "Taybeh mayor Suleiman Khoury told the BBC that petrol bombs and four burning tyres were used to start the blaze, causing extensive damage inside the church before residents intervened. In Aboud, Latin Catholic parish priest Father Raymond Haddad said he woke to noises in the middle of the night and found three masked individuals trying to break into his church, apparently with petrol bombs; they fled when he shouted, but his car parked in the churchyard was set alight. Taybeh is the only entirely Christian village in the West Bank.",
+              "US Ambassador to Israel Mike Huckabee called the attacks 'despicable' acts 'by Israeli terrorists' and urged Israel to find, arrest and jail those responsible. Israeli caretaker Prime Minister Benjamin Netanyahu said attacking houses of worship is 'a grave crime'; opposition leader Gadi Eisenkot, who has the mandate to form a government, called it 'criminal, anti-Jewish and anti-Israel behaviour'. UN Secretary-General António Guterres strongly condemned the attacks on 1 December through his spokesperson and demanded that those responsible be identified and held to account."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "politics-south-america",
+      "name": "南美",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "brazil-public-security-pec-promulgation-2026",
+          "title": "巴西国会定于12月3日颁布公共安全宪法修正案",
+          "summary": "巴西参议长阿尔科伦布雷确定12月3日颁布公共安全宪法修正案；卢拉11月30日确认阿尔克明将领导新设公共安全部。",
+          "published_at": "2026-12-02T04:32:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "follow_up": true,
+          "new_facts": "12月3日颁布公共安全宪法修正案；阿尔克明将领导新部。",
+          "facts": [
+            {
+              "text": "巴西参议院议长达维·阿尔科伦布雷12月1日确定，国民议会将于12月3日举行会议，颁布源自公共安全宪法修正案（PEC da Segurança Pública）的宪法修正案。据CBN报道，该文本对犯罪团伙和民兵组织成员设定更严格规则，扩大联邦警察部队的职权，并建立增加该领域资金的机制。",
+              "evidence": [
+                {
+                  "source_id": "s18",
+                  "quote": "marcou para a próxima quinta-feira (3) a sessão do Congresso Nacional destinada à promulgação"
+                },
+                {
+                  "source_id": "s18",
+                  "quote": "estabelece regras mais rigorosas para integrantes de facções criminosas e milícias, amplia as atribuições das forças policiais federais e cria mecanismos para aumentar o financiamento do setor."
+                }
+              ]
+            },
+            {
+              "text": "卢拉此前将公共安全部的设立与这项修正案获批挂钩。报道称，卢拉11月30日确认由副总统、社会党人阿尔克明领导这一新部门；颁布后，总统预计将提交临时措施正式设立该部。政府希望阿尔克明与各州州长（包括反对党州长）保持更密切沟通，协调打击犯罪团伙的综合政策；他曾四次担任圣保罗州州长。",
+              "evidence": [
+                {
+                  "source_id": "s18",
+                  "quote": "o presidente confirmou a escolha do vice-presidente Geraldo Alckmin, do PSB, para comandar a nova pasta"
+                },
+                {
+                  "source_id": "s18",
+                  "quote": "Alckmin foi governador de São Paulo por quatro vezes."
+                }
+              ]
+            },
+            {
+              "text": "报道称，联邦最高法院大法官吉尔马尔·门德斯称赞这一人选，认为阿尔克明兼具行政经验、对话能力和对公共机构的了解。全国联邦警察代表协会表示欢迎，主张强化联邦警察并扩大其自主权；全国联邦公路警察联合会强调机构整合；联邦刑事专家协会则要求为法医科学留出位置并加大技术与情报投入。",
+              "evidence": [
+                {
+                  "source_id": "s18",
+                  "quote": "Gilmar Mendes elogiou a escolha"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Brazil's Congress set to promulgate public security amendment on 3 December",
+            "paragraphs": [
+              "Brazil's Senate President Davi Alcolumbre on 1 December scheduled a joint session of Congress for 3 December to promulgate the constitutional amendment stemming from the public security constitutional amendment bill (PEC da Segurança Pública). According to CBN, the text sets stricter rules for members of criminal factions and militias, expands the powers of federal police forces and creates mechanisms to increase funding for the sector.",
+              "Lula had tied the creation of a public security ministry to approval of the amendment. The report said Lula confirmed on 30 November that Vice-President Geraldo Alckmin, of the PSB, would head the new ministry, and that after promulgation the president is expected to send a provisional measure formally creating it. The government wants Alckmin to keep closer contact with state governors, including opposition ones, and to coordinate integrated policies against criminal factions; he was governor of São Paulo four times.",
+              "Supreme Federal Court Justice Gilmar Mendes praised the choice, saying Alckmin combines administrative experience, a capacity for dialogue and knowledge of the public machine, the report said. The national association of federal police delegates welcomed the pick and called for a stronger Federal Police with greater autonomy; the national federation of federal highway police stressed institutional integration; and the association of federal criminal experts asked for space for forensic science and more investment in technology and intelligence."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "politics-africa",
+      "name": "非洲",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "drc-frn-uvira-advance",
+          "title": "刚果（金）FRN武装据称攻占两镇 数千平民逃往布隆迪",
+          "summary": "BBC报道称，卡比拉领导的FRN武装攻占刚果（金）东部两镇，向乌维拉推进，数千人逃往布隆迪。",
+          "published_at": "2026-12-02T00:54:50+08:00",
+          "importance": "重大",
+          "reliability": "B",
+          "verification": "single_source",
+          "follow_up": true,
+          "new_facts": "FRN据称攻占卢温吉、卢巴拉卡；数千人逃往布隆迪；医院超负荷。",
+          "facts": [
+            {
+              "text": "据BBC 12月1日报道，刚果（金）前总统约瑟夫·卡比拉领导的“国家重建阵线”（FRN）武装据称攻占东部两座城镇，向靠近布隆迪边境的战略城市乌维拉推进，数千平民逃离家园。这是卡比拉10月出任该组织领导人以来，该武装最显著的一次推进。",
+              "evidence": [
+                {
+                  "source_id": "s19",
+                  "quote": "reportedly seized two key towns"
+                },
+                {
+                  "source_id": "s19",
+                  "quote": "most significant advance since Kabila was named the leader of the newly formed Front for the Refoundation of the Nation (FRN) rebel group in October."
+                }
+              ]
+            },
+            {
+              "text": "乌维拉民间社会协调人马菲基里·马希曼戈称，位于乌维拉以北50至60公里的卢温吉和卢巴拉卡于11月30日上午被FRN攻占，恐慌导致部分居民前往卡维姆维拉边境口岸。BBC记者在布隆迪一侧的加通巴看到大批民众越境，当地因人数过多改在军事基地进行筛查；越境总人数尚不清楚。刚果（金）当地媒体称，乌维拉12月1日上午恢复“谨慎的平静”。",
+              "evidence": [
+                {
+                  "source_id": "s19",
+                  "quote": "were captured by FRN rebels on Monday morning"
+                },
+                {
+                  "source_id": "s19",
+                  "quote": "A cautious calm had resumed in Uvira on Tuesday morning, Congolese local media reported."
+                }
+              ]
+            },
+            {
+              "text": "红十字国际委员会称，其支持的布卡武、乌维拉和菲齐等地医院外科收治能力已超出负荷。刚果（金）政府此前谴责卡比拉在东部占领区设立“总统府”和地方行政机构。FRN 12月1日发表声明，指责包括政府军、布隆迪军队和外国雇佣兵在内的政府联盟抛弃平民。",
+              "evidence": [
+                {
+                  "source_id": "s19",
+                  "quote": "hospitals it supports in Bukavu, Uvira and Fizi have exceeded their surgical capacity"
+                },
+                {
+                  "source_id": "s19",
+                  "quote": "the FRN accused the government coalition forces including the army, Burundian army and foreign mercenaries, of abandoning civilians"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "FRN fighters reportedly seize two towns in DR Congo as thousands flee to Burundi",
+            "paragraphs": [
+              "Fighters of the Front for the Refoundation of the Nation (FRN) led by former DR Congo president Joseph Kabila reportedly seized two towns in the east and pushed towards the strategic city of Uvira near the Burundian border, as thousands of civilians fled their homes, the BBC reported on 1 December. It was the group's most significant advance since Kabila was named its leader in October.",
+              "Mafikiri Mashimango, a civil society coordinator in Uvira, said Luvungi and nearby Lubarika, 50-60 km north of Uvira, were captured by FRN fighters on the morning of 30 November, and that panic pushed some residents towards the Kavimvira border crossing with Burundi. A BBC reporter in Gatumba on the Burundian side saw waves of people crossing, with screening moved to a military base because staff were overwhelmed; the total number who crossed is not clear. Congolese local media reported that a cautious calm had returned to Uvira on the morning of 1 December.",
+              "The International Committee of the Red Cross said hospitals it supports in Bukavu, Uvira and Fizi had exceeded their surgical capacity. The Congolese government had condemned a reported directive by Kabila to set up a presidency and regional administrations in areas held by the FRN. In a statement on 1 December, the FRN accused government coalition forces, including the army, the Burundian army and foreign mercenaries, of abandoning civilians."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "politics-other",
+      "name": "其他",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "india-delimitation-bills-lok-sabha",
+          "title": "印度下院通过选区重划法案 议席拟增至最多850席",
+          "summary": "印度下院12月1日以363比166通过三项法案，拟将人民院席位从543席增至最多850席并重划选区。",
+          "published_at": "2026-12-01T21:35:54+08:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "下院363比166通过三项法案；席位543增至最多850；待联邦院。",
+          "facts": [
+            {
+              "text": "印度人民院（下院）12月1日以363票赞成、166票反对通过三项法案，将扩大联邦与邦立法机构规模并重划选区，为印度数十年来最重大的选举制度改革之一。法案获得所需的三分之二多数，下一步将提交联邦院辩论和表决。这是政府继4月版本被否决后的第二次尝试。",
+              "evidence": [
+                {
+                  "source_id": "s20",
+                  "quote": "363 MPs voting in favour and 166 against"
+                },
+                {
+                  "source_id": "s20",
+                  "quote": "after an earlier version was defeated in April"
+                },
+                {
+                  "source_id": "s21",
+                  "quote": "The final tally stood at 363 votes in favour and 166 against, with one member abstaining."
+                }
+              ]
+            },
+            {
+              "text": "法案拟将人民院席位从543席增加约50%，至多850席，并加快落实为女性保留三分之一席位。修订版保证每个邦和联邦属地的席位增加50%，且这一分配格局在未来25年基本不变，从而争取到原本强烈反对的泰米尔纳德邦政党DMK支持。",
+              "evidence": [
+                {
+                  "source_id": "s20",
+                  "quote": "guaranteed a 50% increase in parliamentary seats for every state and federally administered territory and said that this distribution would remain broadly unchanged for another 25 years"
+                },
+                {
+                  "source_id": "s20",
+                  "quote": "helped bring former opponents, like the … DMK, to its side"
+                }
+              ]
+            },
+            {
+              "text": "反对党担忧政府借重划选区谋利。国大党指责人民党搞“杰利蝾螈”，并质疑为何将重划法案与2023年已获议会通过的女性配额法案捆绑。内政部长阿米特·沙阿在辩论中称，政府相信联邦结构，重划选区将“没有政府影响”。主要反对党领袖拉胡尔·甘地称，一名受伤的反对党议员被故意阻止赴德里投票，沙阿否认这一说法。",
+              "evidence": [
+                {
+                  "source_id": "s20",
+                  "quote": "zero government influence on delimitation"
+                },
+                {
+                  "source_id": "s20",
+                  "quote": "gerrymandering"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "India's lower house passes constituency redrawing bills, seats to rise to as many as 850",
+            "paragraphs": [
+              "India's Lok Sabha passed three bills on 1 December by 363 votes to 166 to expand national and state legislatures and redraw constituency boundaries, one of the country's most significant electoral reforms in decades. The bills secured the required two-thirds majority and will next go to the upper house for debate and a vote. It was the government's second attempt after an earlier version was defeated in April.",
+              "The bills would expand the lower house by about 50%, from 543 to as many as 850 seats, and speed up plans to reserve a third of seats for women. A revised version guarantees a 50% increase in seats for every state and federally administered territory and says the distribution will remain broadly unchanged for another 25 years, which helped bring the Tamil Nadu-based DMK, a strong opponent in April, onside.",
+              "Opposition parties fear the government will use the redrawing to its advantage. The Congress party accused the BJP of gerrymandering and questioned why the delimitation bill was tied to the women's quota bill already passed by parliament in 2023. Home Minister Amit Shah said during the debate that the government believes in the federal structure and that there would be 'zero government influence on delimitation'. Main opposition leader Rahul Gandhi said an injured opposition MP was deliberately prevented from travelling to Delhi to vote; Shah denied this."
+            ]
+          }
+        },
+        {
+          "event_key": "png-parliament-rejects-bougainville-independence-2026",
+          "title": "巴新议会否决批准布干维尔独立公投结果 马拉佩提出15年自治方案",
+          "summary": "巴新议会12月2日以25比81否决批准布干维尔独立公投结果，总理马拉佩提出15年自治方案。",
+          "published_at": "2026-12-02T10:34:00+08:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "巴新议会25比81否决批准公投结果；马拉佩提出15年自治方案。",
+          "facts": [
+            {
+              "text": "巴布亚新几内亚议会12月2日否决了批准布干维尔独立公投结果的动议，25名议员赞成、81名反对。批准该结果需达到四分之三多数。2019年公投中，97.7%的布干维尔选民投票支持独立。",
+              "evidence": [
+                {
+                  "source_id": "s24",
+                  "quote": "25 MPs voting in favour and 81 against"
+                },
+                {
+                  "source_id": "s24",
+                  "quote": "75 per cent of PNG's parliamentarians needed to vote in favour"
+                },
+                {
+                  "source_id": "s24",
+                  "quote": "97.7 per cent"
+                }
+              ]
+            },
+            {
+              "text": "总理马拉佩在表决后提出新方案，建议给予布干维尔15年自治期，同期推进经济赋权、制度建设和双方持续协商，期满后再将布干维尔政治地位提交国民议会。澳广报道称，这是马拉佩首次公开提出15年方案，布干维尔领导人尚未回应；据澳广报道，布干维尔方面表示将于明年单方面宣布独立。",
+              "evidence": [
+                {
+                  "source_id": "s24",
+                  "quote": "a proposed 15-year period of self-government"
+                },
+                {
+                  "source_id": "s24",
+                  "quote": "It is the first time Mr Marape has spoken publicly about the 15-year plan, and Bougainville's leaders are yet to respond to it."
+                },
+                {
+                  "source_id": "s24",
+                  "quote": "committed to make a unilateral declaration of independence next year"
+                }
+              ]
+            },
+            {
+              "text": "澳大利亚外交部发言人表示，澳方尊重《布干维尔和平协议》确立的程序，称布干维尔未来地位是巴新政府与布干维尔自治政府之间的事务，澳方将继续支持双方对话。",
+              "evidence": [
+                {
+                  "source_id": "s24",
+                  "quote": "respects the processes established under the Bougainville Peace Agreement"
+                },
+                {
+                  "source_id": "s24",
+                  "quote": "Bougainville's future status is a matter for the Government of Papua New Guinea and the Autonomous Bougainville Government"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "PNG parliament rejects ratification of Bougainville independence vote; Marape proposes 15-year autonomy",
+            "paragraphs": [
+              "Papua New Guinea's parliament voted on 2 December against ratifying the result of Bougainville's independence referendum, with 25 MPs in favour and 81 against. Ratification required a three-quarters majority. In the 2019 referendum, 97.7% of Bougainville voters backed independence.",
+              "After the vote, Prime Minister James Marape proposed a 15-year period of self-government for Bougainville, combined with economic empowerment, institution-building and continued consultations, after which Bougainville's political status would again be put to the national parliament. ABC reported that it was the first time Marape had publicly raised the 15-year plan and that Bougainville's leaders had not yet responded; according to ABC, Bougainville has said it will make a unilateral declaration of independence next year.",
+              "A spokesperson for Australia's Department of Foreign Affairs said Australia 'respects the processes established under the Bougainville Peace Agreement' and that Bougainville's future status is a matter for the PNG government and the Autonomous Bougainville Government, adding that Australia will continue to support dialogue between the parties."
+            ]
+          }
+        },
+        {
+          "event_key": "el-salvador-barrio18-mass-trial",
+          "title": "萨尔瓦多开庭审理564名涉Barrio 18被告 涉逾1.4万起指控",
+          "summary": "萨尔瓦多12月1日开庭审理564名涉Barrio 18被告，检方指控涉及2012年以来14,497项犯罪。",
+          "published_at": "2026-12-02T06:32:29+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "564名被告受审，涉14,497项指控；470多人在押、约90人缺席。",
+          "facts": [
+            {
+              "text": "萨尔瓦多12月1日开始对564名被指为“Barrio 18”团伙成员的被告进行大规模审判，指控涉及2012年以来逾1.4万起犯罪，包括杀人和敲诈等。这是该国今年第二场此类大规模审判。",
+              "evidence": [
+                {
+                  "source_id": "s22",
+                  "quote": "more than 560 alleged members of a criminal gang, the Barrio 18 group"
+                },
+                {
+                  "source_id": "s22",
+                  "quote": "more than 14,000 alleged crimes dating back to 2012"
+                },
+                {
+                  "source_id": "s23",
+                  "quote": "564 cabecillas y pandilleros"
+                },
+                {
+                  "source_id": "s23",
+                  "quote": "14,497 imputaciones"
+                }
+              ]
+            },
+            {
+              "text": "检方称，470多名被告在押，约90人缺席受审；多数被告通过视频连线从特科卢卡大型监狱出庭。检方还对部分被告加控“叛乱”，理由是其行为“损害国家民主制度”。许多被告已被关押多年，期间未获起诉、也未见到对其不利的证据。",
+              "evidence": [
+                {
+                  "source_id": "s22",
+                  "quote": "More than 470 of the defendants facing trial are in custody"
+                },
+                {
+                  "source_id": "s22",
+                  "quote": "about 90 are being tried in absentia"
+                },
+                {
+                  "source_id": "s22",
+                  "quote": "charged with rebellion on the grounds that their alleged acts 'undermined the country's democratic state'"
+                }
+              ]
+            },
+            {
+              "text": "联合国专家批评大规模审判“损害被拘留者行使辩护权和无罪推定的权利”。萨尔瓦多自2022年3月起实施紧急状态，扩大对疑似帮派成员及支持者的逮捕权限并中止部分宪法权利。政府称打击帮派后谋杀率大幅下降，人权组织则指存在任意拘押。今年4月启动的另一起涉及485名MS-13被指成员的集体审判仍在等待判决。",
+              "evidence": [
+                {
+                  "source_id": "s22",
+                  "quote": "undermine the exercise of the right to defence and the presumption of innocence of detainees"
+                },
+                {
+                  "source_id": "s22",
+                  "quote": "An earlier mass trial involving 485 … began in April and is still awaiting a verdict."
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "El Salvador opens mass trial of 564 alleged Barrio 18 members over more than 14,000 charges",
+            "paragraphs": [
+              "El Salvador began a mass trial on 1 December of 564 alleged members of the Barrio 18 gang, accused of more than 14,000 crimes dating back to 2012, including homicide and extortion. It is the second such mass trial in the country this year.",
+              "Prosecutors said more than 470 of the defendants are in custody and about 90 are being tried in absentia, with most appearing by video link from the mega-prison in Tecoluca. Prosecutors also charged some defendants with rebellion on the grounds that their alleged acts 'undermined the country's democratic state'. Many of the defendants have been held for years without charge and without evidence being presented against them.",
+              "UN experts criticised the use of mass trials, saying they 'undermine the exercise of the right to defence and the presumption of innocence of detainees'. El Salvador has been under a state of emergency since March 2022 that expanded powers to arrest suspected gang members and supporters and suspended some constitutional rights. The government says the murder rate has fallen sharply since gangs were targeted, while human rights groups allege arbitrary detentions. An earlier mass trial of 485 alleged MS-13 members that began in April is still awaiting a verdict."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-02",
+  "window_start": "2026-12-01T12:00:00+08:00",
+  "window_end": "2026-12-02T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-02T15:09:54.122429+08:00",
+  "edition": "politics"
+}

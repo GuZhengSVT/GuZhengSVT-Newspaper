@@ -1,0 +1,150 @@
+{
+  "title": "能源周报：热电模块与直接空气捕集取得器件级进展",
+  "summary": "两篇《Nature Energy》论文分别报告千克级碲化铋热电模块和反应性直接空气捕集器件的稳定性与效率进展，均为实验室或器件级结果。",
+  "highlights": [
+    "碲化铋热电模块最大效率约8%，493K下稳定1200小时",
+    "反应性直接空气捕集器件运行1000小时，22GJ/吨CO"
+  ],
+  "coverage_notes": [
+    "两篇均为同行评审论文，数据为论文摘要口径，尚未见独立复现。",
+    "热电模块效率有多个实验室独立验证；直接空气捕集结果尚无外部复现。",
+    "DOE、IEA、ITER等窗口内未发现符合重大突破标准的内容。"
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
+      "url": "https://www.nature.com/articles/s41560-026-02167-7",
+      "published_at": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "s2",
+      "title": "Regulation of proton transference for stable and efficient reactive capture of CO2 from air",
+      "url": "https://www.nature.com/articles/s41560-026-02158-8",
+      "published_at": "2026-11-27T00:00:00+00:00"
+    }
+  ],
+  "sections": [
+    {
+      "id": "energy",
+      "name": "能源",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "energy/bi2te3-thermoelectric-module-2026-11-30",
+          "title": "千克级 n 型碲化铋模块实测8%转换效率，493K 下稳定运行1200小时",
+          "summary": "Nature Energy 论文报告千克级 n 型碲化铋模块在 200K 温差下最大效率约 8%，493K 下稳定运行 1200 小时。",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "corroborated",
+          "follow_up": true,
+          "new_facts": "",
+          "facts": [
+            {
+              "text": "11月30日在线发表于《Nature Energy》的同行评审论文报告，中科院宁波材料技术与工程研究所等团队用“离子钉扎”策略——银插层与硫掺杂协同固定间隙银离子——在千克级晶体棒上制备 n 型 Bi2(Te,Se)3，400K 时峰值热电优值 ZT 达1.41，输运性能由多个实验室独立验证。",
+              "kind": "fact",
+              "verification": "corroborated",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "peak figure of merit of 1.41 at 400 K, with the transport performance independently verified across multiple laboratories"
+                }
+              ]
+            },
+            {
+              "text": "器件层面，全尺寸热电模块在200K温差下实测最大转换效率约8%，经500次热循环、493K 下1200小时运行后性能保持稳定。论文称该路线面向低品位废热回收，解决了性能提升与掺杂剂迁移之间的长期矛盾。",
+              "kind": "fact",
+              "verification": "corroborated",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Full-scale thermoelectric modules deliver a validated maximum conversion efficiency of ~8% under a temperature gradient of 200 K, maintaining stable performance over 500 thermal cycles and 1,200 h of operation at 493 K."
+                }
+              ]
+            },
+            {
+              "text": "这是全尺寸模块的验证，摘要未给出规模化成本，也未涉及商用产线或电站运行数据；工业场景下的实际寿命与效率仍需现场验证。",
+              "kind": "limitation",
+              "verification": "corroborated",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Full-scale thermoelectric modules deliver a validated maximum conversion efficiency of ~8%"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Kilogram-scale n-type bismuth telluride module reaches 8% conversion efficiency, stable for 1,200 hours at 493 K",
+            "paragraphs": [
+              "A peer-reviewed paper published online in Nature Energy on November 30 reports that a team from the Ningbo Institute of Materials Technology and Engineering of the Chinese Academy of Sciences and others used an 'ion-pinning' strategy—cooperative silver intercalation and sulfur doping to immobilize interstitial silver ions—to make n-type Bi2(Te,Se)3 on kilogram-scale crystal rods, reaching a peak thermoelectric figure of merit ZT of 1.41 at 400 K, with transport performance independently verified by multiple laboratories.",
+              "At the device level, full-scale thermoelectric modules delivered a measured maximum conversion efficiency of about 8% under a 200 K temperature difference and maintained stable performance over 500 thermal cycles and 1,200 hours of operation at 493 K. The paper says the route targets low-grade waste-heat recovery and resolves the long-standing trade-off between performance enhancement and dopant migration.",
+              "This is a validation of full-scale modules. The abstract does not give scale-up costs and does not cover commercial production-line or power-plant operating data; actual lifetime and efficiency in industrial settings still require field validation."
+            ]
+          }
+        },
+        {
+          "event_key": "energy/reactive-dac-co2-1000h-2026-11-27",
+          "title": "反应性直接空气捕集稳定运行1000小时，产一氧化碳能耗22GJ/吨",
+          "summary": "Nature Energy 论文报告反应性直接空气捕集器件稳定运行 1000 小时，产一氧化碳能耗 22GJ/吨。",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "single_source",
+          "follow_up": true,
+          "new_facts": "",
+          "facts": [
+            {
+              "text": "11月27日《Nature Energy》在线发表的同行评审论文显示，美国西北大学等团队把直接空气捕集的吸收液直接送入电解槽，以气体进料的氢氧化反应替代阳极析氧，使质子迁移数维持在约1，从而抑制阴极酸化与析氢副反应。",
+              "kind": "fact",
+              "verification": "single_source",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "Replacing oxygen evolution with gas-fed hydrogen oxidation at the anode maintains tH+≈1"
+                }
+              ]
+            },
+            {
+              "text": "结果是在约1V、100mA/cm² 下稳定运行1000小时，由空气捕集液产一氧化碳的能耗为22GJ/吨 CO、碳利用率超过90%。作者称，此前同类电化学系统通常不足100小时即失效，而传统热再生路线全流程能耗超过35GJ/吨 CO。",
+              "kind": "fact",
+              "verification": "single_source",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "enabling 1,000 h of stable operation at ~1 V and 100 mA cm−2, and CO production from air at 22 GJ t−1 with >90% carbon utilization."
+                }
+              ]
+            },
+            {
+              "text": "论文报告的是器件级结果；摘要未给出中试放大后的衰减数据与成本，距工业部署仍需工程验证。",
+              "kind": "limitation",
+              "verification": "single_source",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "1,000 h of stable operation at ~1 V and 100 mA cm−2"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Reactive direct air capture runs stably for 1,000 hours, producing CO at 22 GJ per tonne",
+            "paragraphs": [
+              "A peer-reviewed paper published online in Nature Energy on November 27 shows that a team from Northwestern University and others fed direct-air-capture liquid directly into an electrolyzer and replaced anodic oxygen evolution with gas-fed hydrogen oxidation, keeping the proton transference number at about 1 and suppressing cathode acidification and hydrogen evolution side reactions.",
+              "The result was 1,000 hours of stable operation at about 1 V and 100 mA/cm², with CO production from air-capture liquid at 22 GJ per tonne of CO and carbon utilization above 90%. The authors say previous electrochemical systems of this kind typically failed within 100 hours, while the conventional thermal-regeneration route has an end-to-end energy burden above 35 GJ per tonne of CO.",
+              "The paper reports device-level results; the abstract does not give degradation data or costs after pilot-scale scale-up, and industrial deployment still requires engineering validation."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-01",
+  "window_start": "2026-11-24T12:00:00+08:00",
+  "window_end": "2026-12-01T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-02T14:48:42.627143+08:00",
+  "edition": "technology-energy"
+}

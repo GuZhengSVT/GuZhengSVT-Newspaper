@@ -1,0 +1,196 @@
+{
+  "title": "ACGN · Galgame / 新番播出与情报",
+  "summary": "本期收录《魔法少女ノ因習村》Steam 版定档2027年4月27日、《一拳超人》第三季后半定档2027年1月9日，以及川原礫新作《デモンズ・クレスト》2027年1月8日电视开播。",
+  "sections": [
+    {
+      "id": "galgame",
+      "name": "Galgame",
+      "articles": [
+        {
+          "event_key": "manomura-steam-20270427",
+          "facts": [
+            {
+              "text": "Good Smile Company 宣布，Acacia（Re,AER 旗下游戏品牌）开发的冒险游戏《魔法少女ノ因習村》Steam 版定于2027年4月27日发售。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "『魔法少女ノ因習村』発売日が2027年4月27日に決定 INDIE Live Expoで最新OP映像を初公開"
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "『魔法少女ノ因習村（まのむら）』Steam版の発売日が2027年4月27日に決定。最新OP映像も公開。"
+                }
+              ]
+            },
+            {
+              "text": "作品以“因習村”为舞台，是魔法少女题材的生贄悬疑小说游戏；Acacia 此前的作品为《魔法少女ノ魔女裁判》。官方在 INDIE Live Expo 2026.12.1 上首次公开最新 OP 影像。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "「魔法少女ノ魔女裁判」のAcaciaが手がける生贄サスペンスノベル，「魔法少女ノ因習村」PC版は2027年4月27日に発売決定"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "INDIE Live Expoで最新OP映像を初公開"
+                }
+              ]
+            }
+          ],
+          "importance": "重要",
+          "published_at": "2026-12-02T12:00:00+09:00",
+          "reliability": "A",
+          "summary": "Good Smile Company 宣布 Acacia 开发的悬疑视觉小说《魔法少女ノ因習村》Steam 版定于2027年4月27日发售，最新 OP 影像在 INDIE Live Expo 首次公开。",
+          "title": "《魔法少女ノ因習村》Steam 版定档2027年4月27日",
+          "verification": "official_statement",
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "《魔法少女ノ因習村》Steam Version Set for April 27, 2027",
+            "paragraphs": [
+              "Good Smile Company announced that the Steam version of the adventure game 《魔法少女ノ因習村》, developed by Acacia (a game brand under Re,AER), is scheduled for release on April 27, 2027.",
+              "Set in “因習村,” the work is a magical girl-themed suspense novel game about human sacrifice; Acacia’s previous work was 《魔法少女ノ魔女裁判》. The official latest OP video was first unveiled at INDIE Live Expo 2026.12.1."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "anime",
+      "name": "新番播出与情报",
+      "articles": [
+        {
+          "event_key": "opm-s3-cour2-20270109",
+          "facts": [
+            {
+              "text": "官方公布，电视动画《一拳超人》第三季第2クール将于2027年1月9日起每周六23时在东京电视台系6局网络播出，第2弹 PV 同时公开。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "アニメ『ワンパンマン』第3期第2クール2027年1月9日より毎週土曜23時～テレ東系列6局ネットにて放送開始することが決定！第3期第2クールの最新映像となるPV第2弾も公開！"
+                }
+              ]
+            },
+            {
+              "text": "新加入的声优为日笠阳子（サイコス役）与岩田光央（ブサイク大総統役）。第2クール要到2027年1月9日才开播，目前没有可引用的成片评价。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "また、新キャストとしてサイコス役に日笠陽子さん、ブサイク大総統役に岩田光央さんが決定。"
+                }
+              ]
+            }
+          ],
+          "importance": "重要",
+          "published_at": "2026-12-01T12:00:00+09:00",
+          "reliability": "A",
+          "summary": "官方公布《一拳超人》第三季第2クール2027年1月9日起每周六23时在东京电视台系6局播出，第2弹 PV 与新角色声优同时解禁。",
+          "title": "《一拳超人》第三季后半定档2027年1月9日，日笠阳子、岩田光央加盟",
+          "verification": "official_statement",
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "One-Punch Man Season 3 Second Cour Set for January 9, 2027; Yoko Hikasa and Mitsuo Iwata Join Cast",
+            "paragraphs": [
+              "It was officially announced that the second cour of the TV anime One-Punch Man Season 3 will air from January 9, 2027, every Saturday at 23:00 on the six-station TV Tokyo affiliate network, with the second PV also released.",
+              "The newly added voice actors are Yoko Hikasa (as Psykos) and Mitsuo Iwata (as Ugly Grand Marshal). As the second cour does not begin until January 9, 2027, no reviews of completed episodes are currently available for citation."
+            ]
+          }
+        },
+        {
+          "event_key": "demons-crest-tv-20270108",
+          "facts": [
+            {
+              "text": "Production I.G 官网12月1日发布消息，电视动画《デモンズ・クレスト》定于2027年1月8日开播，具体播出时间与电视台等概要由官网与官方 SNS 另行公布。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "2027年1月8日(金)より、アニメ『デモンズ・クレスト』のTV放送が決定しました！"
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "放送概要は、公式HP・SNSをご確認ください。"
+                }
+              ]
+            },
+            {
+              "text": "作品版权标注为川原礫／Straight Edge／デモンズ・クレスト プロジェクト，属于川原礫的新作。官网新闻列表显示第2弹 PV 已先行解禁，目前公开信息仍以播出安排与预告为主。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "川原 礫／ストレートエッジ／デモンズ・クレスト プロジェクト"
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "『デモンズ・クレスト』第2弾PV解禁！"
+                }
+              ]
+            }
+          ],
+          "importance": "重要",
+          "published_at": "2026-12-01T18:22:00+09:00",
+          "reliability": "A",
+          "summary": "Production I.G 官网宣布，川原礫新作电视动画《デモンズ・クレスト》定于2027年1月8日开播，播出概要将在官网与官方 SNS 公布。",
+          "title": "川原礫新作《デモンズ・クレスト》定档2027年1月8日电视开播",
+          "verification": "official_statement",
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Kawahara Reki's New Work Demons' Crest Set to Premiere on TV on January 8, 2027",
+            "paragraphs": [
+              "Production I.G's official website announced on December 1 that the TV anime Demons' Crest is scheduled to premiere on January 8, 2027; details such as the specific broadcast time and stations will be announced separately on the official website and official social media.",
+              "The copyright is credited as Kawahara Reki / Straight Edge / Demons' Crest Project, and the work is a new title by Kawahara Reki. The official website's news list shows that the second promotional video has already been released in advance; currently available information remains mainly the broadcast schedule and previews."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://corporate.goodsmile.com/ja/news/4566/",
+      "title": "『魔法少女ノ因習村』発売日が2027年4月27日に決定 INDIE Live Expoで最新OP映像を初公開 | グッドスマイルカンパニー",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.famitsu.com/article/202612/95769",
+      "title": "『魔法少女ノ因習村』新たな発売日は2027年4月27日。『まのさば』のAcaciaによる因習村の魔法少女生贄サスペンスノベル",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://www.4gamer.net/games/938/G093859/20261201053/",
+      "title": "「魔法少女ノ魔女裁判」のAcaciaが手がける生贄サスペンスノベル，「魔法少女ノ因習村」PC版は2027年4月27日に発売決定",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://onepunchman-anime.net/news/archives/7997",
+      "title": "アニメ『ワンパンマン』第3期第2クール、2027年1月9日より放送開始！放送情報、PV第2弾、新キャストを解禁！",
+      "published_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://www.animatetimes.com/news/details.php?id=1796121300",
+      "title": "アニメ『ワンパンマン』第3期第2クール　新キャストに日笠陽子、岩田光央",
+      "published_at": null
+    },
+    {
+      "id": "s6",
+      "url": "https://production-ig.co.jp/hotnews/2026/120101.html",
+      "title": "Production I.G｜『デモンズ・クレスト』2027年1月８日(金)よりTV放送決定！",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-02",
+  "window_start": "2026-11-25T12:00:00+08:00",
+  "window_end": "2026-12-02T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-02T17:18:26.855828+08:00",
+  "edition": "acgn-c47fb381c2"
+}

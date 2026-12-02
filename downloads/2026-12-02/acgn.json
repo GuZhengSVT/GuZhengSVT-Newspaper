@@ -1,0 +1,304 @@
+{
+  "title": "ACGN",
+  "summary": "本期收录米哈游《星布谷地》12月4日开服、《绝地潜兵2》试推新类型战争债券与フリュー魂系新作公布、《Invincible VS》新预告引发的讨论，以及《葬送的芙莉莲》2027年恢复连载。",
+  "sections": [
+    {
+      "id": "gacha",
+      "name": "二游",
+      "articles": [
+        {
+          "event_key": "petit-planet-open-beta-20261204",
+          "facts": [
+            {
+              "text": "米哈游宣布，生活模拟游戏《星布谷地》（Petit Planet）已开启预下载，将于12月4日开服。游戏登陆 PC、iOS 与安卓平台，三端数据互通，官网仍提示预约。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "《星布谷地》现已开启预下载，12 月 4 日正式开服，三端数据互通"
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "Weave Your Dreams Beneath the Stars! Pre-register now for HoYoverse's brand-new cosmic life sim!"
+                }
+              ]
+            },
+            {
+              "text": "官方把这款作品定位为星际田园生活模拟：玩家在星球上经营家园，可以赶海、种田。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "玩家可体验赶海、种田等星际田园生活"
+                }
+              ]
+            }
+          ],
+          "importance": "重大",
+          "published_at": "2026-12-01T15:39:04+08:00",
+          "reliability": "A",
+          "summary": "米哈游宣布生活模拟游戏《星布谷地》12月4日开服，预下载已开放，PC、iOS、安卓三端数据互通。",
+          "title": "《星布谷地》12月4日开服：米哈游首款生活模拟游戏开放预下载",
+          "verification": "official_statement",
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Petit Planet Opens Pre-Download Ahead of December 4 Launch: miHoYo's First Life Simulation Game",
+            "paragraphs": [
+              "miHoYo announced that its life simulation game Petit Planet has opened pre-download and will launch on December 4. The game will be available on PC, iOS, and Android, with data shared across all three platforms, while the official website still prompts reservations.",
+              "The official positioning describes the title as an interstellar pastoral life simulation: players run a home on a planet and can go beachcombing and farm."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "games",
+      "name": "其他热门新作",
+      "articles": [
+        {
+          "event_key": "helldivers2-essential-warbond-20261208",
+          "title": "《绝地潜兵2》试推700超级点券的新类型战争债券，12月8日上线",
+          "summary": "Arrowhead 公布新类型“Essential Warbond”，压缩为两页、售价700超级点券，低于常规1000点券，官方称目前只计划做一次，12月8日上线。",
+          "published_at": "2026-12-02T05:25:40+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "Arrowhead 在《绝地潜兵2》中试推名为“Essential Warbond”的新类型战争债券。据其 Steam 博客文章，该债券压缩为两页，售价700超级点券，低于 Premium Warbond 的1000点券。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "the Essential Warbond is 700 Super Credits rather than the 1000 Super Credits for a Premium Warbond."
+                }
+              ]
+            },
+            {
+              "text": "开发方称目前只计划做这一次，用以收集玩家反馈；该债券定于12月8日上线。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "Currently this is planned to be a one-off"
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "You'll be able to pick this Warbond up next week on December 8th."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Helldivers 2 trials new type of Warbond at 700 Super Credits, launching December 8",
+            "paragraphs": [
+              "Arrowhead is trialing a new type of Warbond in Helldivers 2 called the “Essential Warbond.” According to its Steam blog post, the Warbond is compressed into two pages and priced at 700 Super Credits, lower than the Premium Warbond’s 1,000 Super Credits.",
+              "The developer says it currently plans to do this only once, to collect player feedback; the Warbond is set to launch on December 8."
+            ]
+          }
+        },
+        {
+          "event_key": "astercord-announce-20261201",
+          "title": "フリュー公布魂系动作新作《アスターコード》，2027年登陆 Steam",
+          "summary": "日本厂商フリュー在 INDIE Live Expo 公布原创魂系动作游戏《アスターコード》，2027年 Steam 发售，剧本由《デモンベイン》的鋼屋ジン执笔。",
+          "published_at": "2026-12-01T22:00:00+09:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "フリュー在12月1日播出的“INDIE Live Expo 2026.12.1”上公布原创新作《アスターコード／ASTERCORD》，平台为 PC（Steam），预定2027年发售。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "フリューは本日（2026年12月1日）配信された「INDIE LIVE EXPO 2026.12.1」にて，新作ソウルライクアクション「アスターコード」を発表した。"
+                },
+                {
+                  "source_id": "s5",
+                  "quote": "フリューの新作ソウルライクアクションゲーム『アスターコード／ASTERCORD』が発表された。PC（Steam）で2027年に発売予定。"
+                }
+              ]
+            },
+            {
+              "text": "按官方介绍，作品以两名少女与昔日同伴对峙为主线，主题是“离别”；剧本由执笔《デモンベイン》的鋼屋ジン担当，宣传语称“战斗越多，与搭档的离别越近”。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "2人の少女がかつての仲間と対峙する“別れ”をテーマにしたソウルライクアクション"
+                },
+                {
+                  "source_id": "s5",
+                  "quote": "『アスターコード』フリュー新作は「戦うほど相棒との別れが近づくソウルライクアクション」。『デモンベイン』鋼屋ジンがシナリオを担当"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "FuRyu Announces Soulslike Action Game Astercord, Coming to Steam in 2027",
+            "paragraphs": [
+              "FuRyu announced its original new title Astercord during the \"INDIE Live Expo 2026.12.1\" broadcast on December 1. The game is planned for PC (Steam) and is scheduled for release in 2027.",
+              "According to the official description, the story centers on two girls confronting former companions, with \"parting\" as its theme. The script is written by Jin Haganeya, who wrote Demonbane, and the promotional tagline says, \"The more you fight, the closer you come to parting with your partner.\""
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "game-community",
+      "name": "热门游戏事件与热梗",
+      "articles": [
+        {
+          "event_key": "invincible-vs-agent-spider-20261208",
+          "facts": [
+            {
+              "text": "IGN 报道，《Invincible VS》发布的 Agent Spider 预告戏仿了 Gwen Stacy 之死：Atom Eve 坠落时，Agent Spider 用蛛丝拉住她，却导致其脊柱折断。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "She eventually begins to plummet to her doom, causing Agent Spider to panic and shoot a line of web at her... snapping her spine."
+                }
+              ]
+            },
+            {
+              "text": "Agent Spider 将于12月8日作为可玩角色加入这款 3v3 格斗游戏。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "On December 8, the game will add Agent Spider, Skybound's legally distinct version of Marvel's webhead, as a playable character."
+                }
+              ]
+            }
+          ],
+          "importance": "重要",
+          "published_at": "2026-12-02T07:37:15+08:00",
+          "reliability": "B",
+          "summary": "IGN 报道，《Invincible VS》新预告让 Agent Spider 用蛛丝接住坠落的 Atom Eve 却拉断其脊柱，戏仿 Gwen Stacy 之死；该角色12月8日作为可玩角色加入。",
+          "title": "《Invincible VS》新预告戏仿 Gwen Stacy 之死，Agent Spider 12月8日参战",
+          "verification": "single_source",
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "New Invincible VS Trailer Parodies Gwen Stacy's Death; Agent Spider Joins the Fight on December 8",
+            "paragraphs": [
+              "IGN reports that the Agent Spider trailer for Invincible VS parodies Gwen Stacy's death: as Atom Eve falls, Agent Spider catches her with webbing, but causes her spine to break.",
+              "Agent Spider will join this 3v3 fighting game as a playable character on December 8."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "acgn-community",
+      "name": "其他 ACGN 事件与社区热点",
+      "articles": [
+        {
+          "event_key": "frieren-serialization-resume-2027",
+          "title": "《葬送的芙莉莲》2027年恢复连载，外传《别谭》开始短期集中连载",
+          "summary": "小学馆宣布《葬送的芙莉莲》本编将于2027年在《周刊少年Sunday》恢复连载，改编自小说的《别谭》于12月2日发售的杂志开始短期集中连载。",
+          "published_at": "2026-12-02T10:00:00+09:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "《葬送的芙莉莲》将于2027年在《周刊少年Sunday》恢复连载。该作因原作山田钟人、作画阿部司的身体状况自2025年10月起休载，小学馆表示本编预定2027年内恢复系列连载。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "人気漫画『葬送のフリーレン』が、2027年に『週刊少年サンデー』で連載が再開されることが発表された。"
+                },
+                {
+                  "source_id": "s7",
+                  "quote": "同作は原作・山田鐘人氏、作画・アベツカサ氏の体調を考えて、2025年10月より休載しており"
+                },
+                {
+                  "source_id": "s7",
+                  "quote": "小学館は「『葬送のフリーレン』本編も2027年中のシリーズ連載再開を予定しております」と説明した。"
+                }
+              ]
+            },
+            {
+              "text": "短期集中连载《葬送的芙莉莲 别谭》同日在12月2日发售的《周刊少年Sunday》上开始，把小说《小说 葬送的芙莉莲 ～前奏～》漫画化，山田钟人监修、阿部司作画，首回刊登描写菲伦与海塔往日日常的“やすらぎの日々”。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "短期集中連載『葬送のフリーレン 別譚』が、本日2日発売の『週刊少年サンデー』にてスタート。"
+                },
+                {
+                  "source_id": "s7",
+                  "quote": "『小説 葬送のフリーレン～前奏～』の物語を、原作・山田鐘人氏が監修し、作画・アベツカサ氏が描く短期集中連載で、同号では「前奏」の1巻より、フェルンとハイターの在りし日を描いた「やすらぎの日々」が掲載。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Frieren: Beyond Journey's End to Resume in 2027; Spinoff Bessatsu Launches Short-Term Serialization",
+            "paragraphs": [
+              "Frieren: Beyond Journey's End will resume serialization in Weekly Shonen Sunday in 2027. The series has been on hiatus since October 2025 due to the health of original story writer Kanehito Yamada and illustrator Tsukasa Abe, and Shogakukan said the main series is scheduled to resume serialization within 2027.",
+              "The short-term serialization Frieren: Beyond Journey's End: Bessatsu began in the December 2 issue of Weekly Shonen Sunday, adapting the novel Frieren: Beyond Journey's End: Prelude into manga, with supervision by Kanehito Yamada and art by Tsukasa Abe; the first installment runs “Yasuragi no Hibi,” depicting Fern and Heiter’s daily lives in the past."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ithome.com/1/035/055.htm",
+      "title": "米哈游首款生活模拟游戏《星布谷地》开启预下载：三端数据互通、12 月 4 日开服",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://planet.hoyoverse.com/zh-cn/news?detail=167464",
+      "title": "Petit Planet Official Website",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://www.rockpapershotgun.com/arrowhead-are-trying-out-a-new-type-of-essential-warbond-in-helldivers-2-that-isnt-as-essential-as-its-name-suggests-but-it-is-cheaper-than-normal-at-least",
+      "title": "Arrowhead are trying out a new type of Essential Warbond in Helldivers 2 that isn't as essential as its name suggests, but it is cheaper than normal at least",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://www.4gamer.net/games/061/G106129/20261201061/",
+      "title": "フリューの新作「アスターコード」が発表に。2人の少女がかつての仲間と対峙する“別れ”をテーマにしたソウルライクアクション",
+      "published_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://www.famitsu.com/article/202612/95739",
+      "title": "『アスターコード』フリュー新作は「戦うほど相棒との別れが近づくソウルライクアクション」。『デモンベイン』鋼屋ジンがシナリオを担当",
+      "published_at": null
+    },
+    {
+      "id": "s6",
+      "url": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+      "title": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+      "published_at": null
+    },
+    {
+      "id": "s7",
+      "url": "https://www.oricon.co.jp/news/2496350/full/",
+      "title": "『葬送のフリーレン』来年連載再開へ　小説を漫画化した『別譚』短期集中連載スタート",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-02",
+  "window_start": "2026-12-01T12:00:00+08:00",
+  "window_end": "2026-12-02T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-02T17:18:26.847684+08:00",
+  "edition": "acgn"
+}

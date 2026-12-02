@@ -1,0 +1,388 @@
+{
+  "title": "科技日报：亚马逊开放 Ergo，OpenAI 与 AWS 加码企业智能体",
+  "summary": "本期日报聚焦亚马逊 1.1 万亿参数开放权重模型 Ergo、OpenAI 与 AWS 的企业 AI 合作，以及 Vera Rubin 在 EC2 正式可用。",
+  "highlights": [
+    "亚马逊发布 1.1 万亿参数开放权重模型 Ergo",
+    "OpenAI 与 AWS 将 GPT-6 Cyber 引入 Bedrock",
+    "Vera Rubin 的 EC2 P7 实例正式可用",
+    "DeepMind 开放 CellGemma 权重"
+  ],
+  "coverage_notes": [
+    "2026-12-01 10:15/10:18 新华社、人民网已首次披露天罡系统01组卫星发射成功；中新网12:04稿为同一事件加背景，未构成实质新增事实，故不收入2026-12-02日报；space栏目留空。",
+    "digital栏目窗口内无可核查的重要消费电子新品，仅有配件级产品、配色更新、未确认爆料及窗口外开售。",
+    "Ai2 DR Tulu 2 页面仅有日期，无法确认在12:00+08后发布，暂缓。",
+    "英伟达多模型公告为拼盘且索引时间早于窗口，剔除。",
+    "OpenAI 侧原文返回403，OpenAI–AWS稿仅据AWS公告，可靠性B。",
+    "communications栏目仅收重大突破；1Tbps地面无线验证审稿为重要，未达栏目门槛，留空。"
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "published_at": "2026-12-01T17:01:46+00:00"
+    },
+    {
+      "id": "s2",
+      "title": "谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题",
+      "url": "https://www.ithome.com/1/035/443.htm",
+      "published_at": "2026-12-02T10:12:07+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "title": "Amazon Ergo model card",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "published_at": null
+    },
+    {
+      "id": "s5",
+      "title": "AWS builds for more ambitious agents",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "published_at": null
+    },
+    {
+      "id": "s6",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "published_at": "2026-12-01T18:00:22+00:00"
+    },
+    {
+      "id": "s7",
+      "title": "Amazon EC2 P7 Vera Rubin instances are now available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "published_at": null
+    },
+    {
+      "id": "s8",
+      "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
+      "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+      "published_at": null
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "name": "人工智能",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "ai/amazon-ergo-open-weights-2026-12-01",
+          "title": "亚马逊发布1.1万亿参数开放权重模型 Ergo，主打智能体编程与低成本",
+          "summary": "亚马逊在 re:Invent 发布 1.1 万亿参数 MoE 开放权重模型 Ergo，主打编程智能体与低成本推理，性能与价格均为官方口径。",
+          "published_at": "2026-12-02T01:45:05+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "follow_up": true,
+          "new_facts": "",
+          "facts": [
+            {
+              "text": "12月1日，亚马逊 Frontier Model Research 在 re:Invent 发布开放权重模型 Amazon Ergo；采用混合专家架构，总参数1.1万亿、每词元激活550亿，支持100万词元上下文，已在 Bedrock 正式可用。权重按 Amazon Ergo 开放权重许可免费提供，可修改、再分发并用于商业产品。",
+              "kind": "fact",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "We're also excited to be releasing Ergo as a fully open-weights model."
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "Amazon Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "The license is free of charge. You can run, fine-tune, modify, and redistribute Ergo, and build it into commercial products"
+                },
+                {
+                  "source_id": "s5",
+                  "quote": "now generally available"
+                }
+              ]
+            },
+            {
+              "text": "亚马逊称，Ergo 在其报告的7项编程基准中位列美国开放权重模型第一、在全部对比的开放权重模型中居首或次席；在自建留出任务上优于其测试的所有开放权重模型及上一代专有模型。AI SWE 上平均每任务14.3分钟、1.41美元，比 Kimi K3.1 Pro 快50%、成本低约10%；Bedrock 上提供每秒逾400输出词元，定价每百万输入/输出词元1美元/3美元。",
+              "kind": "fact",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "It ranks first among U.S. open-weights models on all seven coding benchmarks we report, and first or second among all the open-weights models we compare against."
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost."
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens, at over 400 output tokens per second."
+                }
+              ]
+            },
+            {
+              "text": "上述对比为亚马逊自行测试，整体结论仍待第三方复现；Turbo 模式约2200词元/秒，仅限量预览，价格未公布；该版本仅支持文本输入。",
+              "kind": "limitation",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "Turbo mode reaches 2,200 and is available in limited preview, with pricing to be announced later."
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "Text only: Amazon Ergo cannot read images, screenshots, or diagrams in this release."
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "Unmarked cells: our runs."
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for agentic coding at low cost",
+            "paragraphs": [
+              "On December 1, Amazon Frontier Model Research released Amazon Ergo, an open-weights model, at re:Invent; it uses a mixture-of-experts architecture with 1.1 trillion total parameters and 55 billion activated per token, supports a 1-million-token context window, and is now generally available on Bedrock. The weights are free under the Amazon Ergo Open-Weights License and can be modified, redistributed and used in commercial products.",
+              "Amazon says Ergo ranks first among U.S. open-weights models on all seven coding benchmarks it reports and first or second among all open-weights models it compares; on its own held-out tasks it outperformed every open-weights model it tested and the previous generation of proprietary models. On AI SWE it averages 14.3 minutes and $1.41 per task, 50% faster than Kimi K3.1 Pro at about 10% lower cost; on Bedrock it delivers more than 400 output tokens per second at $1 per million input tokens and $3 per million output tokens.",
+              "The comparisons are Amazon's own tests and the overall conclusions await third-party replication. Turbo mode reaches about 2,200 tokens per second in limited preview, with pricing not yet announced; this version supports text input only."
+            ]
+          }
+        },
+        {
+          "event_key": "ai/openai-aws-enterprise-ai-2026-12-01",
+          "title": "OpenAI 与 AWS 扩大合作：GPT-6 Cyber 经 Daybreak 上 Bedrock，最高2500万美元额度",
+          "summary": "AWS 与 OpenAI 扩大合作，把 GPT-6 Cyber 经 Daybreak 引入 Bedrock，并提供最高 2500 万美元额度与联合驻场工程。",
+          "published_at": "2026-12-02T00:39:10+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "official_statement",
+          "follow_up": true,
+          "new_facts": "",
+          "facts": [
+            {
+              "text": "12月1日，AWS 与 OpenAI 在 re:Invent 宣布扩大今年早些时候达成的合作：符合条件的企业客户可在 Amazon Bedrock 上通过 Daybreak Red 调用 GPT-6 Cyber，GPT-6 Sol 与 GPT-6 Luna 走 Daybreak Blue；OpenAI 另提供最高2500万美元的 AWS 额度，面向关键服务行业的符合条件客户，每家5万美元，用于测试这些网络安全模型。",
+              "kind": "fact",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "GPT‑6 Cyber through Daybreak Red and GPT‑6 Sol and GPT-6 Luna through Daybreak Blue"
+                },
+                {
+                  "source_id": "s8",
+                  "quote": "$50,000 per eligible customer in essential services industries and a total of $25 million in AWS credits"
+                }
+              ]
+            },
+            {
+              "text": "双方称，这是云厂商与 AI 实验室首次联合派驻前置工程师，AWS 与 OpenAI 团队进入客户自有环境做部署；AWS Continuum 已与 Daybreak 打通，Codex 中的按需漏洞扫描结果会送入 Continuum 评估。GPT-6.2 Cyber 将随后上线。上述能力与额度均为双方公告口径，公告未附第三方测试或独立客户验证结果。",
+              "kind": "limitation",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "the first cloud provider and AI lab to jointly staff and deliver forward-deployed engineering inside the customer's own environment"
+                },
+                {
+                  "source_id": "s8",
+                  "quote": "GPT‑6.2 Cyber is coming soon"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "OpenAI and AWS expand partnership: GPT-6 Cyber comes to Bedrock via Daybreak, with up to $25 million in credits",
+            "paragraphs": [
+              "On December 1, AWS and OpenAI announced at re:Invent an expansion of the partnership they reached earlier this year: eligible enterprise customers can access GPT-6 Cyber on Amazon Bedrock through Daybreak Red, while GPT-6 Sol and GPT-6 Luna are available through Daybreak Blue. OpenAI is also offering up to $25 million in AWS credits, $50,000 per eligible customer in essential-services industries, to test these cybersecurity models.",
+              "The two companies say this is the first time a cloud provider and an AI lab have jointly staffed and delivered forward-deployed engineering, with AWS and OpenAI teams working inside customers' own environments. AWS Continuum is now integrated with Daybreak, and on-demand vulnerability scans in Codex send findings to Continuum for evaluation. GPT-6.2 Cyber is coming soon. The capabilities and credits are as described in the joint announcement, which did not include third-party tests or independent customer validation results."
+            ]
+          }
+        },
+        {
+          "event_key": "ai/cellgemma-open-model-2026-12-01",
+          "title": "谷歌 DeepMind 开放 CellGemma 权重，用模型预测细胞药物反应并在实验室验证",
+          "summary": "DeepMind 发布 Apache 2.0 开放权重的 CellGemma，称可在细胞层面预测药物与基因扰动反应，并在甲状腺癌细胞系中验证 CAR-T 增敏；结果来自预印本。",
+          "published_at": "2026-12-02T01:01:46+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "follow_up": true,
+          "new_facts": "",
+          "facts": [
+            {
+              "text": "12月1日，谷歌 DeepMind 发布开放权重模型 CellGemma，基于 Gemma 4 E4B 架构，在逾5.64亿个细胞状态上训练，用于预测人细胞对小分子药物、细胞因子、CRISPR 扰动和患者肿瘤治疗数据的反应。权重以 Apache 2.0 许可开放，可在单张现代工作站 GPU 上本地运行。",
+              "kind": "fact",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Trained on more than 564 million cell states"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "releasing CellGemma under an open Apache 2.0 license"
+                }
+              ]
+            },
+            {
+              "text": "谷歌称，模型为近2万个基因各设专用词元，在其研究的全部32项基准评估中优于群体均值，且是研究中唯一做到这一点的模型。团队与学术伙伴对近2万个人类基因、1.5万种药物做了逾百万次虚拟筛选，筛出的候选药在 GPNMB 低表达的甲状腺癌细胞系中提高了该蛋白表达；先用药物预处理、再加入 GPNMB CAR-T 细胞可清除肿瘤细胞，单用 CAR-T 则不能。",
+              "kind": "fact",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "nearly 20,000 dedicated tokens"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "the only model in our study to beat the population average across all 32 benchmark evaluations"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy — a finding verified in the lab."
+                }
+              ]
+            },
+            {
+              "text": "该结果仅为细胞层面的实验室概念验证，论文以预印本形式发布、尚未经同行评审；目前仅在实验室中验证，尚未在人体患者中证实疗效。",
+              "kind": "limitation",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Read the full scientific preprint"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "a finding verified in the lab"
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "它还不是经过临床验证的癌症疗法，也没有在人体患者身上证实疗效。"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "Google DeepMind opens CellGemma weights, a model that predicts cell responses to drugs and was tested in the lab",
+            "paragraphs": [
+              "On December 1, Google DeepMind released CellGemma, an open-weights model built on the Gemma 4 E4B architecture and trained on more than 564 million cell states to predict how human cells respond to small-molecule drugs, cytokines, CRISPR perturbations and treatment data from patient tumors. The weights are released under the Apache 2.0 license and can run locally on a single modern workstation GPU.",
+              "Google says the model gives nearly 20,000 dedicated tokens to individual genes and beat the population average across all 32 benchmark evaluations in its study, the only model in the study to do so. The team and academic partners ran more than a million virtual screens across nearly 20,000 human genes and 15,000 drugs; prioritized candidates increased GPNMB protein expression in thyroid cancer cell lines with low GPNMB. Pretreating the tumor cells with the drugs before adding GPNMB CAR-T cells eliminated the tumor cells, while CAR-T cells alone did not.",
+              "The result is only a laboratory proof-of-concept at the cell level. The paper was released as a preprint and has not been peer-reviewed; it has been validated only in the laboratory and has not been shown to be effective in human patients."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "航天宇航",
+      "empty_reason": "2026-12-01 10:15/10:18 新华社、人民网已首次披露天罡系统01组卫星发射成功；中新网12:04稿为同一事件加背景，未构成实质新增事实，故不收入本期日报。",
+      "articles": []
+    },
+    {
+      "id": "hardware",
+      "name": "硬件",
+      "empty_reason": "",
+      "articles": [
+        {
+          "event_key": "hardware/nvidia-vera-rubin-ec2-ga-2026-12-01",
+          "title": "英伟达 Vera Rubin 在亚马逊 EC2 正式可用，P7 算力提升2.3至2.6倍",
+          "summary": "Vera Rubin 的 EC2 P7 实例在 AWS 正式可用，英伟达称算力较上代提升 2.3 至 2.6 倍，并给出显存带宽对比。",
+          "published_at": "2026-12-02T02:00:22+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "follow_up": true,
+          "new_facts": "",
+          "facts": [
+            {
+              "text": "12月1日，英伟达与 AWS 在 re:Invent 宣布，搭载 Vera Rubin 平台的 Amazon EC2 P7 UltraServers 与 P7 实例正式可用（generally available）。",
+              "kind": "fact",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available"
+                }
+              ]
+            },
+            {
+              "text": "英伟达称，P7-VeraRubin UltraServer 的 GPU 算力为上一代 P6e-GB300 的2.3倍，显存带宽为2.4倍，面向数万亿参数级混合专家与长上下文推理、大模型微调；P7-Rubin 实例算力为 P6-B300 的2.6倍，显存带宽为2倍，面向约1万亿参数以内模型的推理及强化学习后训练。双方同时称正推进将 Vera CPU 基础设施引入 AWS，并推进 Dynamo、Nemotron 3.5 Super VL 等软件集成。",
+              "kind": "fact",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "2.3x the GPU compute"
+                },
+                {
+                  "source_id": "s7",
+                  "quote": "2.3x the GPU compute and 2.4x the GPU memory bandwidth"
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "2.6x the GPU compute"
+                },
+                {
+                  "source_id": "s7",
+                  "quote": "2.6x the GPU compute and 2x the GPU memory bandwidth"
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "working to bring NVIDIA Vera CPU-based infrastructure to AWS"
+                }
+              ]
+            },
+            {
+              "text": "上述倍数均为厂商对比数据，未附第三方实测。",
+              "kind": "limitation",
+              "verification": "official_statement",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "2.3x the GPU compute"
+                },
+                {
+                  "source_id": "s7",
+                  "quote": "2.6x the GPU compute"
+                }
+              ]
+            }
+          ],
+          "bilingual": {
+            "title_en": "NVIDIA Vera Rubin goes generally available on Amazon EC2, with P7 compute up 2.3 to 2.6 times",
+            "paragraphs": [
+              "On December 1, NVIDIA and AWS announced at re:Invent that Amazon EC2 P7 UltraServers and P7 instances powered by the Vera Rubin platform are generally available.",
+              "NVIDIA says the P7-VeraRubin UltraServer delivers 2.3 times the GPU compute and 2.4 times the memory bandwidth of the previous-generation P6e-GB300, and is aimed at multi-trillion-parameter mixture-of-experts and long-context reasoning and large-model fine-tuning; the P7-Rubin instance delivers 2.6 times the compute and 2 times the memory bandwidth of P6-B300, and is aimed at inference for models of up to about 1 trillion parameters and reinforcement-learning post-training. The companies also say they are working to bring Vera CPU-based infrastructure to AWS and to advance software integrations including Dynamo and Nemotron 3.5 Super VL.",
+              "The multiples are vendor comparisons and were not accompanied by third-party measurements."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "digital",
+      "name": "数码",
+      "empty_reason": "窗口内无可核查的重要消费电子新品，仅有配件级产品、配色更新、未确认爆料及窗口外开售，故不收录。",
+      "articles": []
+    },
+    {
+      "id": "communications",
+      "name": "信息与通信",
+      "empty_reason": "栏目仅收重大突破或重大事件；1Tbps激光通信为地面无线验证、国内纪录，审稿重要性为重要，未达重大门槛，故不收录。",
+      "articles": []
+    }
+  ],
+  "date": "2026-12-02",
+  "window_start": "2026-12-01T12:00:00+08:00",
+  "window_end": "2026-12-02T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-02T14:48:42.620209+08:00",
+  "edition": "technology"
+}
