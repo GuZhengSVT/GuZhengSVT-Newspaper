@@ -1,0 +1,451 @@
+{
+  "title": "2026年12月4日政治正刊：基辅购物中心遇袭致4死26伤，黄仁勋赴美参议院作证",
+  "summary": "本期政治正刊在8个栏目中收录5个栏目、共8篇已验收稿件，无重复事件。俄乌栏目以基辅奥博隆区购物中心遭袭为当日最重大事件（基辅市警方称4死26伤），并收录欧盟成员国同意收紧对俄签证政策；中东栏目收录四名叙利亚军官在沙特海军演习中死亡（叙官员对路透称死于胡塞袭击，胡塞方面另有说法）及贝内特拒绝依赖阿拉伯裔政党、艾森科特组阁受挫；欧洲栏目为挪威工党未续任诺贝尔和平奖委员会主席、英法称伯纳姆—马克龙通话记录系伪造；美国栏目为黄仁勋在参议院银行委员会听证会上称相信公司芯片被走私至中国；中国栏目为国家广电总局开展微短剧整治并称已下架约50万部。南美、非洲及其他三个栏目本期已检索，无通过验收的合格稿件。",
+  "sections": [
+    {
+      "id": "politics-china",
+      "name": "中国",
+      "articles": [
+        {
+          "event_key": "china-microdrama-crackdown-20261203",
+          "title": "中国广电总局开展微短剧整治 称已下架约50万部",
+          "summary": "中国国家广播电视总局宣布开展新行动，规范微短剧行业，针对其称为“有害低俗”的内容，并称已下架约50万部被认定粗俗、重复或套路化的作品。",
+          "published_at": "2026-12-03T15:15:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "中国国家广播电视总局宣布开展新行动，规范快速增长的微短剧行业，针对其称为“有害低俗”的内容，包括过度物质主义、炫富和美化暴力。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "China's National Radio and Television Administration (NRTA) announced a new campaign on Tuesday to regulate the country's rapidly growing microdrama industry."
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "Regulators say they are targeting what they describe as \"harmful and vulgar\" content, including excessive materialism, flaunting of wealth and the glorification of violence."
+                }
+              ]
+            },
+            {
+              "text": "当局表示，已下架约50万部被认定粗俗、重复或套路化的微短剧。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Authorities say they have already removed around half a million microdramas deemed crass, repetitive or formulaic."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "China's NRTA launches micro-drama rectification, says about 500,000 taken down",
+            "paragraphs": [
+              "China's National Radio and Television Administration announced a new campaign to regulate the fast-growing micro-drama industry, targeting content it calls \"harmful and vulgar,\" including excessive materialism, flaunting wealth, and glorifying violence.",
+              "Authorities said about 500,000 micro-dramas deemed vulgar, repetitive, or formulaic have been taken down."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-us",
+      "name": "美国",
+      "articles": [
+        {
+          "event_key": "nvidia-huang-senate-hearing-20261203",
+          "title": "黄仁勋出席美参议院听证会 称相信英伟达芯片被走私至中国",
+          "summary": "英伟达首席执行官黄仁勋3日在美国参议院银行委员会听证会上称，相信装载公司芯片的计算机被走私至中国，并承认与Megaspeed前高管Alice Huang的私人关系。",
+          "published_at": "2026-12-04T06:57:00+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "corroborated",
+          "facts": [
+            {
+              "text": "英伟达首席执行官黄仁勋3日在美国参议院银行委员会听证会上表示，他认为装载公司芯片的计算机正被走私到中国。他说：“遗憾的是，我确实相信有装载我们芯片的计算机被走私。”他同时称，公司调查未发现相关指控的证据。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "regretfully, I do believe that computers are being smuggled with our chips in it"
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "Based on our investigation, we found no evidence that the claims were true."
+                }
+              ]
+            },
+            {
+              "text": "黄仁勋还承认与Megaspeed前高管Alice Huang存在性关系。据新加坡亚洲新闻台报道，他表示“我已把一切告诉妻子”，并称律师告知他无需在与安全许可相关的美国政府表格中披露这段关系。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "I've told my wife everything"
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "My understanding is that I did not have to disclose Alice in the form"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Jensen Huang Attends U.S. Senate Hearing, Says He Believes Nvidia Chips Are Being Smuggled to China",
+            "paragraphs": [
+              "Nvidia CEO Jensen Huang said at a U.S. Senate Banking Committee hearing on the 3rd that he believes computers loaded with the company's chips are being smuggled into China. He said, “Unfortunately, I do believe there are computers with our chips being smuggled.” He also said the company's investigation had found no evidence of the relevant allegations.",
+              "Huang also admitted to having a sexual relationship with former Megaspeed executive Alice Huang. According to Singapore's Channel NewsAsia, he said, “I have told my wife everything,” and said lawyers told him he did not need to disclose the relationship in a U.S. government form related to security clearance."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-europe",
+      "name": "欧洲",
+      "articles": [
+        {
+          "event_key": "burnham-macron-fake-call-20261203",
+          "title": "英法称伯纳姆—马克龙通话记录系伪造 俄方不质疑其真实性",
+          "summary": "英国和法国分别称一份据称是英国首相伯纳姆与法国总统马克龙通话的记录是假的，克里姆林宫和俄媒则作出愤怒回应。",
+          "published_at": "2026-12-04T02:48:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "英国和法国分别称，一份据称是英国首相安迪·伯纳姆与法国总统马克龙通话的记录是假的。唐宁街称：“这是假的。首相与其他世界领导人之间的通话记录都会在gov.uk上公布。”",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "This is fake. All readouts between the Prime Minister and other world leaders are published on gov.uk."
+                }
+              ]
+            },
+            {
+              "text": "法国方面称：“这当然是公然伪造。俄罗斯的宣传不值得任何关注。”",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "This is, of course, a blatant fake. Russian propaganda does not deserve any publicity,"
+                }
+              ]
+            },
+            {
+              "text": "克里姆林宫和俄罗斯媒体则作出愤怒回应，俄方称：“我们不质疑这段对话的真实性。”",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "We do not question the authenticity of this conversation, we are well aware of Mr Macron and Mr Burnham's mindset,"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "UK and France Say Burnham-Macron Call Record Is Forged; Russia Does Not Question Its Authenticity",
+            "paragraphs": [
+              "Britain and France separately said that a record purporting to be a call between British Prime Minister Andy Burnham and French President Macron is fake. Downing Street said: “This is fake. Records of the prime minister’s calls with other world leaders are published on gov.uk.”",
+              "The French side said: “This is of course a blatant forgery. Russian propaganda deserves no attention.”",
+              "The Kremlin and Russian media responded angrily, with the Russian side saying: “We do not question the authenticity of this conversation.”"
+            ]
+          }
+        },
+        {
+          "event_key": "norway-nobel-chair-replaced-20261203",
+          "title": "挪威工党更换诺贝尔和平奖委员会主席 系125年来首次",
+          "summary": "挪威执政党工党未续任诺贝尔和平奖委员会主席弗吕德内斯，他将于年底离任，成为该奖125年历史上首位任期未获续签即被更换的主席。",
+          "published_at": "2026-12-03T23:17:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "据英国广播公司报道，挪威执政党工党未续任诺贝尔和平奖委员会主席约尔根·瓦特内·弗吕德内斯，他将于年底离任，成为该奖125年历史上首位任期未获续签即被更换的主席。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "The head of the Nobel Peace Prize committee has been removed from his post in an unprecedented move by Norway's governing Labour party."
+                },
+                {
+                  "source_id": "s5",
+                  "quote": "Jørgen Watne Frydnes will leave his role at the end of the year, becoming the first in the Nobel Prize's 125-year history to be shuffled out of the role without having their term renewed."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Norwegian Labour Party Replaces Nobel Peace Prize Committee Chair, First in 125 Years",
+            "paragraphs": [
+              "According to BBC, Norway's ruling Labour Party did not renew the term of Jørgen Watne Frydnes, chair of the Norwegian Nobel Committee, who will step down at the end of the year, becoming the first chair in the prize's 125-year history to be replaced without having his term renewed."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-russia-ukraine",
+      "name": "俄乌战争",
+      "articles": [
+        {
+          "event_key": "kyiv-obolon-mall-strike-20261203",
+          "title": "基辅奥博隆区购物中心遭袭 警方称4死26伤",
+          "summary": "基辅市警方通报，俄方对首都奥博隆区一家购物中心的袭击造成4人死亡、26人受伤，并引发火灾和部分损毁。",
+          "published_at": "2026-12-04T06:21:00+08:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "基辅市国家警察局3日通报，俄方对首都奥博隆区一家购物中心的袭击已造成4人死亡、26人受伤。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "Четверо загиблих та 26 постраждалих: поліція документує наслідки ворожого удару по ТРЦ в Оболонському районі столиці"
+                }
+              ]
+            },
+            {
+              "text": "通报称，袭击引发火灾并造成购物中心部分损毁，爆炸冲击波还损坏了附近一栋住宅楼。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "Внаслідок російської атаки сталася пожежа та часткове руйнування у торгівельному центрі. Вибуховою хвилею пошкоджено також розташований поруч житловий будинок."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Shopping mall in Kyiv's Obolon district attacked; police say 4 dead, 26 injured",
+            "paragraphs": [
+              "Kyiv City National Police reported on the 3rd that a Russian attack on a shopping mall in the capital's Obolon district had killed 4 people and injured 26.",
+              "The report said the attack sparked a fire and partially damaged the shopping mall, and that the blast wave also damaged a nearby residential building."
+            ]
+          }
+        },
+        {
+          "event_key": "eu-russia-visa-restrictions-20261203",
+          "title": "欧盟成员国同意收紧对俄签证政策",
+          "summary": "欧盟成员国在司法和内政部长会议上同意收紧对俄罗斯公民的签证政策，包括加强审查、减少发放数量，以加大对俄压力。",
+          "published_at": "2026-12-03T23:37:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "欧盟成员国3日在布鲁塞尔举行的欧盟司法和内政部长会议上同意收紧对俄罗斯公民的签证政策，包括加强签证申请审查、减少签证发放数量。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "欧盟成员国同意收紧对俄签证政策"
+                },
+                {
+                  "source_id": "s7",
+                  "quote": "包括加强签证申请审查、减少签证发放数量"
+                }
+              ]
+            },
+            {
+              "text": "欧盟轮值主席国爱尔兰的司法部长吉姆·奥卡拉汉称，鉴于俄乌冲突仍在持续，此举旨在加大对俄罗斯政府的压力。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "鉴于俄乌冲突仍在持续，欧盟成员国同意加强对俄签证限制，以加大对俄罗斯政府的压力。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "EU Member States Agree to Tighten Visa Policy Toward Russia",
+            "paragraphs": [
+              "EU member states agreed on the 3rd at the EU Justice and Home Affairs Ministers meeting in Brussels to tighten the visa policy for Russian citizens, including strengthening visa application reviews and reducing the number of visas issued.",
+              "Irish Justice Minister Jim O’Callaghan, whose country holds the rotating EU presidency, said that given the ongoing Russia-Ukraine conflict, the move is intended to increase pressure on the Russian government."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-middle-east",
+      "name": "中东地区",
+      "articles": [
+        {
+          "event_key": "syria-officers-killed-saudi-exercise-20261203",
+          "title": "四名叙利亚军官在沙特海军演习中死亡",
+          "summary": "叙利亚和沙特当局称四名叙利亚军官（含海军司令）在沙特海军基地演习中死亡；叙官员对路透称死于胡塞袭击，胡塞则称袭击造成沙特方面伤亡。",
+          "published_at": "2026-12-04T03:10:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "叙利亚和沙特当局称，包括海军司令在内的四名叙利亚军官在沙特一个海军基地的演习中死亡。叙国防部长称他们是在联合训练演习中履职时死亡，未提供细节。",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "Four Syrian military officers, including the naval chief, have been killed during an exercise at a naval base in Saudi Arabia, according to Syrian and Saudi authorities."
+                }
+              ]
+            },
+            {
+              "text": "叙利亚官员对路透社称，这些军官死于胡塞武装袭击。胡塞武装称袭击了两处基地并造成沙特军官及增援人员伤亡，但未提及叙利亚军人。",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "Later, Reuters cited four Syrian officials as saying that a Houthi strike killed the officers rather than an accident."
+                },
+                {
+                  "source_id": "s8",
+                  "quote": "The attacks killed and injured \"a large number of Saudi enemy officers and reinforcements\", he added, without mentioning any Syrian military personnel."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Four Syrian military officers die in naval exercise in Saudi Arabia",
+            "paragraphs": [
+              "Syrian and Saudi authorities say four Syrian military officers, including the naval commander, died during an exercise at a Saudi naval base. Syria's defense minister said they died while performing their duties during a joint training exercise and gave no details.",
+              "Syrian officials told Reuters that the officers were killed in a Houthi attack. The Houthis said they attacked two bases and caused casualties among Saudi officers and reinforcements, but did not mention Syrian military personnel."
+            ]
+          }
+        },
+        {
+          "event_key": "israel-eisenkot-coalition-20261203",
+          "title": "贝内特拒绝依赖阿拉伯政党政府 艾森科特组阁受挫",
+          "summary": "以色列前总理贝内特拒绝支持一个依赖最大阿拉伯裔政党的48席政府，其所属Beyachad党议员随后发表声明。",
+          "published_at": "2026-12-03T21:51:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "以色列前总理纳夫塔利·贝内特表示，他不会支持一个依赖最大阿拉伯裔政党（联合名单党）的48席政府。他说：“我们不会支持一个依赖联合名单党的48席政府，尤其是在还有其他选择的时候。”",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "We won't support a 48[-seat] government that relies on the Joint [List] party, certainly not when there are alternatives."
+                }
+              ]
+            },
+            {
+              "text": "贝内特所属Beyachad党的议员随后发表声明，称“我们是由要求变革的公众选票选出的，我们对此保持承诺和忠诚”。",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "We were elected with the votes of the public that is demanding a change, and we remain committed and loyal to it."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Bennett Refuses to Back Government Dependent on Arab Party; Eisenkot's Coalition Formation Suffers Setback",
+            "paragraphs": [
+              "Former Israeli Prime Minister Naftali Bennett said he would not support a 48-seat government that relies on the largest Arab party, the Joint List. He said, 'We will not support a 48-seat government that depends on the Joint List, especially when there are other options.'",
+              "Lawmakers from Bennett's Beyachad party subsequently issued a statement, saying, 'We were elected by the votes of a public demanding change, and we remain committed and loyal to this.'"
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-south-america",
+      "name": "南美",
+      "articles": [],
+      "empty_reason": "本栏目本期已检索，无通过验收的合格稿件。"
+    },
+    {
+      "id": "politics-africa",
+      "name": "非洲",
+      "articles": [],
+      "empty_reason": "本栏目本期已检索，无通过验收的合格稿件。"
+    },
+    {
+      "id": "politics-other",
+      "name": "其他",
+      "articles": [],
+      "empty_reason": "本栏目本期已检索，无通过验收的合格稿件。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+      "title": "中国监管机构启动微短剧整治行动",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "title": "黄仁勋称英伟达芯片被走私至中国 参议院听证会遭批评",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://www.channelnewsasia.com/world/nvidia-ceo-not-in-love-alice-huang-affair-6603186",
+      "title": "黄仁勋称与Alice Huang在婚外情期间并非相爱",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+      "title": "俄方炒作伪造的伯纳姆-马克龙通话记录",
+      "published_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "title": "挪威工党罕见更换诺贝尔和平奖委员会主席",
+      "published_at": null
+    },
+    {
+      "id": "s6",
+      "url": "https://kyiv.npu.gov.ua/news/chetvero-zahyblykh-ta-26-postrazhdalykh-politsiia-dokumentuie-naslidky-vorozhoho-udaru-po-trts-v-obolonskomu-raioni-stolytsi",
+      "title": "基辅警方：奥博隆区购物中心遭袭致4死26伤",
+      "published_at": null
+    },
+    {
+      "id": "s7",
+      "url": "https://www.news.cn/20261203/c60d794e8003497eae59a0d0908c41cc/c.html",
+      "title": "欧盟成员国同意收紧对俄签证政策",
+      "published_at": null
+    },
+    {
+      "id": "s8",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "title": "四名叙利亚军官在沙特海军演习中死亡",
+      "published_at": null
+    },
+    {
+      "id": "s9",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "title": "贝内特拒绝依赖阿拉伯政党政府，艾森科特组阁受挫",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-04",
+  "window_start": "2026-12-03T12:00:00+08:00",
+  "window_end": "2026-12-04T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-04T15:01:50.579017+08:00",
+  "edition": "politics"
+}

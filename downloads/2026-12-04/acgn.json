@@ -1,0 +1,202 @@
+{
+  "title": "ACGN 2026-12-04",
+  "summary": "本期收录二战题材FPS《Fourteen Years of Flames》公布与拉瑞安《Divinity》多人模式介绍，以及《名侦探柯南》30周年剧场版定档、《吉伊卡哇》登上红白歌合战特别舞台两条消息。",
+  "sections": [
+    {
+      "id": "gacha",
+      "name": "二游",
+      "articles": [],
+      "empty_reason": "本期窗口内未取得可核实的抽卡类新游发布或重大版本信息：相关线索或发布于窗口前，或仅有无法核验的转述。"
+    },
+    {
+      "id": "games",
+      "name": "其他热门新作",
+      "articles": [
+        {
+          "event_key": "fourteen-years-of-flames-reveal",
+          "title": "《Fourteen Years of Flames》公布：以日本侵华为背景的二战FPS",
+          "summary": "Flames Studio公布单人第一人称射击游戏《Fourteen Years of Flames》，背景设定于1930至40年代日本侵华时期，玩家以七名主角视角经历16场战斗，由2P Games发行，面向PC与主机。",
+          "published_at": "2026-12-04T08:00:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "开发商Flames Studio公布正在开发的《Fourteen Years of Flames》，这是一部电影化、线性、叙事驱动的单人第一人称射击游戏，背景设定在1930年代的日本侵华时期。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "a new cinematic, linear, narrative-driven single-player first-person shooter"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "invasion of China during the 1930s"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Fourteen Years of Flames Announced: A WWII FPS Set Against the Backdrop of Japan's Invasion of China",
+            "paragraphs": [
+              "Developer Flames Studio has announced Fourteen Years of Flames, currently in development, a cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China in the 1930s."
+            ]
+          }
+        },
+        {
+          "event_key": "divinity-multiplayer-world-changes",
+          "title": "拉瑞安介绍《Divinity》多人模式：玩家行为改变世界",
+          "summary": "拉瑞安工作室介绍新作《Divinity》的多人模式设计：玩家的行为会改变整个世界，并可能影响一起游玩的伙伴；报道未提及发售日期。",
+          "published_at": "2026-12-04T06:53:30+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "拉瑞安工作室在介绍新作《Divinity》的多人模式时表示，玩家的行为会改变整个世界，并可能影响一起游玩的伙伴。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "the entire world changes as a result of things the player is going to do"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Larian details Divinity multiplayer mode: player actions change the world",
+            "paragraphs": [
+              "When introducing the multiplayer mode for its new game Divinity, Larian Studios said that players' actions will change the entire world and may affect the companions they play with."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "game-community",
+      "name": "热门游戏事件与热梗",
+      "articles": [],
+      "empty_reason": "本期窗口内无可核实且达到栏目标准的游戏事件或热梗。"
+    },
+    {
+      "id": "acgn-community",
+      "name": "其他 ACGN 事件与社区热点",
+      "articles": [
+        {
+          "event_key": "conan-30th-film-2027",
+          "title": "《名侦探柯南》30周年剧场版定档2027年4月16日",
+          "summary": "剧场版《名侦探柯南》30周年纪念作《名侦探柯南 两个名侦探（夏洛克）》定于2027年4月16日上映，官方公开回顾系列至第30部轨迹的特报。",
+          "published_at": "2026-12-04T11:15:03+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "剧场版《名侦探柯南》30周年纪念作《名侦探柯南 两个名侦探（夏洛克）》将于2027年4月16日上映。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "劇場版『名探偵コナン』の30周年記念作品となる『名探偵コナン ふたりの名探偵（シャーロック）』が、2027年4月16日に公開される。"
+                }
+              ]
+            },
+            {
+              "text": "官方同时公开了特报影像。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "特報映像がお披露目された。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Detective Conan 30th Anniversary Film Set for April 16, 2027",
+            "paragraphs": [
+              "The 30th anniversary Detective Conan film, Detective Conan: Two Detectives (Sherlock), will be released on April 16, 2027.",
+              "The official teaser video was also released at the same time."
+            ]
+          }
+        },
+        {
+          "event_key": "chiikawa-kohaku-77",
+          "title": "《吉伊卡哇》将登上第77届NHK红白歌合战特别舞台",
+          "summary": "第77届NHK红白歌合战决定设置《吉伊卡哇》特别舞台，ちいかわ、ハチワレ、うさぎ等角色将在NHK大厅集合演唱电影名曲，节目于2026年12月31日19时20分播出。",
+          "published_at": "2026-12-04T11:45:03+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "第77届NHK红白歌合战已决定推出《吉伊卡哇》特别舞台。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "スペシャルステージの実施が決定した"
+                }
+              ]
+            },
+            {
+              "text": "该节目定于2026年12月31日19时20分播出。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "12月31日の19時20分より放送される。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Chiikawa to Appear in Special Stage at 77th NHK Kōhaku Uta Gassen",
+            "paragraphs": [
+              "The 77th NHK Kōhaku Uta Gassen has decided to present a special Chiikawa stage.",
+              "The program is scheduled to air on December 31, 2026, at 19:20."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed",
+      "title": "Fourteen Years of Flames: New Far East WWII-Era FPS Revealed",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing",
+      "title": "拉瑞安介绍《Divinity》多人模式世界变化",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://animeanime.jp/article/2026/12/04/105338.html",
+      "title": "《名侦探柯南》30周年剧场版定档并公开特报",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://animeanime.jp/article/2026/12/04/105340.html",
+      "title": "《吉伊卡哇》将登第77届NHK红白歌合战特别企划",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-04",
+  "window_start": "2026-12-03T12:00:00+08:00",
+  "window_end": "2026-12-04T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-04T15:01:50.587059+08:00",
+  "edition": "acgn"
+}
