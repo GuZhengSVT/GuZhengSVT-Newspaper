@@ -1,0 +1,697 @@
+{
+  "title": "政治日报 2026-12-05",
+  "summary": "本期聚焦英伟达芯片走私与内控缺陷引发的美国国会与白宫反应、英法驳斥俄方“假通话”指控，以及加沙脑膜炎、索马里霍乱等公共卫生预警和南美、非洲多国政治动态。",
+  "sections": [
+    {
+      "id": "politics-china",
+      "name": "中国",
+      "articles": [
+        {
+          "event_key": "abby-choi-verdict",
+          "title": "香港法院裁定Abby Choi前夫等三人谋杀罪成",
+          "summary": "香港法院12月4日裁定Abby Choi的前夫、前公公及前夫兄长谋杀罪成立，法官形容案件是“残杀”。",
+          "published_at": "2026-12-05T03:02:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "香港法院12月4日裁定，Abby Choi的前夫、前公公和前夫兄长谋杀罪名成立。法官Brian Keith在庭上形容，这起案件“不只是谋杀，而是残杀”。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "On Friday, a court found her ex-husband, her former father-in-law and brother-in-law guilty of her murder."
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "\"This wasn't just a murder, it was butchery,\" Deputy Judge Brian Keith said"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Hong Kong court finds Abby Choi's ex-husband and two others guilty of murder",
+            "paragraphs": [
+              "A Hong Kong court on December 4 found Abby Choi's ex-husband, former father-in-law and ex-husband's brother guilty of murder. Judge Brian Keith described the case in court as \"not just murder, but butchery.\""
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-us",
+      "name": "美国",
+      "articles": [
+        {
+          "event_key": "nvidia-huang-congress-disclosure",
+          "title": "黄仁勋听证记录公布，英伟达披露财务内控重大缺陷",
+          "summary": "黄仁勋在参议院承认芯片走私风险，国会公布其闭门听证记录并质疑其国家安全角色，特朗普为其辩护；英伟达同日披露内控重大缺陷并将推迟提交10-Q。",
+          "published_at": "2026-12-05T11:44:00+08:00",
+          "importance": "重大",
+          "reliability": "B",
+          "verification": "corroborated",
+          "facts": [
+            {
+              "text": "英伟达首席执行官黄仁勋在美国参议院听证会上表示，他相信搭载英伟达芯片的计算机正被走私，并称对此感到遗憾。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "Regretfully, I do believe that computers are being smuggled with our chips in it."
+                }
+              ]
+            },
+            {
+              "text": "国会委员会主席随后公布黄仁勋闭门听证记录，称对他在国家安全中的角色存在“故意视而不见”的严重担忧。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "had a willful blindness to his role in our national security"
+                }
+              ]
+            },
+            {
+              "text": "美国总统特朗普在白宫外为黄仁勋辩护，称他“肯定没有犯罪”，并表示不希望看到英伟达没有他。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "nothing criminal, certainly"
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "I'd hate to see what would happen to Nvidia without him"
+                }
+              ]
+            },
+            {
+              "text": "英伟达在提交美国证券交易委员会的文件中披露，公司内部控制存在“重大缺陷”，高管层未营造适当基调、未按政策报告个人关系；公司称将错过季度10-Q报告的截止期限。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "found \"material weaknesses\" in its internal controls"
+                },
+                {
+                  "source_id": "s5",
+                  "quote": "failed to set an appropriate tone at the top"
+                },
+                {
+                  "source_id": "s5",
+                  "quote": "would miss the deadline for its quarterly 10-Q report"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Jensen Huang Hearing Transcript Released; Nvidia Discloses Material Weakness in Financial Internal Controls",
+            "paragraphs": [
+              "Nvidia CEO Jensen Huang said at a U.S. Senate hearing that he believes computers equipped with Nvidia chips are being smuggled, and said he regrets it.",
+              "The congressional committee chairman subsequently released the transcript of Huang's closed-door hearing, saying there are serious concerns about \"willful blindness\" regarding his role in national security.",
+              "President Trump defended Huang outside the White House, saying he \"certainly did not commit a crime\" and that he does not want to see Nvidia without him.",
+              "Nvidia disclosed in a filing with the U.S. Securities and Exchange Commission that the company's internal controls have a \"material weakness,\" that senior management did not set an appropriate tone and did not report personal relationships in accordance with policy, and that the company will miss the deadline for its quarterly 10-Q report."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-europe",
+      "name": "欧洲",
+      "articles": [
+        {
+          "event_key": "uk-france-russia-fake-call",
+          "title": "英法谴责俄罗斯“假通话”指控",
+          "summary": "英国和法国谴责俄罗斯就伯纳姆与马克龙通话提出的指控，称其为“克里姆林宫的新低”，英国驻俄大使称通话是假的。",
+          "published_at": "2026-12-05T02:34:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "英国和法国谴责俄罗斯就安迪·伯纳姆与埃马纽埃尔·马克龙通话提出的指控，称其为“克里姆林宫的新低”。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "a new low for the Kremlin"
+                }
+              ]
+            },
+            {
+              "text": "英国驻俄大使奈杰尔·凯西表示，该通话“当然是假的”，并称这套说法“确实出自俄罗斯的宣传手册”。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "Yes, of course it's a fake."
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "This is really taken out of Russia's propaganda textbook,"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "UK and France condemn Russia’s ‘fake call’ allegations",
+            "paragraphs": [
+              "Britain and France condemned Russia’s allegations about a call between Andy Burnham and Emmanuel Macron, calling them “a new low for the Kremlin”.",
+              "UK Ambassador to Russia Nigel Casey said the call was “of course fake” and that the claim “indeed comes from the Russian propaganda playbook”."
+            ]
+          }
+        },
+        {
+          "event_key": "sarov-nuclear-centre-blast",
+          "title": "俄核研究中心事故致5名员工死亡",
+          "summary": "俄罗斯萨罗夫一处核研究中心发生事故，地方官员称5名员工死亡，中心称是常规弹药生产设施内火药装药自爆。",
+          "published_at": "2026-12-05T02:19:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "俄罗斯中部一处核研究中心发生事故，地方官员称5名员工死亡。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "Five employees have been killed in an accident at a nuclear research centre in central Russia, local officials say."
+                }
+              ]
+            },
+            {
+              "text": "该中心称，事件是常规弹药生产设施内的“火药装药”自爆，发生在周四晚间。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "They say there was a \"self-detonation of a powder charge... at a production facility for conventional munitions\" in the town of Sarov on Thursday evening."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Accident at Russian Nuclear Research Center Kills 5 Employees",
+            "paragraphs": [
+              "An accident occurred at a nuclear research center in central Russia, and local officials said five employees died.",
+              "The center said the incident was the self-detonation of a \"powder charge\" inside a conventional ammunition production facility, and it occurred on Thursday evening."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-russia-ukraine",
+      "name": "俄乌战争",
+      "articles": [],
+      "empty_reason": "本期窗口内未见符合栏目要求的俄乌战场或外交重大进展稿件。"
+    },
+    {
+      "id": "politics-middle-east",
+      "name": "中东地区",
+      "articles": [
+        {
+          "event_key": "gaza-meningitis-surge",
+          "title": "世卫组织：加沙疑似脑膜炎病例为去年同期四倍",
+          "summary": "世卫组织称加沙自10月中旬以来疑似脑膜炎病例数为去年同期四倍，同期3人死亡，检测能力受实验室设备和资金短缺限制。",
+          "published_at": "2026-12-04T10:06:53-05:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "世界卫生组织表示，自10月中旬以来，加沙地带的疑似脑膜炎病例数是去年同期的四倍，同一时期有3人因此死亡。",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "That’s four times more [infections] than last year in the same period"
+                },
+                {
+                  "source_id": "s8",
+                  "quote": "three people had died from the condition over the same period"
+                }
+              ]
+            },
+            {
+              "text": "世卫组织官员表示，实验室设备、燃料和资金短缺正在妨碍病例确诊和医疗应对，“对医生或流行病学家来说，要确认诊断就需要实验室”。",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "For a doctor or an epidemiologist to confirm a diagnosis, you need a lab"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "WHO: Suspected meningitis cases in Gaza four times the number in same period last year",
+            "paragraphs": [
+              "The World Health Organization says that since mid-October, suspected meningitis cases in the Gaza Strip have been four times the number in the same period last year, with three people dying from the disease during the same period.",
+              "WHO officials say shortages of laboratory equipment, fuel and funding are hampering case confirmation and the medical response. “For a doctor or epidemiologist, to confirm a diagnosis you need a laboratory.”"
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-south-america",
+      "name": "南美",
+      "articles": [
+        {
+          "event_key": "brazil-tse-lula-accounts",
+          "title": "巴西最高选举法院无保留批准卢拉连任竞选账目",
+          "summary": "巴西最高选举法院全体会议无保留批准卢拉—阿尔克明连任竞选账目，报告显示竞选筹集1.382亿雷亚尔，报告人要求退还违规宣传支出。",
+          "published_at": "2026-12-04T23:06:00-03:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "巴西最高选举法院（TSE）全体会议无保留批准总统卢拉连任竞选（卢拉—阿尔克明组合）的账目。",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas."
+                }
+              ]
+            },
+            {
+              "text": "案件报告人迪亚斯·托福利的报告称，该竞选筹集1.382亿雷亚尔；他要求退还违规宣传支出后仍无保留批准。选举检察院此前曾建议有保留批准。",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "Segundo o relatório de Toffoli, a campanha de Lula e Alckmin arrecadou R$ 138,2 milhões."
+                },
+                {
+                  "source_id": "s9",
+                  "quote": "Toffoli acusou a devolução dos gastos com propaganda irregular e aprovou as contas sem ressalvas."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Brazil's Superior Electoral Court Approves Lula Reelection Campaign Accounts Without Reservations",
+            "paragraphs": [
+              "The plenary session of Brazil's Superior Electoral Court (TSE) approved without reservations the accounts of President Lula's reelection campaign (the Lula–Alckmin ticket).",
+              "Case rapporteur Dias Toffoli said in his report that the campaign raised 138.2 million reais; he approved the accounts without reservations after requiring the reimbursement of irregular advertising expenses. The Electoral Public Ministry had previously recommended approval with reservations."
+            ]
+          }
+        },
+        {
+          "event_key": "cuba-leaflets-airspace",
+          "title": "古巴谴责小飞机在哈瓦那投放传单侵犯领空",
+          "summary": "古巴总统迪亚斯-卡内尔谴责一架小飞机飞越哈瓦那投放传单，称其侵犯领空；操作方尚不明确，美国国务院否认参与。",
+          "published_at": "2026-12-04T20:54:46+00:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "古巴总统迪亚斯-卡内尔谴责一架小飞机周五飞越哈瓦那并投放宣传传单，称这是对古巴领空的“公然侵犯”和“反革命挑衅”。",
+              "evidence": [
+                {
+                  "source_id": "s10",
+                  "quote": "Cuba's president has criticised a \"flagrant violation\" of his country's airspace after a small plane dropped propaganda leaflets over the capital city on Friday."
+                },
+                {
+                  "source_id": "s10",
+                  "quote": "a clear counterrevolutionary provocation"
+                }
+              ]
+            },
+            {
+              "text": "目前尚不清楚这架飞机由谁操作。美国国务院否认美方参与。",
+              "evidence": [
+                {
+                  "source_id": "s10",
+                  "quote": "It is not yet clear who operated the aircraft. The US State Department has denied US involvement."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Cuba condemns small plane for dropping leaflets over Havana and violating airspace",
+            "paragraphs": [
+              "Cuban President Díaz-Canel condemned a small plane for flying over Havana on Friday and dropping propaganda leaflets, calling it a \"flagrant violation\" of Cuban airspace and a \"counterrevolutionary provocation.\"",
+              "It is not yet clear who operated the plane. The U.S. State Department denied U.S. involvement."
+            ]
+          }
+        },
+        {
+          "event_key": "brazil-bolivia-pacific-corridor",
+          "title": "巴西与玻利维亚商讨经亚马孙走廊通往太平洋的运输路线",
+          "summary": "卢拉与玻利维亚总统帕斯在南方共同市场峰会期间会晤，讨论经玻利维亚北部通往太平洋的运输走廊，帕斯确认出席1月5日卢拉就职典礼。",
+          "published_at": "2026-12-04T22:05:00-03:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "巴西总统卢拉与玻利维亚总统帕斯在乌拉圭出席第69届南方共同市场峰会期间会晤，讨论经玻利维亚北部亚马孙走廊通往太平洋的通道，认为这对向亚洲国家输出产品尤为重要。",
+              "evidence": [
+                {
+                  "source_id": "s11",
+                  "quote": "O Brasil está interessado no acesso ao Oceano Pacífico por um corredor amazônico no norte da Bolívia, importante sobretudo para o escoamento de produção para países da Ásia."
+                }
+              ]
+            },
+            {
+              "text": "帕斯还确认将出席1月5日卢拉的就职典礼。",
+              "evidence": [
+                {
+                  "source_id": "s11",
+                  "quote": "Rodrigo Paz também confirmou presença na posse do Lula, em 5 de janeiro."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Brazil and Bolivia Discuss Transport Route to Pacific via Amazon Corridor",
+            "paragraphs": [
+              "Brazilian President Lula and Bolivian President Paz met during the 69th Mercosur Summit in Uruguay to discuss a route to the Pacific via the Amazon corridor in northern Bolivia, which they consider particularly important for exporting products to Asian countries.",
+              "Paz also confirmed that he will attend Lula's inauguration on January 5."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-africa",
+      "name": "非洲",
+      "articles": [
+        {
+          "event_key": "somalia-cholera-surge",
+          "title": "索马里疑似霍乱病例三周增逾六成",
+          "summary": "世卫组织12月4日警告，索马里急性水样腹泻和疑似霍乱病例三周内增加超过60%，上周为今年最高单周水平，加勒卡约感染激增。",
+          "published_at": "2026-12-04T08:22:20-05:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "世界卫生组织12月4日警告，索马里的急性水样腹泻和疑似霍乱病例在三周内增加超过60%。仅上周就报告2514例，为今年最高单周数字，加勒卡约的感染人数明显上升。",
+              "evidence": [
+                {
+                  "source_id": "s12",
+                  "quote": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Suspected cholera cases in Somalia rise more than 60% in three weeks",
+            "paragraphs": [
+              "The World Health Organization warned on December 4 that acute watery diarrhea and suspected cholera cases in Somalia had increased by more than 60% within three weeks. In the past week alone, 2,514 cases were reported, the highest weekly figure this year, with a marked rise in infections in Galkayo."
+            ]
+          }
+        },
+        {
+          "event_key": "south-africa-mayors-coalition",
+          "title": "南非大城市选出新市长，非国大靠结盟重返豪登省城市执政",
+          "summary": "南非大城市在地方选举后经数周谈判选出新市长；非国大全国得票31%为1994年以来最差，仍通过与小党结盟重返约翰内斯堡和比勒陀利亚执政，得票最多的民主联盟被排除在外。",
+          "published_at": "2026-12-05T01:42:21+00:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "南非大城市在上月地方选举后经过数周密集谈判，终于选出新市长。非国大全国得票率仅31%，为1994年以来最差，但通过与ActionSA、MK党和经济自由斗士党等较小政党达成联盟协议，重返豪登省城市执政。",
+              "evidence": [
+                {
+                  "source_id": "s13",
+                  "quote": "South Africa's biggest cities have finally elected new mayors after weeks of intense negotiations following last month's local elections"
+                },
+                {
+                  "source_id": "s13",
+                  "quote": "Although the ANC only got 31% of the vote nationwide - its worst result since 1994 - it managed to return to power in Gauteng's cities through coalition agreements with smaller parties"
+                }
+              ]
+            },
+            {
+              "text": "民主联盟在豪登省得票最多，全国得票率25%居次，但因未能组建联盟，被排除在约翰内斯堡和比勒陀利亚的权力之外。",
+              "evidence": [
+                {
+                  "source_id": "s13",
+                  "quote": "The DA got the most votes in Gauteng and came second to the ANC nationally, with 25%."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "South Africa's major cities elect new mayors as ANC returns to power in Gauteng cities through alliances",
+            "paragraphs": [
+              "South Africa's major cities have finally elected new mayors after weeks of intense negotiations following last month's local elections. The ANC won only 31% nationally, its worst result since 1994, but returned to power in Gauteng cities by reaching coalition agreements with smaller parties including ActionSA, the MK Party and the Economic Freedom Fighters.",
+              "The Democratic Alliance won the most votes in Gauteng and came second nationally with 25%, but was shut out of power in Johannesburg and Pretoria after failing to form a coalition."
+            ]
+          }
+        },
+        {
+          "event_key": "algeria-zellige-unesco",
+          "title": "阿尔及利亚齐利吉瓷砖工艺列入教科文组织非遗名录，摩洛哥反对",
+          "summary": "联合国教科文组织将阿尔及利亚传统齐利吉瓷砖工艺列入非物质文化遗产名录，摩洛哥以工艺源自本国传统为由反对，教科文组织称列入不解决起源争议。",
+          "published_at": "2026-12-04T16:52:39+00:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "联合国教科文组织将阿尔及利亚传统齐利吉（zellige）瓷砖工艺列入非物质文化遗产名录，邻国摩洛哥表示反对，称这一工艺植根于摩洛哥传统。",
+              "evidence": [
+                {
+                  "source_id": "s14",
+                  "quote": "Algeria's traditional zellige tilework has been inscribed on the UN's list of Intangible Cultural Heritage, despite objections from neighbouring Morocco"
+                }
+              ]
+            },
+            {
+              "text": "教科文组织表示，列入名录不确立排他所有权，也不解决工艺起源问题。摩洛哥尚未就此置评。",
+              "evidence": [
+                {
+                  "source_id": "s14",
+                  "quote": "Unesco recognition does not establish exclusive ownership or settle a craft's origins."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Algeria’s zellige tile craft added to UNESCO intangible heritage list, Morocco objects",
+            "paragraphs": [
+              "UNESCO has inscribed Algeria’s traditional zellige tile craft on its intangible cultural heritage list, and neighboring Morocco has objected, saying the craft is rooted in Moroccan tradition.",
+              "UNESCO says inscription does not establish exclusive ownership or settle the question of the craft’s origin. Morocco has not commented on the matter."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-other",
+      "name": "其他",
+      "articles": [
+        {
+          "event_key": "wef-lagarde-proposal",
+          "title": "世界经济论坛提议拉加德接任负责人",
+          "summary": "世界经济论坛董事会一致提议由欧洲央行行长拉加德卸任后接任论坛负责人，拉加德表示有意接受，但需央行道德委员会评估和理事会批准。",
+          "published_at": "2026-12-05T09:32:09+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "世界经济论坛12月4日宣布，论坛董事会一致投票提议由欧洲央行行长拉加德在其卸任后接任论坛负责人，任命仍需经欧洲央行道德委员会评估。",
+              "evidence": [
+                {
+                  "source_id": "s15",
+                  "quote": "The forum said its board voted unanimously to offer her the job, and said Lagarde’s appointment was subject to assessment by the bank’s ethics committee."
+                }
+              ]
+            },
+            {
+              "text": "拉加德在当日的欧洲央行内部备忘录中告知同事，她有意接受这一提议，但取决于道德委员会的评估和欧洲央行理事会的批准。",
+              "evidence": [
+                {
+                  "source_id": "s15",
+                  "quote": "Lagarde, in an internal ECB memo on Friday, told colleagues of her intention to accept the offer – pending the assessment from the ethics committee and approval from the bank's governing council."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "World Economic Forum proposes Lagarde as next head",
+            "paragraphs": [
+              "The World Economic Forum announced on December 4 that its Board of Directors unanimously voted to propose that European Central Bank President Christine Lagarde take over as head of the Forum after she leaves her current post; the appointment still requires assessment by the ECB's Ethics Committee.",
+              "In an internal ECB memo that day, Lagarde told colleagues she intends to accept the proposal, subject to the Ethics Committee's assessment and approval by the ECB Governing Council."
+            ]
+          }
+        },
+        {
+          "event_key": "kennedy-center-ruling",
+          "title": "联邦法官放行肯尼迪中心两年翻修，但不授权拆除",
+          "summary": "美国联邦法官库珀部分解除禁令，允许肯尼迪表演艺术中心关闭两年翻修，但明确裁决不授权任何拆除作业。",
+          "published_at": "2026-12-05T07:34:34+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "美国联邦地区法官克里斯托弗·库珀12月4日部分解除此前阻止肯尼迪表演艺术中心关闭两年进行翻修的法院命令。",
+              "evidence": [
+                {
+                  "source_id": "s16",
+                  "quote": "US District Judge Christopher Cooper on Friday (Dec 4) partially lifted a court order blocking plans to close the centre for two years of renovation work."
+                }
+              ]
+            },
+            {
+              "text": "库珀明确指出，他的裁决“不授权任何拆除活动”，并要求提前通报替代施工安排。",
+              "evidence": [
+                {
+                  "source_id": "s16",
+                  "quote": "He specifically pointed out that his ruling is not “authorising any demolition activities”."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Federal judge allows two-year renovation of Kennedy Center but does not authorize demolition",
+            "paragraphs": [
+              "U.S. District Judge Christopher Cooper on Dec. 4 partially lifted a prior court order that had blocked the John F. Kennedy Center for the Performing Arts from closing for two years to undergo renovation.",
+              "Cooper explicitly stated that his ruling \"does not authorize any demolition activities\" and required advance notice of alternative construction arrangements."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "title": "Abby Choi谋杀案：前夫等三人被判谋杀罪成",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "title": "黄仁勋在美参议院听证会称英伟达芯片被走私至中国",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "title": "黄仁勋闭门听证称“不记得”138次",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "title": "特朗普为黄仁勋辩护",
+      "published_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://www.channelnewsasia.com/world/nvidia-control-failures-jensen-huang-6606291",
+      "title": "英伟达披露财务内控重大缺陷",
+      "published_at": null
+    },
+    {
+      "id": "s6",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "title": "英法谴责俄罗斯“假通话”指控",
+      "published_at": null
+    },
+    {
+      "id": "s7",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "title": "俄核研究中心事故致五名员工死亡",
+      "published_at": null
+    },
+    {
+      "id": "s8",
+      "url": "https://news.un.org/en/story/2026/12/1168934",
+      "title": "加沙疑似脑膜炎病例达去年同期四倍",
+      "published_at": null
+    },
+    {
+      "id": "s9",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
+      "title": "巴西最高选举法院无保留批准卢拉—阿尔克明竞选账目",
+      "published_at": null
+    },
+    {
+      "id": "s10",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "title": "古巴谴责飞机在哈瓦那投放传单侵犯领空",
+      "published_at": null
+    },
+    {
+      "id": "s11",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao",
+      "title": "巴西与玻利维亚拟开辟出口运输路线",
+      "published_at": null
+    },
+    {
+      "id": "s12",
+      "url": "https://news.un.org/en/story/2026/12/1168932",
+      "title": "索马里疑似霍乱病例激增，世卫组织警告",
+      "published_at": null
+    },
+    {
+      "id": "s13",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "title": "南非大城市选出新市长，ANC通过联盟重返约堡和比勒陀利亚",
+      "published_at": null
+    },
+    {
+      "id": "s14",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "title": "阿尔及利亚齐利吉马赛克列入联合国教科文组织非遗名录，摩洛哥反对",
+      "published_at": null
+    },
+    {
+      "id": "s15",
+      "url": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351",
+      "title": "世界经济论坛提议拉加德接任负责人",
+      "published_at": null
+    },
+    {
+      "id": "s16",
+      "url": "https://www.channelnewsasia.com/world/federal-judge-allows-trump-close-not-immediately-demolish-kennedy-center-6605781",
+      "title": "联邦法官允许肯尼迪中心关闭两年翻修但不授权拆除",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-05",
+  "window_start": "2026-12-04T12:00:00+08:00",
+  "window_end": "2026-12-05T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-05T14:49:53.644120+08:00",
+  "edition": "politics"
+}

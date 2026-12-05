@@ -1,0 +1,140 @@
+{
+  "title": "科技",
+  "summary": "台积电在亚利桑那为第五座芯片厂动工并准备首次在美生产 3 纳米，OpenAI 向加州州与地方政府机构开放 ChatGPT Enterprise；航天、数码与通信栏目本期无达标稿件。",
+  "sections": [
+    {
+      "id": "ai",
+      "name": "人工智能",
+      "articles": [
+        {
+          "event_key": "openai-california-government-deal",
+          "title": "OpenAI 向加州州级与地方政府机构开放 ChatGPT Enterprise",
+          "summary": "OpenAI for Government 与加利福尼亚州合作，符合条件的州级和地方政府机构可免按用户平台费使用 ChatGPT Enterprise，使用费五折，且无最低席位或支出承诺。",
+          "published_at": "2026-12-05T00:00:00+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "OpenAI for Government 宣布与加利福尼亚州合作，向该州州级和地方政府工作人员提供其 AI 工具；符合条件的机构可使用 ChatGPT Enterprise，无需按用户支付月度平台费。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce."
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment."
+                }
+              ]
+            },
+            {
+              "text": "这些机构的使用费按五折计，且没有最低席位数量或支出承诺。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "OpenAI Opens ChatGPT Enterprise to California State and Local Government Agencies",
+            "paragraphs": [
+              "OpenAI for Government announced a partnership with California to provide its AI tools to state and local government workers; eligible agencies can use ChatGPT Enterprise without paying a per-user monthly platform fee.",
+              "These agencies will be charged usage fees at 50%, with no minimum number of seats or spending commitment."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "space",
+      "name": "航天宇航",
+      "articles": [],
+      "empty_reason": "窗口内候选为纪念性回顾、图片发布与活动预告，无重大发射或任务结果"
+    },
+    {
+      "id": "hardware",
+      "name": "硬件",
+      "articles": [
+        {
+          "event_key": "tsmc-arizona-fab5-groundbreaking",
+          "title": "台积电亚利桑那第五座芯片厂动工，拟首次在美生产 3 纳米",
+          "summary": "台积电在亚利桑那州为第五座芯片制造厂举行动工仪式；公司正准备首次在美国本土生产 3 纳米芯片。",
+          "published_at": "2026-12-05T06:57:28+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "台积电 12 月 4 日在亚利桑那州为第五座芯片制造厂破土动工。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "broke ground on its fifth chipmaking facility in Arizona on Friday"
+                }
+              ]
+            },
+            {
+              "text": "台积电正准备首次在美国本土生产 3 纳米芯片。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "prepares to start producing chips using the more efficient 3-nanometer process for the first time in the US"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "TSMC breaks ground on fifth Arizona chip plant, plans first 3nm production in US",
+            "paragraphs": [
+              "TSMC broke ground on its fifth chip manufacturing plant in Arizona on Dec. 4.",
+              "TSMC is preparing to produce 3-nanometer chips on U.S. soil for the first time."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "digital",
+      "name": "数码",
+      "articles": [],
+      "empty_reason": "窗口内无符合数码栏目定位的重要新品，华为 Mate X8 等开售已在此前刊期报道"
+    },
+    {
+      "id": "communications",
+      "name": "信息与通信",
+      "articles": [],
+      "empty_reason": "窗口内无影响通信能力、基础设施或标准的重大事件"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://openai.com/index/expanding-ai-access-california-government/",
+      "title": "OpenAI扩大加州政府AI工具访问",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "title": "台积电亚利桑那第五座芯片厂破土动工",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-05",
+  "window_start": "2026-12-04T12:00:00+08:00",
+  "window_end": "2026-12-05T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-05T14:49:53.635481+08:00",
+  "edition": "technology"
+}

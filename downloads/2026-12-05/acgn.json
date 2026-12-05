@@ -1,0 +1,306 @@
+{
+  "title": "ACGN 日报 2026-12-05",
+  "summary": "《漫威金刚狼》免费更新加入永久死亡模式，《Alien Trilogy》重制与《Dispatch》第二季公布，另有《Survival Machine》发售和《Invincible VS》新赛季。",
+  "sections": [
+    {
+      "id": "gacha",
+      "name": "二游",
+      "articles": [],
+      "empty_reason": "窗口内未见二游新品、版本更新或运营层面的重要消息，相关候选均属其他品类。"
+    },
+    {
+      "id": "games",
+      "name": "其他热门新作",
+      "articles": [
+        {
+          "event_key": "wolverine-december-update-2026",
+          "title": "《漫威金刚狼》12月更新上线，加入永久死亡模式",
+          "summary": "Insomniac为PS5《漫威金刚狼》推出免费更新，新增战衣、噩梦试炼、永久死亡模式及战斗镜头选项。",
+          "published_at": "2026-12-04T08:00:45-08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "Insomniac Games于12月4日为PlayStation 5版《漫威金刚狼》推出免费更新，新增一套战衣、噩梦试炼、永久死亡模式，以及扩展的战斗选项和体验优化。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Added as a new Challenge Level, players can embark on high-stake runs where death resets your story progress."
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "adds a new suit, Nightmare Trials, The Death of Wolverine mode, expanded combat updates, and quality-of-life improvements"
+                }
+              ]
+            },
+            {
+              "text": "永久死亡模式以新的挑战等级加入，官方将其描述为高风险挑战，玩家一旦死亡，故事进度即被重置。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "death resets your story progress"
+                }
+              ]
+            },
+            {
+              "text": "更新还根据玩家反馈加入电影化镜头选项，可大幅减弱或关闭部分战斗镜头动画、缩放与取景，以改善战斗中的视野。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Per player feedback, we included a new Cinematic Camera option that significantly reduces or disables certain camera animations, zooms, and framings to improve battle awareness."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Marvel's Wolverine December Update Adds Permadeath Mode",
+            "paragraphs": [
+              "Insomniac Games released a free update for the PlayStation 5 version of Marvel's Wolverine on December 4, adding a new suit, Nightmare Trials, a permadeath mode, and expanded combat options and quality-of-life improvements.",
+              "The permadeath mode is added as a new challenge level, which the developer describes as a high-risk challenge: once the player dies, story progress is reset.",
+              "Based on player feedback, the update also adds cinematic camera options that can significantly reduce or disable some combat camera animations, zoom, and framing to improve visibility during combat."
+            ]
+          }
+        },
+        {
+          "event_key": "alien-trilogy-definitive-2027",
+          "title": "Nightdive重制《Alien Trilogy》，2027年推出",
+          "summary": "Nightdive以KEX引擎重制1996年射击游戏《Alien Trilogy》，新版计划2027年发售。",
+          "published_at": "2026-12-04T16:53:10+00:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "Nightdive Studios正在重制1996年的射击游戏《Alien Trilogy》，新版定名《Alien Trilogy: Definitive Edition》，计划于2027年发售。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "The revamped version, Alien Trilogy: Definitive Edition, is set to crawl out of the vents in 2027."
+                }
+              ]
+            },
+            {
+              "text": "重制版采用Nightdive自家的KEX引擎制作。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "The Definitive Edition's been remastered in Nightdive's KEX engine"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Nightdive remakes Alien Trilogy, set for 2027 release",
+            "paragraphs": [
+              "Nightdive Studios is remaking the 1996 shooter Alien Trilogy. The new version is titled Alien Trilogy: Definitive Edition and is scheduled for release in 2027.",
+              "The remake is being built using Nightdive's own KEX engine."
+            ]
+          }
+        },
+        {
+          "event_key": "dispatch-season-2",
+          "title": "AdHoc确认开发《Dispatch》第二季，暂无发售时间",
+          "summary": "AdHoc宣布《Dispatch》第二季处于早期开发阶段，第一季选择将影响后续剧情，尚无发售日期。",
+          "published_at": "2026-12-04T14:55:00+00:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "AdHoc宣布《Dispatch》第二季正在开发中。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "Dispatch season two is on the way."
+                }
+              ]
+            },
+            {
+              "text": "工作室称第二季仍处于早期开发阶段，玩家在第一季的选择会影响第二季剧情，目前没有发售日期或时间窗口。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "There's no release date or window for season two as of yet."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "AdHoc confirms Dispatch Season 2 is in development, with no release date yet",
+            "paragraphs": [
+              "AdHoc has announced that Dispatch Season 2 is in development.",
+              "The studio said Season 2 is still in early development, players' choices in Season 1 will affect the Season 2 story, and there is currently no release date or time window."
+            ]
+          }
+        },
+        {
+          "event_key": "survival-machine-xbox-launch",
+          "title": "《Survival Machine》登陆Xbox Series X|S",
+          "summary": "Grape Pickers开发的《Survival Machine》在Xbox Series X|S发售，支持单人和最多四人线上合作。",
+          "published_at": "2026-12-04T23:00:00+00:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "波兰工作室Grape Pickers的《Survival Machine》12月4日登陆Xbox Series X|S，发售时提供10%折扣。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "Out today on XBOX Series X|S with a 10% discount."
+                }
+              ]
+            },
+            {
+              "text": "游戏支持单人游玩，或最多四人线上合作。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "Play solo or in online co-op with up to four players."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Survival Machine Launches on Xbox Series X|S",
+            "paragraphs": [
+              "Polish studio Grape Pickers' Survival Machine launches on Xbox Series X|S on December 4, with a 10% discount at launch.",
+              "The game supports single-player play or online co-op for up to four players."
+            ]
+          }
+        },
+        {
+          "event_key": "invincible-vs-season-3",
+          "title": "《Invincible VS》第三赛季12月8日上线",
+          "summary": "Xbox Wire称《Invincible VS》第三赛季12月8日上线，新增内容、挑战与可玩角色Agent Spider。",
+          "published_at": "2026-12-04T20:30:00+00:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "格斗游戏《Invincible VS》第三赛季将于12月8日上线，带来新内容、新挑战以及新的可玩角色Agent Spider。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "Season 3 arrives December 8, bringing new content, challenges and its newest playable fighter, Agent Spider."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Invincible VS Season 3 Launches on December 8",
+            "paragraphs": [
+              "The fighting game Invincible VS will launch its third season on December 8, bringing new content, new challenges, and a new playable character, Agent Spider."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "game-community",
+      "name": "热门游戏事件与热梗",
+      "articles": [
+        {
+          "event_key": "gta6-root-adr-lines",
+          "title": "演员称他为《GTA 6》录制1.5万句对白",
+          "summary": "演员Stephen Root在电视采访中称，他为《GTA 6》角色Brian Heder录制了1.5万句ADR台词。",
+          "published_at": "2026-12-05T00:06:34+00:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "演员Stephen Root在《The Today Show》采访中称，他为《GTA 6》中的角色Brian Heder录制了1.5万句ADR台词。ADR指后期对白替换录音。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "“15,000 lines of ADR,” he answered."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Actor says he recorded 15,000 lines of dialogue for GTA 6",
+            "paragraphs": [
+              "In an interview on The Today Show, actor Stephen Root said he recorded 15,000 ADR lines for his character Brian Heder in GTA 6. ADR refers to automated dialogue replacement."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "acgn-community",
+      "name": "其他 ACGN 事件与社区热点",
+      "articles": [],
+      "empty_reason": "窗口内 ACGN 社区消息以周边发售、快闪店和读者调查为主，重要性不足，未收录。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+      "title": "Marvel's Wolverine December update out today, brings expanded combat options, permadeath mode, and more",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more",
+      "title": "Marvel's Wolverine update now available, adds new suit, expanded combat options, permadeath mode, and more",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
+      "title": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the xenomorph, and said good luck, is getting the Nightdive remaster treatment",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
+      "title": "Dispatch season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in season 1",
+      "published_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
+      "title": "Survival Machine arrives on Xbox",
+      "published_at": null
+    },
+    {
+      "id": "s6",
+      "url": "https://news.xbox.com/en-us/2026/12/04/invincible-vs-agent-spider/",
+      "title": "Invincible VS: Agent Spider joins the fight in Season 3",
+      "published_at": null
+    },
+    {
+      "id": "s7",
+      "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+      "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-05",
+  "window_start": "2026-12-04T12:00:00+08:00",
+  "window_end": "2026-12-05T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-05T14:49:53.652282+08:00",
+  "edition": "acgn"
+}
