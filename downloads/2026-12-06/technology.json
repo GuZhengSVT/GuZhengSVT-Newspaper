@@ -1,0 +1,182 @@
+{
+  "title": "科技",
+  "summary": "OpenAI与Anthropic联合披露互联网加密弱点并提前后量子迁移，MiniMax公开2.74万亿参数M4模型；快舟三号海上发射卫星互联网试验卫星。",
+  "sections": [
+    {
+      "id": "ai",
+      "name": "人工智能",
+      "articles": [
+        {
+          "event_key": "openai-anthropic-crypto-statement",
+          "title": "OpenAI与Anthropic称发现互联网加密弱点，后量子迁移提前至2027年上半年",
+          "summary": "两家公司称在测试未发布模型时发现部分互联网加密技术存在数学层面的弱点，已向美国政府报告，并把自身后量子迁移提前到2027年上半年。",
+          "published_at": "2026-12-05T17:00:00+08:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "OpenAI与Anthropic于12月5日发表联合声明称，两家机构的研究人员在测试尚未发布的模型时，分别发现保护互联网的部分加密技术存在弱点。声明称这些弱点存在于底层数学之中、一直存在，不构成对公众的即时威胁，也不影响美国国家标准与技术研究院（NIST）的后量子密码标准。两家公司表示已向美国政府报告，并将自身系统迁移到后量子密码的时间从数年之后提前至2027年上半年，关键系统完成得更早。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet."
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "The weaknesses are in the underlying mathematics and have always existed."
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "OpenAI and Anthropic say they found internet encryption weaknesses, move post-quantum migration up to first half of 2027",
+            "paragraphs": [
+              "OpenAI and Anthropic said in a joint statement on December 5 that researchers at the two organizations, while testing unreleased models, separately discovered weaknesses in some encryption technologies that protect the internet. The statement said the weaknesses exist in the underlying mathematics and have always existed, do not pose an immediate threat to the public, and do not affect the U.S. National Institute of Standards and Technology (NIST) post-quantum cryptography standards. The two companies said they had reported the matter to the U.S. government and were moving up their own systems' migration to post-quantum cryptography from several years in the future to the first half of 2027, with critical systems to be completed earlier."
+            ]
+          }
+        },
+        {
+          "event_key": "minimax-m4-release",
+          "title": "MiniMax公开M4模型：2.74万亿参数、100万token上下文",
+          "summary": "MiniMax公开原生多模态MoE模型M4，总参数2.74万亿、每token激活660亿，权重尚未释出，性能说法均为公司自述。",
+          "published_at": "2026-12-05T18:00:00+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "MiniMax于12月5日公开M4模型。其GitHub项目页介绍，M4是原生多模态的混合专家（MoE）模型，总参数2.74万亿，每个token激活660亿参数，上下文窗口为100万token。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "2.74T total parameters, 66B active parameters per token, and a 1M-token context window"
+                }
+              ]
+            },
+            {
+              "text": "项目页的发布状态只写明权重“即将”释出，未给出具体日期；上述规格均来自MiniMax自述，尚待独立评测确认。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "We will release the weights soon."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "MiniMax Unveils M4 Model: 2.74 Trillion Parameters, 1 Million Token Context",
+            "paragraphs": [
+              "MiniMax unveiled the M4 model on December 5. According to its GitHub project page, M4 is a natively multimodal mixture-of-experts (MoE) model with 2.74 trillion total parameters, 66 billion parameters activated per token, and a context window of 1 million tokens.",
+              "The project page's release status only states that the weights will be released \"soon,\" without giving a specific date; the above specifications all come from MiniMax's own account and await confirmation by independent evaluation."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "space",
+      "name": "航天宇航",
+      "articles": [
+        {
+          "event_key": "kuaizhou-3-sea-launch-satnet",
+          "title": "快舟三号海上发射卫星互联网试验卫星",
+          "summary": "发射记录显示，快舟三号12月5日晚从海上工位发射，将中国科学院研制的一颗卫星互联网技术试验卫星送入预定轨道，用于低轨星座SatNet技术验证。",
+          "published_at": "2026-12-05T21:00:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "据公开发射记录，12月5日19时24分，快舟三号火箭从海上发射工位点火升空，将一颗卫星互联网技术试验卫星送入预定轨道，发射任务成功。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "快舟三号于12月5日19时24分在海上发射工位点火升空"
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "将一颗卫星互联网技术试验卫星送入预定轨道，发射任务取得成功"
+                }
+              ]
+            },
+            {
+              "text": "该卫星由中国科学院研制，面向中国低轨通信星座SatNet开展技术验证。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "该卫星由中国科学院研制，面向中国低轨通信星座SatNet开展技术验证"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Kuaizhou-3 launches satellite internet test satellite at sea",
+            "paragraphs": [
+              "According to public launch records, at 19:24 on December 5, a Kuaizhou-3 rocket ignited and lifted off from a sea launch platform, sending a satellite internet technology test satellite into its planned orbit. The launch mission was successful.",
+              "The satellite was developed by the Chinese Academy of Sciences and will carry out technical verification for China's low-orbit communications constellation SatNet."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "hardware",
+      "name": "硬件",
+      "articles": [],
+      "empty_reason": "本时段未见达到重要性门槛的制程、计算或存储芯片新品与量产进展；台积电亚利桑那Fab 21 P5动土为此前已报道事件的延续。"
+    },
+    {
+      "id": "digital",
+      "name": "数码",
+      "articles": [],
+      "empty_reason": "本时段消费电子候选多为键盘、手柄等配件与旧闻回顾，未达重要新品门槛。"
+    },
+    {
+      "id": "communications",
+      "name": "信息与通信",
+      "articles": [],
+      "empty_reason": "本时段无影响通信能力、基础设施或标准的重大事件，6G相关报道为窗口外背景讨论。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "title": "Joint statement on recent advances in cryptography",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/README.md",
+      "title": "MiniMax-AI/MiniMax-M4 README",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://satnet.news/item/131860",
+      "title": "快舟三号发射卫星互联网技术试验卫星",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-06",
+  "window_start": "2026-12-05T12:00:00+08:00",
+  "window_end": "2026-12-06T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-06T12:11:23.407107+08:00",
+  "edition": "technology"
+}

@@ -1,0 +1,496 @@
+{
+  "title": "政治",
+  "summary": "本期政治版覆盖沈海高速隧道火灾、美军处决胡德堡枪击案凶手、欧洲安全与网络攻击、乌克兰战争前景评估、埃塞俄比亚宪法修正案、巴基斯坦矿场袭击及古巴领空事件。",
+  "sections": [
+    {
+      "id": "politics-china",
+      "name": "中国",
+      "articles": [
+        {
+          "event_key": "jikeng-tunnel-fire",
+          "title": "沈海高速吉坑隧道车辆起火致26人死亡",
+          "summary": "12月5日凌晨，沈海高速福鼎段吉坑隧道内一辆重型半挂牵引车起火冒烟，58辆车被困，鲁BC3986客车内26人死亡、10人受伤，国务院安委会挂牌督办。",
+          "published_at": "2026-12-05T18:30:27+08:00",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "12月5日0时许，沈海高速宁鼎段吉坑隧道内一辆重型半挂牵引车起火并产生大量浓烟，隧道内58辆车被困。明火于5时25分扑灭。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "上午5时25分，现场明火扑灭，隧道内被困车辆58辆，除鲁BC3986客车外，其他被困隧道内的57辆车驾乘人员均安全撤离。"
+                }
+              ]
+            },
+            {
+              "text": "截至当日14时，鲁BC3986客车内26人死亡、10人受伤，其余57辆车上的驾乘人员均安全撤离。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "截至下午14时，事故造成鲁BC3986车内的26人死亡、10人受伤。"
+                }
+              ]
+            },
+            {
+              "text": "国务院安委会5日对该事故查处挂牌督办，福建省政府已成立事故调查组，将查明事故原因并追责问责。客车及货车驾驶员等5人已被公安机关控制。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "5日，国务院安委会对这起事故查处挂牌督办。福建省政府已成立事故调查组，将尽快查明事故原因"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "客车及货车驾驶员等5人已被公安机关控制。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Vehicle fire in Jikeng Tunnel on Shenhai Expressway kills 26",
+            "paragraphs": [
+              "At around 00:00 on December 5, a heavy semi-trailer tractor caught fire inside Jikeng Tunnel on the Ningding section of the Shenhai Expressway and produced large amounts of thick smoke, trapping 58 vehicles in the tunnel. Open flames were extinguished at 5:25.",
+              "As of 14:00 that day, 26 people had died and 10 were injured on bus Lu BC3986, while all drivers and passengers in the other 57 vehicles evacuated safely.",
+              "On December 5, the Work Safety Committee of the State Council placed the investigation and handling of the accident under listed supervision. The Fujian provincial government has established an accident investigation team that will determine the cause and hold those responsible accountable. Five people, including the bus and truck drivers, have been taken into custody by public security authorities."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-us",
+      "name": "美国",
+      "articles": [
+        {
+          "event_key": "fort-hood-hasan-execution",
+          "title": "美军以枪决方式处决胡德堡枪击案凶手哈桑",
+          "summary": "美国军方12月5日在得克萨斯州胡德堡基地以枪决方式处决2009年枪击案凶手、前陆军少校尼达尔·哈桑，这是1961年以来美军首次执行死刑。",
+          "published_at": "2026-12-06T05:48:29+08:00",
+          "importance": "重大",
+          "reliability": "B",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "美国军方12月5日在得克萨斯州胡德堡基地以枪决方式处决了2009年枪击案凶手、前陆军少校尼达尔·哈桑。据陆军新闻稿，哈桑于当地时间13时17分被宣告死亡。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "A US military firing squad has executed Nidal Hasan, who shot dead 13 unarmed US military personnel at the Fort Hood army base in Texas in 2009."
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "Hasan, 56, was pronounced dead at 13:17 local time (19:17 GMT) on Saturday, according to an Army news release."
+                }
+              ]
+            },
+            {
+              "text": "2009年的袭击造成13名未武装军方人员死亡。这是美国军方自1961年以来首次执行死刑。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "is the first person to be executed by the US military since 1961."
+                }
+              ]
+            },
+            {
+              "text": "军方称，行刑由14名士兵执行，包括4名实弹枪手、9名空包弹枪手和1名负责军官。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "Hasan's execution was carried out by 14 soldiers, including four live-firing squad members, nine blank-firing squad members, and one officer in charge, the US military said."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "US military executes Fort Hood shooter Hasan by firing squad",
+            "paragraphs": [
+              "The U.S. military executed Nidal Hasan, the former Army major who carried out the 2009 shooting, by firing squad at Fort Hood in Texas on Dec. 5. According to an Army news release, Hasan was pronounced dead at 1:17 p.m. local time.",
+              "The 2009 attack killed 13 unarmed military personnel. It was the U.S. military's first execution since 1961.",
+              "The military said the execution was carried out by 14 soldiers, including four live-round shooters, nine blank-round shooters and one officer in charge."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-europe",
+      "name": "欧洲",
+      "articles": [
+        {
+          "event_key": "mi6-doha-speech-t4",
+          "title": "军情六处负责人称2027年世界将更趋非和平",
+          "summary": "英国秘密情报局（军情六处）局长梅特雷韦利12月5日在多哈论坛称，2027年将是复杂、充满争夺且处于升级路径上的非和平世界。",
+          "published_at": "2026-12-05T18:41:00+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "英国秘密情报局（军情六处）局长布莱斯·梅特雷韦利12月5日在卡塔尔多哈论坛发表讲话，称她认为2027年将是一个复杂、充满争夺且处于升级路径上的非和平世界。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "So, in 2027, I see a world of unpeace that is complex, contested and on an escalatory path."
+                }
+              ]
+            },
+            {
+              "text": "她表示，任务不仅是结束战争，还要建立持久和平、重建信任。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "Our task is not just to end wars. It is to build peace that holds. To rebuild trust."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "MI6 Chief Says World Will Be Increasingly Less Peaceful by 2027",
+            "paragraphs": [
+              "Blaise Metreweli, chief of the UK Secret Intelligence Service (MI6), said in a speech at the Doha Forum in Qatar on December 5 that she believes 2027 will be a complex, contested and less peaceful world on an escalatory path.",
+              "She said the mission is not only to end wars, but also to build lasting peace and rebuild trust."
+            ]
+          }
+        },
+        {
+          "event_key": "greece-tax-portal-cyberattack",
+          "title": "希腊税务门户遭网络攻击后下线升级",
+          "summary": "希腊政府核心数字系统遭网络攻击，税务门户12月5日下午下线近三小时进行升级，当局称目前没有迹象显示敏感个人信息泄露。",
+          "published_at": "2026-12-06T04:16:36+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "希腊在遭遇针对政府核心数字系统的网络攻击后，于12月5日下午将税务门户下线近三小时，以便进行升级。该网站供希腊居民管理纳税事务。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "Greece temporarily took its tax portal down as it responds to a cyber-attack targeting the government's core digital system."
+                },
+                {
+                  "source_id": "s6",
+                  "quote": "The site, used by Greek residents to manage tax payments, was taken offline for nearly three hours on Saturday afternoon to allow for an upgrade"
+                }
+              ]
+            },
+            {
+              "text": "希方表示正在调查攻击范围，并称目前没有迹象显示敏感个人信息已泄露。",
+              "evidence": [
+                {
+                  "source_id": "s6",
+                  "quote": "There is currently no indication that sensitive personal information has been exposed by the hack"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Greek Tax Portal Taken Offline for Upgrade After Cyberattack",
+            "paragraphs": [
+              "Greece took its tax portal offline for nearly three hours on the afternoon of December 5 to carry out upgrades after suffering a cyberattack targeting core government digital systems. The website is used by Greek residents to manage their tax affairs.",
+              "The Greek side said it was investigating the scope of the attack and that there was currently no indication that sensitive personal information had been leaked."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-russia-ukraine",
+      "name": "俄乌战争",
+      "articles": [
+        {
+          "event_key": "ratcliffe-ukraine-outlook",
+          "title": "美中情局局长称普京明年春季前不太可能考虑外交结束战争",
+          "summary": "美国中央情报局局长拉特克利夫12月5日称，普京至少在明年春季前不太可能考虑通过外交途径结束乌克兰战争，俄方准备整个冬季作战，当前处于战略僵持。",
+          "published_at": "2026-12-06T10:27:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "美国中央情报局局长拉特克利夫12月5日在加州里根国防论坛表示，普京至少在明年春季前不太可能考虑通过外交途径结束乌克兰战争。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "Putin was getting rosier assessments of what was happening in Ukraine than what our intelligence reflected"
+                }
+              ]
+            },
+            {
+              "text": "他说，克里姆林宫准备在整个冬季作战，而乌克兰能守住阵地。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "The Kremlin is poised to fight through the winter while Ukraine holds its ground"
+                }
+              ]
+            },
+            {
+              "text": "拉特克利夫称，当前实际上处于战略僵持，如果更多俄罗斯人看到乌克兰远程打击命中莫斯科和圣彼得堡，普京可能被迫回到谈判桌。",
+              "evidence": [
+                {
+                  "source_id": "s7",
+                  "quote": "There's virtually a strategic stalemate going on right now ... And frankly, when you factor in things like input versus output, Russia's not doing well."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "CIA Director Says Putin Unlikely to Consider Diplomatic End to War Before Spring Next Year",
+            "paragraphs": [
+              "U.S. CIA Director Ratcliffe said at the Reagan National Defense Forum in California on December 5 that Putin is unlikely to consider ending the Ukraine war through diplomatic means at least until next spring.",
+              "He said the Kremlin is preparing to fight throughout the winter, while Ukraine can hold its positions.",
+              "Ratcliffe said the situation is in effect a strategic stalemate, and that if more Russians see Ukrainian long-range strikes hitting Moscow and St. Petersburg, Putin may be forced back to the negotiating table."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-middle-east",
+      "name": "中东地区",
+      "articles": [],
+      "empty_reason": "窗口内无符合条件的重大或重要进展：联合国人道协调厅加沙报告发布于12月4日，早于本期时间窗口。"
+    },
+    {
+      "id": "politics-south-america",
+      "name": "南美",
+      "articles": [],
+      "empty_reason": "窗口内无符合条件的重大或重要政治事件。"
+    },
+    {
+      "id": "politics-africa",
+      "name": "非洲",
+      "articles": [
+        {
+          "event_key": "au-ethiopia-dialogue-amendments",
+          "title": "非盟委员会主席欢迎埃塞俄比亚落实全国对话建议",
+          "summary": "非盟委员会主席优素福欢迎埃塞俄比亚将全国对话建议转化为制度措施，并注意到该国两院12月3日批准相关宪法修正案。",
+          "published_at": "2026-12-05T18:00:00+03:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "非洲联盟委员会主席马哈茂德·阿里·优素福欢迎埃塞俄比亚将全国对话建议转化为具体制度措施的步骤。",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "The Chairperson of the African Union Commission, H.E. Mahmoud Ali Youssouf, welcomes the steps taken to translate the recommendations of Ethiopia’s National Dialogue into concrete institutional measures."
+                }
+              ]
+            },
+            {
+              "text": "他注意到，埃塞俄比亚人民代表院和联邦院已于12月3日批准了源于这些建议的宪法修正案。",
+              "evidence": [
+                {
+                  "source_id": "s8",
+                  "quote": "he takes note of the ratification, on 3 December 2026, of constitutional amendments stemming from these recommendations by the House of Peoples’ Representatives and the House of Federation of the Federal Democratic Republic of Ethiopia."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "AU Commission Chairperson Welcomes Ethiopia’s Implementation of National Dialogue Recommendations",
+            "paragraphs": [
+              "African Union Commission Chairperson Mahmoud Ali Youssouf welcomes Ethiopia’s steps to translate the national dialogue recommendations into concrete institutional measures.",
+              "He noted that Ethiopia’s House of Peoples’ Representatives and House of Federation approved on December 3 constitutional amendments stemming from these recommendations."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-other",
+      "name": "其他",
+      "articles": [
+        {
+          "event_key": "rekodiq-mine-attack",
+          "title": "巴基斯坦俾路支省矿场遇袭致八人死亡",
+          "summary": "巴基斯坦政府称，俾路支省Reko Diq铜矿项目遭武装袭击，三名外国人和五名巴基斯坦人遇害，14人受伤、部分人员被劫持，救援行动中七名袭击者被击毙。",
+          "published_at": "2026-12-06T11:21:21+08:00",
+          "importance": "重大",
+          "reliability": "B",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "巴基斯坦政府称，俾路支省Reko Diq铜矿项目遭武装袭击，三名外国人和五名巴基斯坦人遇害，另有14人受伤、部分人员被劫持。",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in the Balochistan region of Pakistan, the government says."
+                }
+              ]
+            },
+            {
+              "text": "政府称，在人质救援行动中有七名袭击者被击毙。",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "Seven attackers were killed during a hostage rescue operation, the government said."
+                }
+              ]
+            },
+            {
+              "text": "俾路支解放阵线宣称对袭击负责，并称劫持了46名人质，其中两人为南非籍、两人为澳大利亚籍。",
+              "evidence": [
+                {
+                  "source_id": "s9",
+                  "quote": "The Balochistan Liberation Front (BLF) claimed responsibility for the attack on the Reko Diq copper mining project, and said it had taken 46 hostages, two of which were South African and two others Australian."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Eight killed in attack on mine in Pakistan's Balochistan province",
+            "paragraphs": [
+              "The Pakistani government said the Reko Diq copper mine project in Balochistan province was attacked by armed assailants, killing three foreigners and five Pakistanis, with 14 others injured and some people taken hostage.",
+              "The government said seven attackers were killed in a hostage rescue operation.",
+              "The Baloch Liberation Front claimed responsibility for the attack and said it had taken 46 hostages, two of them South African and two Australian."
+            ]
+          }
+        },
+        {
+          "event_key": "cuba-leaflet-plane",
+          "title": "古巴总统谴责小飞机在哈瓦那投放传单",
+          "summary": "古巴总统迪亚斯-卡内尔谴责一架小飞机在哈瓦那上空投放宣传传单，称这是对古巴领空的公然侵犯，美国国务院否认美方参与。",
+          "published_at": "2026-12-05T23:55:50+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "古巴总统迪亚斯-卡内尔谴责一架小飞机在哈瓦那上空投放宣传传单，称这是对古巴领空的公然侵犯，是明确的反革命挑衅。",
+              "evidence": [
+                {
+                  "source_id": "s10",
+                  "quote": "a clear counter-revolutionary provocation"
+                }
+              ]
+            },
+            {
+              "text": "据美国媒体报道，飞行员为加拿大籍男子史蒂文·埃德温·米尔雷亚。",
+              "evidence": [
+                {
+                  "source_id": "s10",
+                  "quote": "The pilot has been identified as Canadian national Steven Edwin Mylrea."
+                }
+              ]
+            },
+            {
+              "text": "美国国务院否认美方参与这起事件。",
+              "evidence": [
+                {
+                  "source_id": "s10",
+                  "quote": "The US State Department denied US involvement in Friday's incident."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Cuban president condemns small plane for dropping leaflets over Havana",
+            "paragraphs": [
+              "Cuban President Díaz-Canel condemned a small plane for dropping propaganda leaflets over Havana, calling it a flagrant violation of Cuban airspace and a clear counterrevolutionary provocation.",
+              "According to U.S. media reports, the pilot was a Canadian man named Steven Edwin Mirlea.",
+              "The U.S. State Department denied U.S. involvement in the incident."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.news.cn/politics/20261205/959eacc97e344c908d957570a10bbddf/c.html",
+      "title": "关于沈海高速公路吉坑隧道火情处置情况的通报-新华网",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.xinhuanet.com/20261205/21b8e3cd08364c7f870aefb5d42daf8a/c.html",
+      "title": "沈海高速福鼎段隧道着火事故致26人死亡",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "title": "美国军方枪决胡德堡枪击案凶手哈桑",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "title": "美国军方以枪决处决胡德堡枪击案凶手哈桑",
+      "published_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "title": "MI6负责人称2027年将面临“非和平”世界",
+      "published_at": null
+    },
+    {
+      "id": "s6",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "title": "希腊税务门户因网络攻击暂时下线",
+      "published_at": null
+    },
+    {
+      "id": "s7",
+      "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
+      "title": "CIA局长：普京或在明年春季前不考虑外交结束乌克兰战争",
+      "published_at": null
+    },
+    {
+      "id": "s8",
+      "url": "https://au.int/en/pressreleases/20261205/auc-chairperson-welcomes-progress-ethiopias-national-dialogue-process",
+      "title": "非盟委员会主席欢迎埃塞俄比亚全国对话进展",
+      "published_at": null
+    },
+    {
+      "id": "s9",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "title": "巴基斯坦俾路支省矿场遇袭致八死",
+      "published_at": null
+    },
+    {
+      "id": "s10",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "title": "古巴总统谴责小飞机投放传单侵犯领空",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-06",
+  "window_start": "2026-12-05T12:00:00+08:00",
+  "window_end": "2026-12-06T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-06T12:11:23.411935+08:00",
+  "edition": "politics"
+}

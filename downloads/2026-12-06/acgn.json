@@ -1,0 +1,256 @@
+{
+  "title": "ACGN 2026-12-06",
+  "summary": "Epic 公布《Fortnite Infinite》新篇章，G-EIGHT 与 No More Robots 带来两款新作动态，《おねがいアイプリ》第2期与原创动画《Maiden Blood》同日公开。",
+  "sections": [
+    {
+      "id": "gacha",
+      "name": "二游",
+      "articles": [],
+      "empty_reason": "本期无合格稿件：窗口内无新发布或重大版本，《绝区零》3.4 于12月2日上线，《鸣潮》4.0 定档12月22日，均在窗口之外。"
+    },
+    {
+      "id": "games",
+      "name": "其他热门新作",
+      "articles": [
+        {
+          "event_key": "fortnite-infinite-reveal-20261205",
+          "title": "Epic 公布《Fortnite Infinite》，称为新时代开端",
+          "summary": "Epic 在 Out of Time 活动结束后公布《Fortnite Infinite》，称其为新时代的开端。",
+          "published_at": "2026-12-06T04:10:13+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "Epic Games 在“Out of Time”活动结束后公布《Fortnite Infinite》，并称其为新时代的开端。IGN 报道称，这次公布发生在活动落幕后，标志着《Fortnite》进入新的篇章。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Epic Games has revealed Fortnite Infinite after the Out of Time event marked the beginning of a new era"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Epic announces Fortnite Infinite, calls it the beginning of a new era",
+            "paragraphs": [
+              "Epic Games announced Fortnite Infinite after the end of the “Out of Time” event, calling it the beginning of a new era. IGN reported that the announcement came after the event concluded, marking a new chapter for Fortnite."
+            ]
+          }
+        },
+        {
+          "event_key": "shadowstone-geight-20261206",
+          "title": "Secret Door 战术 Roguelite《Shadowstone》在 G-EIGHT 2026 展出",
+          "summary": "4Gamer 报道 Secret Door 开发的 PC 战术 Roguelite《Shadowstone》在 G-EIGHT 2026 展出，Boss 随每名英雄行动而行动，站位决定胜负。",
+          "published_at": "2026-12-06T11:48:34+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "4Gamer 报道，Secret Door 开发的 PC 战术 Roguelite《Shadowstone》在独立游戏活动 G-EIGHT 2026 展出，战斗在六边形网格棋盘上进行。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "Secret Doorが開発中の「Shadowstone」は，六角形のマスが並ぶ盤面上で戦う，PC向けのタクティカルローグライトだ。"
+                }
+              ]
+            },
+            {
+              "text": "该作为回合制，支持 1 至 4 人合作；Boss 的行动节奏与英雄绑定，每有一名英雄行动一次，Boss 就行动一次，站位因此成为胜负关键。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "ボスは，ヒーローが1人動くたびに動く。"
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "システム:プレイ人数：1〜4人"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Secret Door's tactical roguelite Shadowstone exhibited at G-EIGHT 2026",
+            "paragraphs": [
+              "4Gamer reports that Secret Door's PC tactical roguelite Shadowstone is being exhibited at the indie game event G-EIGHT 2026, with combat taking place on a hexagonal grid board.",
+              "The game is turn-based and supports 1 to 4-player co-op; the Boss's action rhythm is tied to the heroes, with the Boss acting once for each hero action, making positioning key to victory."
+            ]
+          }
+        },
+        {
+          "event_key": "mononoke-inn-announce-20261206",
+          "title": "No More Robots 公布旅馆经营模拟 RPG《Mononoke Inn》",
+          "summary": "No More Robots 于12月6日公布 Teenage Astronauts 开发的《Mononoke Inn》，这是一款驱使精灵经营妖怪旅馆的模拟 RPG。",
+          "published_at": "2026-12-06T10:21:08+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "发行商 No More Robots 于12月6日公布 Teenage Astronauts 开发的《Mononoke Inn》，是一款驱使精灵经营“もののけ旅館”的模拟 RPG。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "No More Robotsは12月6日、Teenage Astronautsが手がける『Mononoke Inn』を発表した。本作は精霊を従え、「もののけ旅館」なる宿を経営するシミュレーションRPGだ。"
+                }
+              ]
+            },
+            {
+              "text": "作品的目标是让荒废的旅馆重新兴旺：玩家手下会有大量小帮手，分担做菜、打扫和接待客人等事务。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "小さいお手伝いさんをたくさん従え料理や掃除に「おもてなし」もお願い、寂れた旅館を蘇らせる"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "No More Robots announces inn-management simulation RPG Mononoke Inn",
+            "paragraphs": [
+              "Publisher No More Robots announced on December 6 that Teenage Astronauts is developing Mononoke Inn, a simulation RPG in which players command spirits to run a \"Mononoke Inn.\"",
+              "The goal of the game is to revive a run-down inn: players will have many little helpers under their command who share tasks such as cooking, cleaning, and receiving guests."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "game-community",
+      "name": "热门游戏事件与热梗",
+      "articles": [],
+      "empty_reason": "本期无合格稿件：窗口内未见具有代表性或实质影响的游戏事件或热梗。"
+    },
+    {
+      "id": "acgn-community",
+      "name": "其他 ACGN 事件与社区热点",
+      "articles": [
+        {
+          "event_key": "onegai-aipri-s2-live-20261205",
+          "title": "《おねがいアイプリ》确定制作电视动画第2期，2027年2月办首场单独演唱会",
+          "summary": "Comic Natalie 报道《おねがいアイプリ》电视动画第2期制作确定，作品首场单独演唱会定于2027年2月27日在东京 Shibuya LOVEZ 昼夜两场举行。",
+          "published_at": "2026-12-05T20:53:00+09:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "Comic Natalie 报道，电视动画《おねがいアイプリ》已确定制作第2期。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "「おねがいアイプリ」TVアニメ2期制作決定！"
+                }
+              ]
+            },
+            {
+              "text": "作品首场单独演唱会“おねがいアイプリ バズリウムライブ”定于2027年2月27日在东京 Shibuya LOVEZ 昼夜两场举行。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "「おねがいアイプリ バズリウムライブ」が2027年2月27日に東京・Shibuya LOVEZで昼夜2公演開催される。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "‘Onegai AiPri’ Confirmed for TV Anime Season 2; First Solo Concert Set for February 2027",
+            "paragraphs": [
+              "Comic Natalie reports that a second season of the TV anime Onegai AiPri has been confirmed.",
+              "The work’s first solo concert, “Onegai AiPri Buzzrium Live,” is scheduled to be held in two performances, day and night, on February 27, 2027, at Shibuya LOVEZ in Tokyo."
+            ]
+          }
+        },
+        {
+          "event_key": "maiden-blood-tv-20261206",
+          "title": "原创电视动画《Maiden Blood》定档2027年4月，视觉图与 PV 公开",
+          "summary": "MANTANWEB 报道完全原创电视动画《Maiden Blood》将于2027年4月开播，视觉图与 PV 已公开，木野日菜、小清水亜美、三宅健太出演。",
+          "published_at": "2026-12-06T12:00:00+09:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "MANTANWEB 报道，完全原创电视动画《Maiden Blood》定于2027年4月开播，主视觉图与 PV 已公开。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "Maiden Blood：完全オリジナルテレビアニメ　2027年4月スタート　大爆発、飛び散る血液　ビジュアル＆PV公開"
+                }
+              ]
+            },
+            {
+              "text": "木野日菜、小清水亜美、三宅健太确定出演；该站以“大爆炸、飞散的血液”描述已公开的影像内容。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "木野日菜、小清水亜美、三宅健太出演"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Original TV Anime Maiden Blood Set for April 2027, Key Visual and PV Unveiled",
+            "paragraphs": [
+              "MANTANWEB reports that the completely original TV anime Maiden Blood is scheduled to premiere in April 2027, with the key visual and PV now released.",
+              "Hina Kino, Ami Koshimizu, and Kenta Miyake are confirmed to appear; the site describes the released footage as featuring \"a massive explosion and flying blood.\""
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
+      "title": "Epic公布《Fortnite Infinite》与新地图Barrier Bay",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.4gamer.net/games/064/G106429/20261206006/",
+      "title": "Mike Morhaime《Shadowstone》亮相G-EIGHT：战术Roguelite",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483029/",
+      "title": "《Mononoke Inn》公布：驱使小精灵复兴妖怪旅馆",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://natalie.mu/comic/news/701378",
+      "title": "《おねがいアイプリ》电视动画第2期制作确定，首次单独演唱会定于2027年2月",
+      "published_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://mantan-web.jp/article/20261205dog00m200003000a.html",
+      "title": "Maiden Blood：完全オリジナルテレビアニメ　2027年4月スタート　大爆発、飛び散る血液　ビジュアル＆PV公開　木野日菜、小清水亜美、三宅健太出演",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-06",
+  "window_start": "2026-12-05T12:00:00+08:00",
+  "window_end": "2026-12-06T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-06T12:11:23.417940+08:00",
+  "edition": "acgn"
+}
