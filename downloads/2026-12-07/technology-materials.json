@@ -1,0 +1,21 @@
+{
+  "title": "科技 · 材料",
+  "summary": "本周材料栏目无通过逐字原文核验的稿件，两项候选研究（硫化铋太阳能材料、镍酸盐超导）因来源页面无法核验引文暂不发布。",
+  "sections": [
+    {
+      "id": "materials",
+      "name": "材料",
+      "articles": [],
+      "empty_reason": "本期候选的硫化铋太阳能材料与镍酸盐超导两项研究均仅有 ScienceDaily 转述页可依，该页无法取得可逐字核验的原文段落，按规则不发布未核验内容；本期材料栏目无合格稿件。"
+    }
+  ],
+  "sources": [],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-07",
+  "window_start": "2026-11-30T12:00:00+08:00",
+  "window_end": "2026-12-07T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-07T12:10:15.034003+08:00",
+  "edition": "technology-materials"
+}

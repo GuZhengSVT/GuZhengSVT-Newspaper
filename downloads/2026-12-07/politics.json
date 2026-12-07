@@ -1,0 +1,218 @@
+{
+  "title": "政治 2026年12月7日",
+  "summary": "本期收录波兰总理图斯克12月7日起访华、中国对欧免签宣介视频在布鲁塞尔机场首发，以及法国极右翼领导人勒庞赴罗马会晤意大利总理梅洛尼；其余地区栏目因窗口内来源原文无法核取暂缺。",
+  "sections": [
+    {
+      "id": "politics-china",
+      "name": "中国",
+      "articles": [
+        {
+          "event_key": "poland-pm-tusk-china-visit-20261207",
+          "title": "波兰总理图斯克开始访华 习近平将会见",
+          "summary": "应李强邀请，波兰总理图斯克12月7日至9日对中国进行正式访问，习近平将会见，李强、赵乐际分别同其会谈会见。",
+          "published_at": "2026-12-07T06:24:00+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "应中国国务院总理李强邀请，波兰总理图斯克于12月7日至9日对中国进行正式访问。波兰政府信息中心同日发布消息，确认图斯克在上述日期访问中国。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "应国务院总理李强邀请，波兰总理图斯克于12月7日至9日对中国进行正式访问。"
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "Centrum Informacyjne Rządu zawiadamia, że w dniach 7-9 grudnia premier Donald Tusk będzie przebywał z wizytą w Chińskiej Republice Ludowej."
+                }
+              ]
+            },
+            {
+              "text": "中国外交部此前通报，访问期间习近平主席将会见图斯克，李强总理、赵乐际委员长将分别同他举行会谈会见，就两国关系及双方共同关心的问题交换意见。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "访问期间，习近平主席将会见图斯克总理，李强总理、赵乐际委员长将分别同他举行会谈会见，就两国关系及双方共同关心的问题深入交换意见。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Polish Prime Minister Tusk begins visit to China; Xi to meet him",
+            "paragraphs": [
+              "At the invitation of Chinese Premier Li Qiang, Polish Prime Minister Donald Tusk is paying an official visit to China from December 7 to 9. The Polish Government Information Centre released a message the same day confirming Tusk's visit to China on those dates.",
+              "China's Foreign Ministry previously announced that during the visit, President Xi Jinping will meet Tusk, and Premier Li Qiang and Chairman Zhao Leji will respectively hold talks and meetings with him to exchange views on bilateral relations and issues of mutual concern."
+            ]
+          }
+        },
+        {
+          "event_key": "china-visa-free-eu-video-brussels-20261207",
+          "title": "中国对欧免签宣介视频在布鲁塞尔机场首发",
+          "summary": "中国驻欧盟使团在布鲁塞尔机场首发对欧免签政策宣介视频，视频播放4周，配合中方已将49国单方面免签延长至2028年底。",
+          "published_at": "2026-12-07T11:48:20+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "中国驻欧盟使团在布鲁塞尔机场举行中国对欧免签政策宣介视频首发仪式，视频在机场醒目位置持续播放4周。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "有关视频在机场醒目位置持续播放4周，向往来旅客介绍赴华免签政策情况。"
+                }
+              ]
+            },
+            {
+              "text": "中方今年12月1日宣布，对法国等49国单方面免签政策延长至2028年12月31日。欧盟相关国家持普通护照人员赴华经商、旅游观光、探亲访友、交流访问、过境不超过30天，可免办签证入境。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "今年12月1日，中方宣布对法国等49国单方面免签政策延长至2028年12月31日"
+                },
+                {
+                  "source_id": "s4",
+                  "quote": "欧盟相关国家持普通护照人员赴华经商、旅游观光、探亲访友、交流访问、过境不超过30天，可免办签证入境。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "China's visa-free policy promotion video for Europe debuts at Brussels Airport",
+            "paragraphs": [
+              "The Chinese Mission to the European Union held a launch ceremony at Brussels Airport for a promotional video on China's visa-free policy for Europe, and the video will be shown continuously in prominent locations at the airport for four weeks.",
+              "China announced on December 1 this year that its unilateral visa-free policy for 49 countries including France will be extended to December 31, 2028. Ordinary passport holders from relevant EU countries traveling to China for business, tourism, visiting relatives or friends, exchanges and visits, or transit for no more than 30 days may enter without a visa."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-us",
+      "name": "美国",
+      "articles": [],
+      "empty_reason": "窗口内未获得可核实的美国联邦政治事件稿件。"
+    },
+    {
+      "id": "politics-europe",
+      "name": "欧洲",
+      "articles": [
+        {
+          "event_key": "le-pen-meloni-rome-20261206",
+          "title": "勒庞赴罗马会晤梅洛尼 谈右翼阵营合作",
+          "summary": "法国极右翼领导人勒庞12月6日赴罗马拜会意大利总理梅洛尼，报道称她寻求改善两人关系，并可能在胜选后与意西右翼政府结盟。",
+          "published_at": "2026-12-07T02:02:14+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "据台湾《经济日报》报道，法国极右翼领导人勒庞（台译雷朋）12月6日前往罗马，拜会意大利总理梅洛尼，寻求改善两人关系。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "雷朋6日親赴羅馬，拜會義大利總理梅洛尼，尋求改善兩人關係。"
+                }
+              ]
+            },
+            {
+              "text": "报道称，勒庞在明年法国总统选举民调中领先，并表示若赢得选举，可能与意大利、西班牙等右翼政府共组联盟，成为阻挡欧盟议案的关键少数。",
+              "evidence": [
+                {
+                  "source_id": "s5",
+                  "quote": "若贏得選舉，可能與義大利、西班牙等右翼政府共組聯盟，成為阻擋歐盟議案的關鍵少數。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Le Pen Meets Meloni in Rome to Discuss Right-Wing Cooperation",
+            "paragraphs": [
+              "According to Taiwan's Economic Daily News, French far-right leader Le Pen (transliterated in Taiwan as Lei Peng) traveled to Rome on December 6 to meet Italian Prime Minister Meloni, seeking to improve their relationship.",
+              "The report said Le Pen is leading in polling for next year's French presidential election and has said that if she wins, she may form an alliance with right-wing governments such as Italy and Spain, becoming a key minority capable of blocking EU proposals."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-russia-ukraine",
+      "name": "俄乌战争",
+      "articles": [],
+      "empty_reason": "窗口内俄乌战况报道多为无法核取原文的小型来源，未达发布标准。"
+    },
+    {
+      "id": "politics-middle-east",
+      "name": "中东地区",
+      "articles": [],
+      "empty_reason": "窗口内中东重大事件仅见单一外文来源且原文无法核取，未达发布标准。"
+    },
+    {
+      "id": "politics-south-america",
+      "name": "南美",
+      "articles": [],
+      "empty_reason": "窗口内南美政治动态未达重要级别。"
+    },
+    {
+      "id": "politics-africa",
+      "name": "非洲",
+      "articles": [],
+      "empty_reason": "窗口内非洲相关稿件原文无法核取，未达发布标准。"
+    },
+    {
+      "id": "politics-other",
+      "name": "其他",
+      "articles": [],
+      "empty_reason": "窗口内其他地区未发现达到重要级别的政治事件。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://world.people.com.cn/n1/2026/1207/c1002-40846599.html",
+      "title": "波兰总理图斯克今起访华",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.gov.pl/web/premier/wizyta-premiera-donalda-tuska-w-chinskiej-republice-ludowej",
+      "title": "波兰总理图斯克将访华",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261204_12073436.shtml",
+      "title": "外交部宣布波兰总理与德国外长将访华",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744063.shtml",
+      "title": "中国对欧免签政策宣介视频在布鲁塞尔首发",
+      "published_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://money.udn.com/money/story/5599/9923839",
+      "title": "雷朋赴羅馬會梅洛尼 為共組聯盟鋪路",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-07",
+  "window_start": "2026-12-06T12:00:00+08:00",
+  "window_end": "2026-12-07T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-07T12:10:15.037638+08:00",
+  "edition": "politics"
+}

@@ -1,0 +1,136 @@
+{
+  "title": "ACGN 2026-12-07",
+  "summary": "本期收录《白银之城》全球上线定档与漫画《别扭骑士与软绵绵公主》电视动画化两条消息；抽卡新作与游戏社区事件在窗口内无合格稿件。",
+  "sections": [
+    {
+      "id": "gacha",
+      "name": "二游",
+      "articles": [],
+      "empty_reason": "窗口内没有抽卡类二次元游戏的新发布或重大版本；HoYoverse《崩坏：因缘精灵》最终测试于11月下旬启动，12月7日仅有媒体试玩感想。"
+    },
+    {
+      "id": "games",
+      "name": "其他热门新作",
+      "articles": [
+        {
+          "event_key": "silver-castle-global-launch",
+          "title": "《白银之城》12月14日全球上线，事前登录突破3000万",
+          "summary": "ELEMENTA 宣布悬疑动作RPG《白银之城》12月14日全球同步上线 iOS/Android，事前登录突破3000万并公布纪念特典。",
+          "published_at": "2026-12-07T12:00:00+09:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "日本公司 ELEMENTA 公布，悬疑动作RPG《白银之城》（日文原名《白銀の城》）将于12月14日在全球同步上线，平台为 iOS 与 Android。发行前的特别节目将公开最新信息。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "『白銀の城』12月14日に全世界同時リリース！リリース直前特別番組で最新情報を公開"
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "2026年12月リリースのスマートフォン（iOS/Android）向けオススメゲームアプリをピックアップ。"
+                }
+              ]
+            },
+            {
+              "text": "据 GAMERS ZONE 12月7日报道，本作事前登录人数已突破3000万，官方同时公布了纪念特典。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "ミステリーアクションRPG『白銀の城』12月14日に全世界同時配信、事前登録3,000万人突破と豪華記念特典を発表"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "\"City of Silver\" to Launch Globally on December 14, Pre-registrations Surpass 30 Million",
+            "paragraphs": [
+              "Japanese company ELEMENTA announced that the mystery action RPG \"City of Silver\" (Japanese original title: \"Shirogane no Shiro\") will launch simultaneously worldwide on December 14 for iOS and Android. A special pre-release program will reveal the latest information.",
+              "According to a GAMERS ZONE report on December 7, pre-registrations for the title have surpassed 30 million, and the official commemorative bonus has also been announced."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "game-community",
+      "name": "热门游戏事件与热梗",
+      "articles": [],
+      "empty_reason": "窗口内候选事件（Steam Next Fest 2027年2月场取消后的开发者影响、Bethesda 邀玩家提前试玩《上古卷轴6》）未能取得可与原文逐字核对的引文，按核实要求未刊发。"
+    },
+    {
+      "id": "acgn-community",
+      "name": "其他 ACGN 事件与社区热点",
+      "articles": [
+        {
+          "event_key": "hinekure-knight-tv-anime",
+          "title": "漫画《别扭骑士与软绵绵公主》确定电视动画化",
+          "summary": "葵梅太郎漫画《ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち》12月7日宣布电视动画化，播出时间与制作阵容尚未公布。",
+          "published_at": "2026-12-07T12:00:00+09:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "12月7日，Comic Natalie 报道，葵梅太郎的漫画《ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち》（别扭骑士与软绵绵公主）确定改编为电视动画。报道未公布播出时间、制作公司与主创阵容。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "葵梅太郎「ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち」のTVアニメ化が決定した。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Manga 'The Twisted Knight and the Fluffy Princess' Confirmed for TV Anime",
+            "paragraphs": [
+              "On December 7, Comic Natalie reported that Aoi Umetaro's manga 'Hinekure Kishi to Fuwafuwa Hime-sama: Kojō Gurashi to Chiisana Ouchi' (The Twisted Knight and the Fluffy Princess) has been confirmed for a TV anime adaptation. The report did not announce the broadcast timing, production company, or main staff."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://prtimes.jp/main/html/rd/p/000000007.000187774.html",
+      "title": "ELEMENTA 宣布《白銀の城》12月14日全球发行",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.famitsu.com/article/202612/95797",
+      "title": "【12月発売スマホ新作ゲーム】『プチプラネット』『白銀の城』『ウィズジェネレーション』『三國志 戦棋版』などが配信",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://gamerszone.jp/post/39494",
+      "title": "ミステリーアクションRPG『白銀の城』12月14日に全世界同時配信、事前登録3,000万人突破と豪華記念特典を発表",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://natalie.mu/comic/news/701492",
+      "title": "葵梅太郎「ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち」TVアニメ化",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-07",
+  "window_start": "2026-12-06T12:00:00+08:00",
+  "window_end": "2026-12-07T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-07T12:10:15.043311+08:00",
+  "edition": "acgn"
+}
