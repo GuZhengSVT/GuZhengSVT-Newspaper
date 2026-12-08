@@ -1,0 +1,178 @@
+{
+  "title": "ACGN 2026年12月8日刊",
+  "summary": "本期ACGN板块聚焦Bonfire Studios因《Arkheron》收入不足而关闭、动画《GACHIAKUTA》第2季定档2027年，以及《Free Fire》改编动画公布主演阵容与全球播出安排。",
+  "sections": [
+    {
+      "id": "gacha",
+      "name": "二游",
+      "articles": [],
+      "empty_reason": "本期窗口内未见符合条件的二次元抽卡新品公布或重大版本消息。"
+    },
+    {
+      "id": "games",
+      "name": "其他热门新作",
+      "articles": [],
+      "empty_reason": "本期候选仅为平台系统更新、下载榜数据与配件行业特稿，无重要新作或重大版本公布。"
+    },
+    {
+      "id": "game-community",
+      "name": "热门游戏事件与热梗",
+      "articles": [
+        {
+          "event_key": "arkheron-bonfire-shutdown",
+          "title": "《Arkheron》12月31日停服，Bonfire Studios 随之关闭",
+          "summary": "Bonfire Studios 宣布《Arkheron》于12月31日停服、工作室关闭，CEO Rob Pardo 称抢先体验阶段收入不足、资金耗尽。",
+          "published_at": "2026-12-08T09:44:57+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "corroborated",
+          "facts": [
+            {
+              "text": "Bonfire Studios 宣布，团队制 PvP 游戏《Arkheron》将于 12 月 31 日停止服务，工作室也随之关闭。公司 CEO Rob Pardo 给出的理由是，这款游戏在抢先体验阶段未能带来足够收入，公司资金已经耗尽。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "Bonfire Studios CEO Rob Pardo announced that the company is shutting down because Arkheron failed to generate enough revenue in early access and the company has run out of money."
+                },
+                {
+                  "source_id": "s2",
+                  "quote": "Servers shut down on December 31, 2026."
+                }
+              ]
+            },
+            {
+              "text": "该作此前以抢先体验形式上线，上线表现未达预期。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "Bonfire Studios is closing after Arkheron’s Early Access launch fell short of expectations."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Arkheron to Shut Down on December 31, Bonfire Studios to Close",
+            "paragraphs": [
+              "Bonfire Studios announced that its team-based PvP game Arkheron will cease service on December 31, and the studio will close as well. CEO Rob Pardo said the reason was that the game failed to generate enough revenue during early access and the company has run out of funds.",
+              "The game had previously launched in early access, and its launch performance fell short of expectations."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "acgn-community",
+      "name": "其他 ACGN 事件与社区热点",
+      "articles": [
+        {
+          "event_key": "freefire-daybreak-cast",
+          "title": "《Free Fire: Daybreak》公布主演阵容，2027年4月全球播出",
+          "summary": "改编自手游《Free Fire》的TV动画《Free Fire: Daybreak》公布市之濑加那等主演阵容，将于2027年4月起在日本及全球播出，第1话已在圣保罗CCXP26全球首映。",
+          "published_at": "2026-12-08T12:00:03+09:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "以 Garena 手游《Free Fire》为原作的电视动画《Free Fire: Daybreak》，确定于 2027 年 4 月起在日本及全球配信、播出。主角凯莉由市之濑加那配音，官方同时公布了山下诚一郎、七苍花梨等主要配音阵容。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "ゲーム『Garena Free Fire』を原作とするTVアニメ『Free Fire: Daybreak』が、2027年4月より日本を含む全世界で配信・放送される。"
+                },
+                {
+                  "source_id": "s3",
+                  "quote": "主人公・ケリー役は市ノ瀬加那が務める。"
+                }
+              ]
+            },
+            {
+              "text": "消息在巴西圣保罗举行的 CCXP26 活动期间公布；12 月 5 日的桑德斯舞台上面向 3000 名观众放映了动画第 1 话的全球首映。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "5日のサンダーステージでは3,000人の観客を前にアニメ第1話のワールドプレミア上映が実施された。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "“Free Fire: Daybreak” Announces Main Cast, Set for Global Broadcast in April 2027",
+            "paragraphs": [
+              "The TV anime “Free Fire: Daybreak,” based on Garena’s mobile game “Free Fire,” is confirmed to be distributed and broadcast in Japan and worldwide from April 2027. The protagonist Kelly will be voiced by Kana Ichinose, and the official main voice cast also includes Seiichiro Yamashita, Karin Nanase, and others.",
+              "The news was announced during the CCXP26 event in São Paulo, Brazil; on December 5, the global premiere of the anime’s first episode was screened for 3,000 viewers at the Sanders stage."
+            ]
+          }
+        },
+        {
+          "event_key": "gachiakuta-s2",
+          "title": "《GACHIAKUTA》确定制作第2季，2027年播出",
+          "summary": "TV动画《ガチアクタ》确定制作第2季，2027年播出并配信，第2季启动PV已公开。",
+          "published_at": "2026-12-08T10:00:00+09:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "电视动画《GACHIAKUTA》（ガチアクタ）确定制作第 2 季，将于 2027 年播出并配信。官方同时公开了使用新镜头的第 2 季启动 PV，原作漫画由裏那圭、晏童秀吉创作。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "TVアニメ「ガチアクタ」第2期が2027年に放送・配信されることが決定。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "GACHIAKUTA Confirmed for Season 2, Set to Air in 2027",
+            "paragraphs": [
+              "The TV anime GACHIAKUTA (ガチアクタ) has been confirmed for a second season, which will air and stream in 2027. The official also released a Season 2 launch PV featuring new footage; the original manga is created by Kei Urana and Hideyoshi Andou."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/",
+      "title": "Arkheron dev Bonfire Studios is shutting down - GamesBeat",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/",
+      "title": "Arkheron Shuts Down December 31 as Bonfire Studios Closes",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://animeanime.jp/article/2026/12/08/105438.html",
+      "title": "《Free Fire: Daybreak》公布市之濑加那等主演阵容",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://natalie.mu/comic/news/701565",
+      "title": "「ガチアクタ」第2期の新規カット収めたPV公開、2027年に放送・配信決定",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-08",
+  "window_start": "2026-12-07T12:00:00+08:00",
+  "window_end": "2026-12-08T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-08T16:22:36.812185+08:00",
+  "edition": "acgn"
+}

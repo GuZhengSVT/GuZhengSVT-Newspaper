@@ -1,0 +1,224 @@
+{
+  "title": "政治｜2026年12月8日",
+  "summary": "本期关注中国外交部就巴基斯坦矿区袭击表态、乌方公布英国追加军援、联大通过近东救济工程处决议，以及澳大利亚一起涉及活动人士的刑事指控。",
+  "sections": [
+    {
+      "id": "politics-china",
+      "name": "中国",
+      "articles": [
+        {
+          "event_key": "china-response-reko-diq-attack-2026-12-07",
+          "title": "中国外交部谴责巴基斯坦俾路支省矿区袭击",
+          "summary": "中国外交部就巴基斯坦发生的矿区袭击表态，称将继续支持巴方打击恐怖主义。",
+          "published_at": "2026-12-07T16:47:02+08:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "中国外交部发言人毛宁12月7日在例行记者会上谴责巴基斯坦俾路支省矿区袭击，向遇难者表示哀悼，并向伤者和遇难者家属表示慰问。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "中方强烈谴责此次袭击事件，对遇难者表示深切哀悼，向伤者和遇难者家属致以诚挚慰问。"
+                }
+              ]
+            },
+            {
+              "text": "毛宁说，中方将继续支持巴基斯坦打击恐怖主义，保护民众安全。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "恐怖主义是全人类公敌。中方将一如既往坚定支持巴基斯坦打击恐怖主义，保护民众安全。"
+                }
+              ]
+            }
+          ],
+          "follow_up": true,
+          "new_facts": "中国外交部12月7日谴责袭击，并表示将继续支持巴基斯坦打击恐怖主义。",
+          "bilingual": {
+            "title_en": "China’s Foreign Ministry condemns attack in mining area in Pakistan’s Balochistan province",
+            "paragraphs": [
+              "Chinese Foreign Ministry spokesperson Mao Ning condemned the attack in a mining area in Pakistan’s Balochistan province at a regular press briefing on December 7. She mourned those killed and expressed sympathy to the injured and the families of those killed.",
+              "Mao said China would continue to support Pakistan in fighting terrorism and protecting the public."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-us",
+      "name": "美国",
+      "articles": [],
+      "empty_reason": "现有候选未达到本栏目刊登标准，涉乌军援消息按专题归类。"
+    },
+    {
+      "id": "politics-europe",
+      "name": "欧洲",
+      "articles": [],
+      "empty_reason": "州长选举报道的关键引文未通过原文核验，其他候选未达到本栏目刊登标准。"
+    },
+    {
+      "id": "politics-russia-ukraine",
+      "name": "俄乌战争",
+      "articles": [
+        {
+          "event_key": "ukraine-uk-storm-shadow-aid-2026-12-07",
+          "title": "泽连斯基称英国将再向乌克兰提供一批巡航导弹",
+          "summary": "泽连斯基在伦敦会晤英国首相后公布英国追加军援的消息，乌驻英大使称预计2027年1月交付。",
+          "published_at": "2026-12-08T03:44:34+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "据新华社报道，乌克兰总统泽连斯基12月7日在伦敦与英国首相伯纳姆会晤后表示，英国已决定再向乌克兰提供一批“风暴阴影”巡航导弹。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "英国决定再向乌方提供一批“风暴阴影”巡航导弹。"
+                }
+              ]
+            },
+            {
+              "text": "乌克兰驻英国大使扎卢日内称，英方计划于2027年1月交付。这一批援助的数量未见于上述报道。",
+              "evidence": [
+                {
+                  "source_id": "s2",
+                  "quote": "英国将于2027年1月向乌方交付新一批“风暴阴影”巡航导弹。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Zelenskyy says UK will send Ukraine another batch of cruise missiles",
+            "paragraphs": [
+              "Ukrainian President Volodymyr Zelenskyy said after meeting British Prime Minister Burnham in London on December 7 that the UK had decided to supply Ukraine with another batch of Storm Shadow cruise missiles, Xinhua reported.",
+              "Ukraine’s ambassador to the UK, Valerii Zaluzhnyi, said Britain planned to deliver the missiles in January 2027. The report did not specify how many missiles would be included in the shipment."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-middle-east",
+      "name": "中东地区",
+      "articles": [
+        {
+          "event_key": "unga-unrwa-support-resolution-2026-12-07",
+          "title": "联大通过决议，要求以色列解除对近东救济工程处的运作限制",
+          "summary": "联合国大会重申支持近东救济工程处，并敦促会员国应对该机构的资金危机。",
+          "published_at": "2026-12-07T13:40:40-05:00",
+          "importance": "重要",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "联合国大会12月7日通过决议，重申支持联合国近东巴勒斯坦难民救济和工程处。决议要求以色列解除对该机构运作的限制，同时敦促联合国会员国应对该机构的资金危机。",
+              "evidence": [
+                {
+                  "source_id": "s3",
+                  "quote": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "UN General Assembly adopts resolution calling on Israel to lift restrictions on UNRWA operations",
+            "paragraphs": [
+              "The United Nations General Assembly adopted a resolution on December 7 reaffirming its support for the United Nations Relief and Works Agency for Palestine Refugees in the Near East. The resolution calls on Israel to lift restrictions on the agency’s operations and urges UN member states to address its funding crisis."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "politics-south-america",
+      "name": "南美",
+      "articles": [],
+      "empty_reason": "现有资料中未取得可核验的窗口内南美重要或重大政治新闻。"
+    },
+    {
+      "id": "politics-africa",
+      "name": "非洲",
+      "articles": [],
+      "empty_reason": "候选稿件的披露时间或关键引文未能核实。"
+    },
+    {
+      "id": "politics-other",
+      "name": "其他",
+      "articles": [
+        {
+          "event_key": "australia-sydney-foreign-interference-charge-2026-12-08",
+          "title": "澳大利亚一男子因涉嫌搜集活动人士信息被控",
+          "summary": "澳大利亚警方对一名男子提出指控，指他涉嫌雇人搜集一名支持香港民主运动人士的信息。",
+          "published_at": "2026-12-08T10:12:00+08:00",
+          "importance": "重要",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "据亚洲新闻台12月8日报道，澳大利亚警方对一名40岁男子提出指控。报道称，这名男子涉嫌雇用私家侦探，搜集一名居住在澳大利亚、支持香港民主运动的活动人士的信息。",
+              "evidence": [
+                {
+                  "source_id": "s4",
+                  "quote": "The 40-year-old man allegedly hired a private investigator to collect information on an Australian resident who was a known pro-Hong Kong democracy activist."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "Man charged in Australia over alleged gathering of information on activist",
+            "paragraphs": [
+              "Australian police charged a 40-year-old man, CNA reported on December 8. The report said the man allegedly hired a private investigator to gather information on an activist living in Australia who supports Hong Kong’s pro-democracy movement."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.xinhuanet.com/20261207/c35ccddf9a564b88bf0ac79f87d9624f/c.html",
+      "title": "外交部谴责巴基斯坦俾路支省恐袭",
+      "published_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://app.xinhuanet.com/news/article.html?articleId=20261208d3aba6cb582345a6b96d5e5ff26398ac",
+      "title": "泽连斯基称英国将再提供“风暴阴影”导弹",
+      "published_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://news.un.org/en/story/2026/12/1168950",
+      "title": "联大通过决议重申支持近东救济工程处",
+      "published_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://www.channelnewsasia.com/asia/man-arrested-australia-accused-spying-china-6618846",
+      "title": "澳警方指控一男子为中国间谍机构收集信息",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-08",
+  "window_start": "2026-12-07T12:00:00+08:00",
+  "window_end": "2026-12-08T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-08T16:22:36.806625+08:00",
+  "edition": "politics"
+}

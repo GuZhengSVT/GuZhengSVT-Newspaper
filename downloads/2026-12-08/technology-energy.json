@@ -1,0 +1,71 @@
+{
+  "title": "科技 · 能源",
+  "summary": "本期关注欧盟首份核聚变能源战略及其监管框架时间表。",
+  "sections": [
+    {
+      "id": "energy",
+      "name": "能源",
+      "articles": [
+        {
+          "event_key": "eu-first-fusion-strategy",
+          "title": "欧盟发布首份核聚变能源战略",
+          "summary": "欧盟委员会拟在2030年前提出聚变能源监管框架，为建设首批聚变电站做准备。",
+          "published_at": "2026-12-02T19:24:06+08:00",
+          "importance": "重大",
+          "reliability": "B",
+          "verification": "single_source",
+          "facts": [
+            {
+              "text": "据新华社报道，欧盟委员会12月2日发布欧盟首份核聚变能源战略，为建设首批核聚变发电站做准备。欧委会拟与成员国监管机构合作，在2030年前提出核聚变能源监管框架，明确相关安全要求。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "欧盟委员会2日发布欧盟首份“核聚变能源战略”，为在欧盟建设首批核聚变发电站做准备。"
+                },
+                {
+                  "source_id": "s1",
+                  "quote": "根据战略，欧委会拟通过与成员国监管机构密切合作，在2030年前提出核聚变能源监管框架，明确相关安全要求。"
+                }
+              ]
+            },
+            {
+              "text": "按照欧委会的设想，首批商业核聚变发电站将主要由私营企业和私人投资者开发建设。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "首批商业核聚变发电站将主要由私营企业和私人投资者开发建设。"
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "EU releases its first fusion energy strategy",
+            "paragraphs": [
+              "The European Commission released the EU’s first fusion energy strategy on December 2 to prepare for the construction of the first fusion power plants, Xinhua reported. The Commission plans to work with regulators in EU member states to propose a regulatory framework for fusion energy before 2030 that sets out the applicable safety requirements.",
+              "The Commission envisages that private companies and investors will develop and build most of the first commercial fusion power plants."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.xinhuanet.com/world/20261202/89d7835724904411a58f5f195f7198ee/c.html",
+      "title": "欧盟发布首份核聚变能源战略",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-08",
+  "window_start": "2026-12-01T12:00:00+08:00",
+  "window_end": "2026-12-08T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-08T16:22:36.801757+08:00",
+  "edition": "technology-energy"
+}

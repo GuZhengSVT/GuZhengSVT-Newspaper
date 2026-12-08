@@ -1,0 +1,91 @@
+{
+  "title": "科技",
+  "summary": "本期关注NASA公布的罗曼空间望远镜首批图像。",
+  "sections": [
+    {
+      "id": "ai",
+      "name": "人工智能",
+      "articles": [],
+      "empty_reason": "窗口内暂无符合重要性与时效要求的人工智能新闻。"
+    },
+    {
+      "id": "space",
+      "name": "航天宇航",
+      "articles": [
+        {
+          "event_key": "nasa-roman-first-images",
+          "title": "NASA公布罗曼空间望远镜首批图像",
+          "summary": "首批图像中有一幅10亿像素的船底座星云图像，展示了望远镜的大范围高分辨率成像能力。",
+          "published_at": "2026-12-07T23:12:16Z",
+          "importance": "重大",
+          "reliability": "A",
+          "verification": "official_statement",
+          "facts": [
+            {
+              "text": "美国当地时间12月7日，美国国家航空航天局（NASA）公布南希·格雷斯·罗曼空间望远镜的首批图像。NASA局长贾里德·艾萨克曼在美国地球物理学会（AGU）的活动上展示了其中一幅。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "NASA administrator Jared Isaacman presents one of the first images from\nNASA’s Nancy Grace Roman Space Telescope\nto the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo."
+                }
+              ]
+            },
+            {
+              "text": "现场展示的船底座星云图像有10亿像素。NASA以这幅图像展示了罗曼望远镜如何在拍摄银河系内大范围区域的同时保留丰富的细节。",
+              "evidence": [
+                {
+                  "source_id": "s1",
+                  "quote": "The billion-pixel image of the\nCarina Nebula\nshows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in our own Milky Way."
+                }
+              ]
+            }
+          ],
+          "follow_up": false,
+          "new_facts": "",
+          "bilingual": {
+            "title_en": "NASA releases first images from Roman Space Telescope",
+            "paragraphs": [
+              "NASA released the first images from its Nancy Grace Roman Space Telescope on Dec. 7, local time in the United States. NASA Administrator Jared Isaacman presented one of the images at an American Geophysical Union (AGU) event.",
+              "The image of the Carina Nebula shown at the event contains 1 billion pixels. NASA used it to demonstrate how the Roman telescope can capture vast areas of the Milky Way while preserving fine detail."
+            ]
+          }
+        }
+      ],
+      "empty_reason": ""
+    },
+    {
+      "id": "hardware",
+      "name": "硬件",
+      "articles": [],
+      "empty_reason": "窗口内暂无披露时间与实质进展均可核实的硬件新闻。"
+    },
+    {
+      "id": "digital",
+      "name": "数码",
+      "articles": [],
+      "empty_reason": "窗口内候选主要涉及预告与认证，暂无关键新品信息充分的数码新闻。"
+    },
+    {
+      "id": "communications",
+      "name": "信息与通信",
+      "articles": [],
+      "empty_reason": "窗口内暂无达到重大标准的信息与通信新闻。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "title": "NASA公布罗曼空间望远镜首批图像",
+      "published_at": null
+    }
+  ],
+  "coverage_notes": [],
+  "highlights": [],
+  "date": "2026-12-08",
+  "window_start": "2026-12-07T12:00:00+08:00",
+  "window_end": "2026-12-08T12:00:00+08:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-08T16:22:36.795397+08:00",
+  "edition": "technology"
+}
